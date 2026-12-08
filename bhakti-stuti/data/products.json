@@ -1,0 +1,139 @@
+{
+ "_howto": "Edit this file to manage the shop. price: number in rupees (null shows ₹[PRICE]). image: put a file in public/products/ and write e.g. \"/products/mala.jpg\". url: the product's page on purnotashaj.shop.",
+ "products": [
+  {
+   "slug": "home-vastu-guide",
+   "category": "pdf",
+   "tags": [
+    "vastu"
+   ],
+   "name": {
+    "en": "Complete Home Vastu Guide",
+    "hi": "संपूर्ण गृह वास्तु गाइड",
+    "bn": "সম্পূর্ণ গৃহ বাস্তু গাইড"
+   },
+   "desc": {
+    "en": "Every room, entrance and direction, with simple remedies",
+    "hi": "हर कमरा, द्वार और दिशा — सरल उपायों के साथ",
+    "bn": "প্রতিটি ঘর, দরজা ও দিক — সহজ প্রতিকার সহ"
+   },
+   "price": null,
+   "image": null,
+   "url": "https://purnotashaj.shop"
+  },
+  {
+   "slug": "vastu-flats",
+   "category": "pdf",
+   "tags": [
+    "vastu"
+   ],
+   "name": {
+    "en": "Vastu for Flats & Apartments",
+    "hi": "फ्लैट व अपार्टमेंट के लिए वास्तु",
+    "bn": "ফ্ল্যাট ও অ্যাপার্টমেন্টের বাস্তু"
+   },
+   "desc": {
+    "en": "What to do when you can't change the layout",
+    "hi": "जब नक्शा बदल न सकें, तब क्या करें",
+    "bn": "নকশা বদলাতে না পারলে কী করবেন"
+   },
+   "price": null,
+   "image": null,
+   "url": "https://purnotashaj.shop"
+  },
+  {
+   "slug": "vastu-office",
+   "category": "pdf",
+   "tags": [
+    "vastu"
+   ],
+   "name": {
+    "en": "Office & Shop Vastu",
+    "hi": "कार्यालय व दुकान वास्तु",
+    "bn": "অফিস ও দোকানের বাস্তু"
+   },
+   "desc": {
+    "en": "Seating, cash counter and entrance placement",
+    "hi": "बैठक, कैश काउंटर और प्रवेश की दिशा",
+    "bn": "বসার জায়গা, ক্যাশ কাউন্টার ও প্রবেশপথ"
+   },
+   "price": null,
+   "image": null,
+   "url": "https://purnotashaj.shop"
+  },
+  {
+   "slug": "ekadashi-vrat-katha",
+   "category": "pdf",
+   "tags": [
+    "ekadashi"
+   ],
+   "name": {
+    "en": "Ekadashi Vrat Katha — all 24",
+    "hi": "एकादशी व्रत कथा — सभी 24",
+    "bn": "একাদশী ব্রতকথা — ২৪টি"
+   },
+   "desc": {
+    "en": "The story, rules and parana for every Ekadashi of the year",
+    "hi": "वर्ष की हर एकादशी की कथा, नियम और पारण",
+    "bn": "বছরের প্রতিটি একাদশীর কথা, নিয়ম ও পারণ"
+   },
+   "price": null,
+   "image": null,
+   "url": "https://purnotashaj.shop"
+  },
+  {
+   "slug": "jewellery-1",
+   "category": "jewelry",
+   "tags": [],
+   "name": {
+    "en": "[Jewellery product name]",
+    "hi": "[आभूषण का नाम]",
+    "bn": "[গয়নার নাম]"
+   },
+   "desc": {
+    "en": "[Short description]",
+    "hi": "[संक्षिप्त विवरण]",
+    "bn": "[সংক্ষিপ্ত বিবরণ]"
+   },
+   "price": null,
+   "image": null,
+   "url": "https://purnotashaj.shop"
+  },
+  {
+   "slug": "jewellery-2",
+   "category": "jewelry",
+   "tags": [],
+   "name": {
+    "en": "[Jewellery product name]",
+    "hi": "[आभूषण का नाम]",
+    "bn": "[গয়নার নাম]"
+   },
+   "desc": {
+    "en": "[Short description]",
+    "hi": "[संक्षिप्त विवरण]",
+    "bn": "[সংক্ষিপ্ত বিবরণ]"
+   },
+   "price": null,
+   "image": null,
+   "url": "https://purnotashaj.shop"
+  },
+  {
+   "slug": "jewellery-3",
+   "category": "jewelry",
+   "tags": [],
+   "name": {
+    "en": "[Jewellery product name]",
+    "hi": "[आभूषण का नाम]",
+    "bn": "[গয়নার নাম]"
+   },
+   "desc": {
+    "en": "[Short description]",
+    "hi": "[संक्षिप्त विवरण]",
+    "bn": "[সংক্ষিপ্ত বিবরণ]"
+   },
+   "price": null,
+   "image": null,
+   "url": "https://purnotashaj.shop"
+  }
+ ]
+}
