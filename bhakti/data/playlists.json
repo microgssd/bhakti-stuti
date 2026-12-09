@@ -1,0 +1,284 @@
+{
+ "_howto": "Each playlist plays EITHER 'videos' (exact YouTube video IDs, played in order — preferred, so nothing unexpected plays) OR 'list' (a whole YouTube playlist ID). days = weekdays it is suggested on (0 Sunday … 6 Saturday). The video ID is the 11 characters after watch?v= in a YouTube link.",
+ "playlists": [
+  {
+   "slug": "hanuman",
+   "channel": "T-Series Bhakti Sagar",
+   "days": [
+    2,
+    6
+   ],
+   "deva": "हनुमान",
+   "title": {
+    "en": "Hanuman Bhajans",
+    "hi": "हनुमान भजन",
+    "bn": "হনুমান ভজন"
+   },
+   "desc": {
+    "en": "Hari Om Sharan's classic Hanuman bhajans",
+    "hi": "हरि ओम शरण के लोकप्रिय हनुमान भजन",
+    "bn": "হরি ওম শরণের জনপ্রিয় হনুমান ভজন"
+   },
+   "videos": [
+    "wS7okEDsAWI",
+    "bjdXwYOpCBU",
+    "PuDQHnp0Shg",
+    "VUrgfC5GLRs",
+    "8HaAomMMG-o",
+    "LUx8wlA_dk8"
+   ]
+  },
+  {
+   "slug": "chalisa",
+   "videos": [
+    "AETFvQonfV8",
+    "wS7okEDsAWI"
+   ],
+   "channel": "T-Series Bhakti Sagar",
+   "days": [],
+   "deva": "चालीसा",
+   "title": {
+    "en": "Shree Hanuman Chalisa",
+    "hi": "श्री हनुमान चालीसा",
+    "bn": "শ্রী হনুমান চালিশা"
+   },
+   "desc": {
+    "en": "Hariharan & Gulshan Kumar (T-Series) — Hanuman Chalisa only",
+    "hi": "हरिहरन व गुलशन कुमार (टी-सीरीज़) — केवल हनुमान चालीसा",
+    "bn": "হরিহরণ ও গুলশন কুমার (টি-সিরিজ) — শুধু হনুমান চালিশা"
+   }
+  },
+  {
+   "slug": "shiv",
+   "channel": "T-Series Bhakti Sagar",
+   "days": [
+    1
+   ],
+   "deva": "शिव",
+   "title": {
+    "en": "Shiv Bhajans",
+    "hi": "शिव भजन",
+    "bn": "শিব ভজন"
+   },
+   "desc": {
+    "en": "Om Namah Shivay by Hariharan and Shiv mantras",
+    "hi": "हरिहरन का ॐ नमः शिवाय और शिव मंत्र",
+    "bn": "হরিহরণের ওঁ নমঃ শিবায় ও শিব মন্ত্র"
+   },
+   "videos": [
+    "5N-JL1rRH50",
+    "WiVJLFRbFSw",
+    "UKSU3yeLpps",
+    "HSJ9DFjk-yM",
+    "Oa4OdhJmpXA"
+   ]
+  },
+  {
+   "slug": "shiv-morning",
+   "list": "PLyXHXSHxLqKytNZ7epjzMS8Z5Qm-0kTGR",
+   "channel": "T-Series Bhakti Sagar",
+   "days": [
+    1
+   ],
+   "deva": "ॐ नमः शिवाय",
+   "title": {
+    "en": "Morning Shiv Bhajans",
+    "hi": "सुबह के शिव भजन",
+    "bn": "সকালের শিব ভজন"
+   },
+   "desc": {
+    "en": "Hariharan, Anuradha Paudwal and more",
+    "hi": "हरिहरन, अनुराधा पौडवाल और अन्य",
+    "bn": "হরিহরণ, অনুরাধা পৌড়োয়াল ও অন্যান্য"
+   }
+  },
+  {
+   "slug": "ganesh",
+   "channel": "T-Series Bhakti Sagar",
+   "days": [
+    3
+   ],
+   "deva": "गणेश",
+   "title": {
+    "en": "Ganesh Bhajans",
+    "hi": "गणेश भजन",
+    "bn": "গণেশ ভজন"
+   },
+   "desc": {
+    "en": "Classic Ganpati bhajans and aarti",
+    "hi": "गणपति के भजन और आरती",
+    "bn": "গণপতির ভজন ও আরতি"
+   },
+   "videos": [
+    "1iIZXbvEO38",
+    "guNN2yztiwM",
+    "UQLLxrOi4Is",
+    "v76JywqDBvU",
+    "fnafXTjXKm0"
+   ]
+  },
+  {
+   "slug": "krishna",
+   "channel": "T-Series",
+   "days": [
+    4
+   ],
+   "deva": "कृष्ण",
+   "title": {
+    "en": "Krishna Bhajans",
+    "hi": "कृष्ण भजन",
+    "bn": "কৃষ্ণ ভজন"
+   },
+   "desc": {
+    "en": "Shri Krishna Govind Hare Murari, Achyutam Keshavam and more",
+    "hi": "श्री कृष्ण गोविंद हरे मुरारी, अच्युतम केशवम और अन्य",
+    "bn": "শ্রীকৃষ্ণ গোবিন্দ হরে মুরারি, অচ্যুতম কেশবম ও আরও"
+   },
+   "videos": [
+    "3455zQfQTGI",
+    "ZgLoyhWrdpU",
+    "1qmPNot9NJs",
+    "_GTt8Xlih2s",
+    "klx_kC4vyTI"
+   ]
+  },
+  {
+   "slug": "devi",
+   "channel": "T-Series Bhakti Sagar",
+   "days": [
+    5
+   ],
+   "deva": "जय माता दी",
+   "title": {
+    "en": "Mata Rani Bhajans",
+    "hi": "माता रानी की भेंटें",
+    "bn": "মাতা রানির ভজন"
+   },
+   "desc": {
+    "en": "Narendra Chanchal, Lakhbir Singh Lakkha and more",
+    "hi": "नरेंद्र चंचल, लखबीर सिंह लक्खा और अन्य",
+    "bn": "নরেন্দ্র চঞ্চল, লখবীর সিং লক্খা ও অন্যান্য"
+   },
+   "videos": [
+    "THWqU4PKwA0",
+    "9U1zJR2BumQ",
+    "_se0dWLxC8I",
+    "W-q2bX-Yt1g",
+    "3uaJNvIcFUM",
+    "bJX74Jyou7g"
+   ]
+  },
+  {
+   "slug": "ram",
+   "channel": "T-Series Bhakti Sagar",
+   "days": [
+    0
+   ],
+   "deva": "राम",
+   "title": {
+    "en": "Ram Bhajans",
+    "hi": "राम जी के भजन",
+    "bn": "রামের ভজন"
+   },
+   "desc": {
+    "en": "Shri Ramchandra Kripalu, Raghupati Raghav and more",
+    "hi": "श्री रामचंद्र कृपालु, रघुपति राघव और अन्य",
+    "bn": "শ্রীরামচন্দ্র কৃপালু, রঘুপতি রাঘব ও আরও"
+   },
+   "videos": [
+    "xSm89S6tK18",
+    "piV0frTCAPg",
+    "o0dZw_yF_Qg",
+    "CdN7Kz1jI2I",
+    "QonRpSAz7dU",
+    "yLhfz-NeFfQ"
+   ]
+  },
+  {
+   "slug": "aarti",
+   "channel": "T-Series Bhakti Sagar",
+   "days": [
+    0
+   ],
+   "deva": "आरती",
+   "title": {
+    "en": "Aarti Sangrah",
+    "hi": "आरती संग्रह",
+    "bn": "আরতি সংগ্রহ"
+   },
+   "desc": {
+    "en": "Om Jai Jagdish Hare, Jai Ganesh Deva and more",
+    "hi": "ॐ जय जगदीश हरे, जय गणेश देवा और अन्य",
+    "bn": "ওঁ জয় জগদীশ হরে, জয় গণেশ দেবা ও আরও"
+   },
+   "videos": [
+    "NE3SWh9_vR4",
+    "zVwf-E6NHvg",
+    "1iIZXbvEO38",
+    "aCO_OZGRJ3g"
+   ]
+  },
+  {
+   "slug": "gita",
+   "list": "PLzz9KpK4CcMN073l2SpDGT5-0ZQFipVhx",
+   "channel": "sacredverses",
+   "days": [],
+   "deva": "गीता",
+   "title": {
+    "en": "Bhagavad Gita Recitation",
+    "hi": "गीता पाठ",
+    "bn": "গীতা পাঠ"
+   },
+   "desc": {
+    "en": "All 18 chapters recited in Sanskrit",
+    "hi": "संस्कृत में सभी 18 अध्यायों का पाठ",
+    "bn": "সংস্কৃতে ১৮টি অধ্যায়ের পাঠ"
+   }
+  },
+  {
+   "slug": "shyama",
+   "channel": "Pannalal Bhattacharya",
+   "days": [],
+   "deva": "শ্যামা",
+   "title": {
+    "en": "Shyama Sangeet",
+    "hi": "श्यामा संगीत",
+    "bn": "শ্যামা সঙ্গীত"
+   },
+   "desc": {
+    "en": "Bengali songs to Maa Kali",
+    "hi": "माँ काली के बंगाली भक्ति गीत",
+    "bn": "মা কালীর শ্যামা সঙ্গীত"
+   },
+   "videos": [
+    "lW1qV9Dzq-s",
+    "Omx7MHzhXWk",
+    "hMjWGYgkk8I",
+    "o8v6o6G4Auc",
+    "pdc6ehfrsGA"
+   ]
+  },
+  {
+   "slug": "bengali-krishna",
+   "channel": "Bengali kirtan",
+   "days": [],
+   "deva": "কৃষ্ণ",
+   "title": {
+    "en": "Krishna Krishna Boliye",
+    "hi": "कृष्ण कृष्ण बोलिए (बांग्ला)",
+    "bn": "কৃষ্ণ কৃষ্ণ বলিয়ে"
+   },
+   "desc": {
+    "en": "Bengali Krishna devotional songs",
+    "hi": "बांग्ला कृष्ण भक्ति गीत",
+    "bn": "বাংলা কৃষ্ণ ভক্তিগীতি"
+   },
+   "videos": [
+    "hmhi9t_zAlU",
+    "AUiYUtSNX2s",
+    "N1G6WhLsnXY",
+    "un3nwQYTehM"
+   ]
+  }
+ ]
+}

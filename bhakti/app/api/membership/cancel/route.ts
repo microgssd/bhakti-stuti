@@ -1,0 +1,20 @@
+import { currentUser, getProfile, supabaseAdmin } from "@/lib/supabase/server";
+import { rzp } from "@/lib/razorpay";
+
+export const dynamic = "force-dynamic";
+
+/** Stops auto-renewal at the end of the current month; access continues until then. */
+export async function POST() {
+  const user = await currentUser();
+  if (!user) return Response.json({ error: "sign_in" }, { status: 401 });
+  const p = await getProfile(user.id);
+  if (!p?.razorpay_subscription_id) return Response.json({ error: "no_subscription" }, { status: 404 });
+  try {
+    await rzp(`/subscriptions/${p.razorpay_subscription_id}/cancel`, { cancel_at_cycle_end: 1 });
+  } catch (e) {
+    console.error("razorpay cancel failed", e);
+    return Response.json({ error: "razorpay" }, { status: 502 });
+  }
+  await supabaseAdmin().from("profiles").update({ subscription_status: "cancelled" }).eq("id", user.id);
+  return Response.json({ ok: true, memberUntil: p.member_until });
+}

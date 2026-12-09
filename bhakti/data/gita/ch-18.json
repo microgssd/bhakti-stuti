@@ -1,0 +1,883 @@
+{
+ "chapter": 18,
+ "verses": [
+  {
+   "ref": "18.1",
+   "chapter": 18,
+   "verse": 1,
+   "devanagari": "अर्जुन उवाच ।\nसंन्यासस्य महाबाहो तत्त्वमिच्छामि वेदितुम् ।\nत्यागस्य च हृषीकेश पृथक्केशिनिषूदन ॥",
+   "iast": "arjuna uvāca |\nsaṃnyāsasya mahābāho tattvamicchāmi veditum |\ntyāgasya ca hṛṣīkeśa pṛthakkeśiniṣūdana",
+   "en": "Arjuna said: O mighty-armed one, I wish to understand the nature of renunciation and the meaning of renunciation of actions, and also the difference between these two, O Hrsikesa, O Kesinisudana.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.2",
+   "chapter": 18,
+   "verse": 2,
+   "devanagari": "श्रीभगवानुवाच ।\nकाम्यानां कर्मणां न्यासं संन्यासं कवयो विदुः ।\nसर्वकर्मफलत्यागं प्राहुस्त्यागं विचक्षणाः ॥",
+   "iast": "śrībhagavānuvāca |\nkāmyānāṃ karmaṇāṃ nyāsaṃ saṃnyāsaṃ kavayo viduḥ |\nsarvakarmaphalatyāgaṃ prāhustyāgaṃ vicakṣaṇāḥ",
+   "en": "The Supreme Lord said: The wise know that the renunciation of works motivated by desire is called sannyasa, and the relinquishing of the fruits of all actions is called tyaga.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.3",
+   "chapter": 18,
+   "verse": 3,
+   "devanagari": "त्याज्यं दोषवदित्येके कर्म प्राहुर्मनीषिणः ।\nयज्ञदानतपःकर्म न त्याज्यमिति चापरे ॥",
+   "iast": "tyājyaṃ doṣavadityeke karma prāhurmanīṣiṇaḥ |\nyajñadānatapaḥkarma na tyājyamiti cāpare",
+   "en": "Some learned men declare that all works are tainted with evil and should be abandoned, while others maintain that acts of sacrifice, charity, and austerity should not be relinquished.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.4",
+   "chapter": 18,
+   "verse": 4,
+   "devanagari": "निश्चयं शृणु मे तत्र त्यागे भरतसत्तम ।\nत्यागो हि पुरुषव्याघ्र त्रिविधः सम्प्रकीर्तितः ॥",
+   "iast": "niścayaṃ śṛṇu me tatra tyāge bharatasattama |\ntyāgo hi puruṣavyāghra trividhaḥ samprakīrtitaḥ",
+   "en": "O best of the Bharatas, hear from Me the definitive explanation of tyaga, for the relinquishing of actions is of three types.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.5",
+   "chapter": 18,
+   "verse": 5,
+   "devanagari": "यज्ञदानतपःकर्म न त्याज्यं कार्यमेव तत् ।\nयज्ञो दानं तपश्चैव पावनानि मनीषिणाम् ॥",
+   "iast": "yajñadānatapaḥkarma na tyājyaṃ kāryameva tat |\nyajño dānaṃ tapaścaiva pāvanāni manīṣiṇām",
+   "en": "Acts of sacrifice, charity, and austerity should not be abandoned, for they are essential and purify even the wise.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.6",
+   "chapter": 18,
+   "verse": 6,
+   "devanagari": "एतान्यपि तु कर्माणि सङ्गं त्यक्त्वा फलानि च ।\nकर्तव्यानीति मे पार्थ निश्चितं मतमुत्तमम् ॥",
+   "iast": "etānyapi tu karmāṇi saṅgaṃ tyaktvā phalāni ca |\nkartavyānīti me pārtha niścitaṃ matamuttamam",
+   "en": "Even these actions should be performed, O Arjuna, by abandoning attachment and fruit, for it is certain that this is the highest understanding.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.7",
+   "chapter": 18,
+   "verse": 7,
+   "devanagari": "नियतस्य तु संन्यासः कर्मणो नोपपद्यते ।\nमोहात्तस्य परित्यागस्तामसः परिकीर्तितः ॥",
+   "iast": "niyatasya tu saṃnyāsaḥ karmaṇo nopapadyate |\nmohāttasya parityāgastāmasaḥ parikīrtitaḥ",
+   "en": "The renunciation of obligatory actions is not appropriate, for the abandonment of such actions due to delusion is declared to be of a tamasic nature.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.8",
+   "chapter": 18,
+   "verse": 8,
+   "devanagari": "दुःखमित्येव यत्कर्म कायक्लेशभयात्त्यजेत् ।\nस कृत्वा राजसं त्यागं नैव त्यागफलं लभेत् ॥",
+   "iast": "duḥkhamityeva yatkarma kāyakleśabhayāttyajet |\nsa kṛtvā rājasaṃ tyāgaṃ naiva tyāgaphalaṃ labhet",
+   "en": "One who abandons a duty simply because it is difficult or fearful of bodily discomfort will not attain the fruit of tyaga, having performed a rajasic abandonment.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.9",
+   "chapter": 18,
+   "verse": 9,
+   "devanagari": "कार्यमित्येव यत्कर्म नियतं क्रियतेऽर्जुन ।\nसङ्गं त्यक्त्वा फलं चैव स त्यागः सात्त्विको मतः ॥",
+   "iast": "kāryamityeva yatkarma niyataṃ kriyate'rjuna |\nsaṅgaṃ tyaktvā phalaṃ caiva sa tyāgaḥ sāttviko mataḥ",
+   "en": "O Arjuna, when a prescribed duty is performed as an obligation, without attachment to the fruit, that is considered a sattvic tyaga.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.10",
+   "chapter": 18,
+   "verse": 10,
+   "devanagari": "न द्वेष्ट्यकुशलं कर्म कुशले नानुषज्जते ।\nत्यागी सत्त्वसमाविष्टो मेधावी छिन्नसंशयः ॥",
+   "iast": "na dveṣṭyakuśalaṃ karma kuśale nānuṣajjate |\ntyāgī sattvasamāviṣṭo medhāvī chinnasaṃśayaḥ",
+   "en": "A person who has transcended the modes of material nature and is endowed with intelligence and determination does not hate inauspicious work nor does he become attached to auspicious work.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.11",
+   "chapter": 18,
+   "verse": 11,
+   "devanagari": "न हि देहभृता शक्यं त्यक्तुं कर्माण्यशेषतः ।\nयस्तु कर्मफलत्यागी स त्यागीत्यभिधीयते ॥",
+   "iast": "na hi dehabhṛtā śakyaṃ tyaktuṃ karmāṇyaśeṣataḥ |\nyastu karmaphalatyāgī sa tyāgītyabhidhīyate",
+   "en": "It is not possible for one who knows the body to completely abandon all actions, and one who relinquishes the fruit of action is considered a tyagi.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.12",
+   "chapter": 18,
+   "verse": 12,
+   "devanagari": "अनिष्टमिष्टं मिश्रं च त्रिविधं कर्मणः फलम् ।\nभवत्यत्यागिनां प्रेत्य न तु संन्यासिनां क्वचित् ॥",
+   "iast": "aniṣṭamiṣṭaṃ miśraṃ ca trividhaṃ karmaṇaḥ phalam |\nbhavatyatyāgināṃ pretya na tu saṃnyāsināṃ kvacit",
+   "en": "The threefold fruit of action - desirable, undesirable, and mixed - accrues to those who do not abandon their actions, but not to the renouncers.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.13",
+   "chapter": 18,
+   "verse": 13,
+   "devanagari": "पञ्चैतानि महाबाहो कारणानि निबोध मे ।\nसाङ्ख्ये कृतान्ते प्रोक्तानि सिद्धये सर्वकर्मणाम् ॥",
+   "iast": "pañcaitāni mahābāho kāraṇāni nibodha me |\nsāṅkhye kṛtānte proktāni siddhaye sarvakarmaṇām",
+   "en": "Learn from Me, O mighty-armed one, the five factors that contribute to the success of all actions, as explained in the Sankhya philosophy.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.14",
+   "chapter": 18,
+   "verse": 14,
+   "devanagari": "अधिष्ठानं तथा कर्ता करणं च पृथग्विधम् ।\nविविधाश्च पृथक्चेष्टा दैवं चैवात्र पञ्चमम् ॥",
+   "iast": "adhiṣṭhānaṃ tathā kartā karaṇaṃ ca pṛthagvidham |\nvividhāśca pṛthakceṣṭā daivaṃ caivātra pañcamam",
+   "en": "The place of action, the agent, the various kinds of instruments, the many kinds of efforts, and divine fate are the five factors of action.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.15",
+   "chapter": 18,
+   "verse": 15,
+   "devanagari": "शरीरवाङ्मनोभिर्यत्कर्म प्रारभते नरः ।\nन्याय्यं वा विपरीतं वा पञ्चैते तस्य हेतवः ॥",
+   "iast": "śarīravāṅmanobhiryatkarma prārabhate naraḥ |\nnyāyyaṃ vā viparītaṃ vā pañcaite tasya hetavaḥ",
+   "en": "Whatever action a man performs with his body, speech, and mind, whether right or wrong, these five are the causes.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.16",
+   "chapter": 18,
+   "verse": 16,
+   "devanagari": "तत्रैवं सति कर्तारमात्मानं केवलं तु यः ।\nपश्यत्यकृतबुद्धित्वान्न स पश्यति दुर्मतिः ॥",
+   "iast": "tatraivaṃ sati kartāramātmānaṃ kevalaṃ tu yaḥ |\npaśyatyakṛtabuddhitvānna sa paśyati durmatiḥ",
+   "en": "The foolish one who, due to untrained mind, considers himself the only doer, does not see correctly.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.17",
+   "chapter": 18,
+   "verse": 17,
+   "devanagari": "यस्य नाहंकृतो भावो बुद्धिर्यस्य न लिप्यते ।\nहत्वाऽपि स इमाँल्लोकान्न हन्ति न निबध्यते ॥",
+   "iast": "yasya nāhaṃkṛto bhāvo buddhiryasya na lipyate |\nhatvā'pi sa imā.Nllokānna hanti na nibadhyate",
+   "en": "One who has not the \"I am the doer\" attitude, whose intelligence is not tainted, even if he kills these people, does not kill, nor is he bound.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.18",
+   "chapter": 18,
+   "verse": 18,
+   "devanagari": "ज्ञानं ज्ञेयं परिज्ञाता त्रिविधा कर्मचोदना ।\nकरणं कर्म कर्तेति त्रिविधः कर्मसंग्रहः ॥",
+   "iast": "jñānaṃ jñeyaṃ parijñātā trividhā karmacodanā |\nkaraṇaṃ karma karteti trividhaḥ karmasaṃgrahaḥ",
+   "en": "Knowledge, the known, and the knower form the threefold cause of action. The instrument, the action, and the doer form the threefold basis of action.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.19",
+   "chapter": 18,
+   "verse": 19,
+   "devanagari": "ज्ञानं कर्म च कर्ताच त्रिधैव गुणभेदतः ।\nप्रोच्यते गुणसङ्ख्याने यथावच्छृणु तान्यपि ॥",
+   "iast": "jñānaṃ karma ca kartāca tridhaiva guṇabhedataḥ |\nprocyate guṇasaṅkhyāne yathāvacchṛṇu tānyapi",
+   "en": "Knowledge, work, and the doer are said to be of three kinds, according to the differences of the gunas. Listen as I describe them.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.20",
+   "chapter": 18,
+   "verse": 20,
+   "devanagari": "सर्वभूतेषु येनैकं भावमव्ययमीक्षते ।\nअविभक्तं विभक्तेषु तज्ज्ञानं विद्धि सात्त्विकम् ॥",
+   "iast": "sarvabhūteṣu yenaikaṃ bhāvamavyayamīkṣate |\navibhaktaṃ vibhakteṣu tajjñānaṃ viddhi sāttvikam",
+   "en": "That knowledge by which one sees a single, imperishable reality in all beings, undivided in the divided, know that knowledge to be sattvic.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.21",
+   "chapter": 18,
+   "verse": 21,
+   "devanagari": "पृथक्त्वेन तु यज्ज्ञानं नानाभावान्पृथग्विधान् ।\nवेत्ति सर्वेषु भूतेषु तज्ज्ञानं विद्धि राजसम् ॥",
+   "iast": "pṛthaktvena tu yajjñānaṃ nānābhāvānpṛthagvidhān |\nvetti sarveṣu bhūteṣu tajjñānaṃ viddhi rājasam",
+   "en": "But that knowledge which sees in all beings various entities of different kinds, know that knowledge to be rajasic.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.22",
+   "chapter": 18,
+   "verse": 22,
+   "devanagari": "यत्तु कृत्स्नवदेकस्मिन्कार्ये सक्तमहैतुकम् ।\nअतत्त्वार्थवदल्पं च तत्तामसमुदाहृतम् ॥",
+   "iast": "yattu kṛtsnavadekasminkārye saktamahaitukam |\natattvārthavadalpaṃ ca tattāmasamudāhṛtam",
+   "en": "And that knowledge which clings to one single effect as if it were the whole, without reason, without foundation in reality, and trivial, that knowledge is declared to be tamasic.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.23",
+   "chapter": 18,
+   "verse": 23,
+   "devanagari": "नियतं सङ्गरहितमरागद्वेषतः कृतम् ।\nअफलप्रेप्सुना कर्म यत्तत्सात्त्विकमुच्यते ॥",
+   "iast": "niyataṃ saṅgarahitamarāgadveṣataḥ kṛtam |\naphalaprepsunā karma yattatsāttvikamucyate",
+   "en": "An action which is ordained, free from attachment, and free from likes and dislikes, performed by one who has no desire for rewards, is said to be sattvic.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.24",
+   "chapter": 18,
+   "verse": 24,
+   "devanagari": "यत्तु कामेप्सुना कर्म साहंकारेण वा पुनः ।\nक्रियते बहुलायासं तद्राजसमुदाहृतम् ॥",
+   "iast": "yattu kāmepsunā karma sāhaṃkāreṇa vā punaḥ |\nkriyate bahulāyāsaṃ tadrājasamudāhṛtam",
+   "en": "But an action performed with much effort, by one who seeks to attain something for personal gain, or with a sense of ego, is declared to be rajasic.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.25",
+   "chapter": 18,
+   "verse": 25,
+   "devanagari": "अनुबन्धं क्षयं हिंसामनपेक्ष्य च पौरुषम् ।\nमोहादारभ्यते कर्म यत्तत्तामसमुच्यते ॥",
+   "iast": "anubandhaṃ kṣayaṃ hiṃsāmanapekṣya ca pauruṣam |\nmohādārabhyate karma yattattāmasamucyate",
+   "en": "And an action performed without consideration of consequences, with violence, or with disregard for one's own ability, and which is undertaken out of delusion, is said to be tamasic.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.26",
+   "chapter": 18,
+   "verse": 26,
+   "devanagari": "मुक्तसङ्गोऽनहंवादी धृत्युत्साहसमन्वितः ।\nसिद्ध्यसिद्ध्योर्निर्विकारः कर्ता सात्त्विक उच्यते ॥",
+   "iast": "muktasaṅgo'nahaṃvādī dhṛtyutsāhasamanvitaḥ |\nsiddhyasiddhyornirvikāraḥ kartā sāttvika ucyate",
+   "en": "A Sattvika doer is one who is free from attachment, has no ego, is endowed with courage and perseverance, and remains unmoved by success or failure.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.27",
+   "chapter": 18,
+   "verse": 27,
+   "devanagari": "रागी कर्मफलप्रेप्सुर्लुब्धो हिंसात्मकोऽशुचिः ।\nहर्षशोकान्वितः कर्ता राजसः परिकीर्तितः ॥",
+   "iast": "rāgī karmaphalaprepsurlubdho hiṃsātmako'śuciḥ |\nharṣaśokānvitaḥ kartā rājasaḥ parikīrtitaḥ",
+   "en": "The worker who is impassioned, eager for the fruits of his works, greedy, violent-natured, impure, and moved by joy and sorrow, is called rajas, or passionate.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.28",
+   "chapter": 18,
+   "verse": 28,
+   "devanagari": "अयुक्तः प्राकृतः स्तब्धः शठो नैष्कृतिकोऽलसः ।\nविषादी दीर्घसूत्री च कर्ता तामस उच्यते ॥",
+   "iast": "ayuktaḥ prākṛtaḥ stabdhaḥ śaṭho naiṣkṛtiko'lasaḥ |\nviṣādī dīrghasūtrī ca kartā tāmasa ucyate",
+   "en": "One who is ununited, crude, stubborn, cheating, and unrefined, and who is sorrowful and long-winded, is said to be a tamasic doer.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.29",
+   "chapter": 18,
+   "verse": 29,
+   "devanagari": "बुद्धेर्भेदं धृतेश्चैव गुणतस्त्रिविधं शृणु ।\nप्रोच्यमानमशेषेण पृथक्त्वेन धनञ्जय ॥",
+   "iast": "buddherbhedaṃ dhṛteścaiva guṇatastrividhaṃ śṛṇu |\nprocyamānamaśeṣeṇa pṛthaktvena dhanañjaya",
+   "en": "Now, learn about the three kinds of understanding and determination, according to the gunas, and hear about them distinctly and completely, O Dhananjaya.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.30",
+   "chapter": 18,
+   "verse": 30,
+   "devanagari": "प्रवृत्तिं च निवृत्तिं च कार्याकार्ये भयाभये ।\nबन्धं मोक्षं च या वेत्ति बुद्धिः सा पार्थ सात्त्विकी ॥",
+   "iast": "pravṛttiṃ ca nivṛttiṃ ca kāryākārye bhayābhaye |\nbandhaṃ mokṣaṃ ca yā vetti buddhiḥ sā pārtha sāttvikī",
+   "en": "That understanding which knows the path of action and the path of renunciation, what is to be done and what is not to be done, fear and fearlessness, bondage and liberation, is sattvic, O Partha.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.31",
+   "chapter": 18,
+   "verse": 31,
+   "devanagari": "यया धर्ममधर्मं च कार्यं चाकार्यमेव च ।\nअयथावत्प्रजानाति बुद्धिः सा पार्थ राजसी ॥",
+   "iast": "yayā dharmamadharmaṃ ca kāryaṃ cākāryameva ca |\nayathāvatprajānāti buddhiḥ sā pārtha rājasī",
+   "en": "That understanding which mistakenly understands righteousness and unrighteousness, and what should be done and what should not be done, is rajasic, O Partha.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.32",
+   "chapter": 18,
+   "verse": 32,
+   "devanagari": "अधर्मं धर्ममिति या मन्यते तमसावृता ।\nसर्वार्थान्विपरीतांश्च बुद्धिः सा पार्थ तामसी ॥",
+   "iast": "adharmaṃ dharmamiti yā manyate tamasāvṛtā |\nsarvārthānviparītāṃśca buddhiḥ sā pārtha tāmasī",
+   "en": "That understanding which, covered by darkness, considers unrighteousness to be righteousness, and which considers all things to be the opposite of what they truly are, is tamasic, O Partha.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.33",
+   "chapter": 18,
+   "verse": 33,
+   "devanagari": "धृत्या यया धारयते मनःप्राणेन्द्रियक्रियाः ।\nयोगेनाव्यभिचारिण्या धृतिः सा पार्थ सात्त्विकी ॥",
+   "iast": "dhṛtyā yayā dhārayate manaḥprāṇendriyakriyāḥ |\nyogenāvyabhicāriṇyā dhṛtiḥ sā pārtha sāttvikī",
+   "en": "That determination which, through yoga, sustains the mind, the life force, and the senses, and which is unshakeable, is sattvic, O Partha.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.34",
+   "chapter": 18,
+   "verse": 34,
+   "devanagari": "यया तु धर्मकामार्थान्धृत्या धारयतेऽर्जुन ।\nप्रसङ्गेन फलाकाङ्क्षी धृतिः सा पार्थ राजसी ॥",
+   "iast": "yayā tu dharmakāmārthāndhṛtyā dhārayate'rjuna |\nprasaṅgena phalākāṅkṣī dhṛtiḥ sā pārtha rājasī",
+   "en": "But that determination, O Arjuna, which is motivated by desire and attachment to fruitive action, and which is based on a longing for worldly possessions, is rajasic.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.35",
+   "chapter": 18,
+   "verse": 35,
+   "devanagari": "यया स्वप्नं भयं शोकं विषादं मदमेव च ।\nन विमुञ्चति दुर्मेधा धृतिः सा पार्थ तामसी ॥",
+   "iast": "yayā svapnaṃ bhayaṃ śokaṃ viṣādaṃ madameva ca |\nna vimuñcati durmedhā dhṛtiḥ sā pārtha tāmasī",
+   "en": "And that determination which is unable to give up sleep, fear, sorrow, despair, and arrogance, is tamasic, O Partha.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.36",
+   "chapter": 18,
+   "verse": 36,
+   "devanagari": "सुखं त्विदानीं त्रिविधं शृणु मे भरतर्षभ ।\nअभ्यासाद्रमते यत्र दुःखान्तं च निगच्छति ॥",
+   "iast": "sukhaṃ tvidānīṃ trividhaṃ śṛṇu me bharatarṣabha |\nabhyāsādramate yatra duḥkhāntaṃ ca nigacchati",
+   "en": "Now, O best of the Bharatas, hear from me about the three kinds of happiness, by which one comes to the end of suffering through practice.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.37",
+   "chapter": 18,
+   "verse": 37,
+   "devanagari": "यत्तदग्रे विषमिव परिणामेऽमृतोपमम् ।\nतत्सुखं सात्त्विकं प्रोक्तमात्मबुद्धिप्रसादजम् ॥",
+   "iast": "yattadagre viṣamiva pariṇāme'mṛtopamam |\ntatsukhaṃ sāttvikaṃ proktamātmabuddhiprasādajam",
+   "en": "That happiness which is like poison in the beginning but in the end is like nectar, and which arises from the calm of one's own mind, is said to be sattvic.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.38",
+   "chapter": 18,
+   "verse": 38,
+   "devanagari": "विषयेन्द्रियसंयोगाद्यत्तदग्रेऽमृतोपमम् ।\nपरिणामे विषमिव तत्सुखं राजसं स्मृतम् ॥",
+   "iast": "viṣayendriyasaṃyogādyattadagre'mṛtopamam |\npariṇāme viṣamiva tatsukhaṃ rājasaṃ smṛtam",
+   "en": "That happiness which is like nectar in the beginning but in the end is like poison, and which arises from the contact of the senses with their objects, is considered to be rajasic.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.39",
+   "chapter": 18,
+   "verse": 39,
+   "devanagari": "यदग्रे चानुबन्धे च सुखं मोहनमात्मनः ।\nनिद्रालस्यप्रमादोत्थं तत्तामसमुदाहृतम् ॥",
+   "iast": "yadagre cānubandhe ca sukhaṃ mohanamātmanaḥ |\nnidrālasyapramādotthaṃ tattāmasamudāhṛtam",
+   "en": "That happiness which, both in the beginning and in the end, deludes one's self, and which arises from sleep, laziness, and indulgence, is said to be tamasic.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.40",
+   "chapter": 18,
+   "verse": 40,
+   "devanagari": "न तदस्ति पृथिव्यां वा दिवि देवेषु वा पुनः ।\nसत्त्वं प्रकृतिजैर्मुक्तं यदेभिः स्यात्त्रिभिर्गुणैः ॥",
+   "iast": "na tadasti pṛthivyāṃ vā divi deveṣu vā punaḥ |\nsattvaṃ prakṛtijairmuktaṃ yadebhiḥ syāttribhirguṇaiḥ",
+   "en": "There is no being on earth or again in heaven among the gods that is free from these three qualities born of material nature, which arise from the gunas.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.41",
+   "chapter": 18,
+   "verse": 41,
+   "devanagari": "ब्राह्मणक्षत्रियविशां शूद्राणां च परन्तप ।\nकर्माणि प्रविभक्तानि स्वभावप्रभवैर्गुणैः ॥",
+   "iast": "brāhmaṇakṣatriyaviśāṃ śūdrāṇāṃ ca parantapa |\nkarmāṇi pravibhaktāni svabhāvaprabhavairguṇaiḥ",
+   "en": "The duties of Brahmins, Kshatriyas, Vaishyas, and Shudras are divided according to their innate qualities and tendencies, which are influenced by the three modes of material nature.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.42",
+   "chapter": 18,
+   "verse": 42,
+   "devanagari": "शमो दमस्तपः शौचं क्षान्तिरार्जवमेव च ।\nज्ञानं विज्ञानमास्तिक्यं ब्रह्मकर्म स्वभावजम् ॥",
+   "iast": "śamo damastapaḥ śaucaṃ kṣāntirārjavameva ca |\njñānaṃ vijñānamāstikyaṃ brahmakarma svabhāvajam",
+   "en": "Peacefulness, self-control, austerity, purity, tolerance, honesty, wisdom, knowledge, and faith in the existence of God are the natural duties of a Brahmin.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.43",
+   "chapter": 18,
+   "verse": 43,
+   "devanagari": "शौर्यं तेजो धृतिर्दाक्ष्यं युद्धे चाप्यपलायनम् ।\nदानमीश्वरभावश्च क्षात्रं कर्म स्वभावजम् ॥",
+   "iast": "śauryaṃ tejo dhṛtirdākṣyaṃ yuddhe cāpyapalāyanam |\ndānamīśvarabhāvaśca kṣātraṃ karma svabhāvajam",
+   "en": "Valor, vigor, firmness, and skill in battle, as well as not fleeing from the battlefield, are the natural duties born of the inherent nature of the warrior class.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.44",
+   "chapter": 18,
+   "verse": 44,
+   "devanagari": "कृषिगौरक्ष्यवाणिज्यं वैश्यकर्म स्वभावजम् ।\nपरिचर्यात्मकं कर्म शूद्रस्यापि स्वभावजम् ॥",
+   "iast": "kṛṣigaurakṣyavāṇijyaṃ vaiśyakarma svabhāvajam |\nparicaryātmakaṃ karma śūdrasyāpi svabhāvajam",
+   "en": "The duties of the vaishya class include agriculture, cow protection, and trade, all of which are born of their own nature, while the duty of the shudra class is service, which is also born of their own nature.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.45",
+   "chapter": 18,
+   "verse": 45,
+   "devanagari": "स्वे स्वे कर्मण्यभिरतः संसिद्धिं लभते नरः ।\nस्वकर्मनिरतः सिद्धिं यथा विन्दति तच्छृणु ॥",
+   "iast": "sve sve karmaṇyabhirataḥ saṃsiddhiṃ labhate naraḥ |\nsvakarmanirataḥ siddhiṃ yathā vindati tacchṛṇu",
+   "en": "By being devoted to one's own natural work, a person attains perfection, and listen to how one achieves success by being absorbed in one's own duty.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.46",
+   "chapter": 18,
+   "verse": 46,
+   "devanagari": "यतः प्रवृत्तिर्भूतानां येन सर्वमिदं ततम् ।\nस्वकर्मणा तमभ्यर्च्य सिद्धिं विन्दति मानवः ॥",
+   "iast": "yataḥ pravṛttirbhūtānāṃ yena sarvamidaṃ tatam |\nsvakarmaṇā tamabhyarcya siddhiṃ vindati mānavaḥ",
+   "en": "By worshipping Him with his own duty, man attains perfection, from whom all beings have come forth and by whom all this is pervaded.",
+   "origin": {
+    "en": "generated",
+    "hi": "generated",
+    "bn": "generated"
+   },
+   "hi": "जिससे सब प्राणी उत्पन्न हुए हैं और जिससे यह सारा जगत व्याप्त है, उस परमेश्वर की अपने कर्म द्वारा पूजा करके मनुष्य सिद्धि प्राप्त करता है।",
+   "bn": "যাঁর থেকে সব প্রাণীর উৎপত্তি এবং যিনি সমগ্র জগতে ব্যাপ্ত, নিজের কর্মের দ্বারা তাঁর পূজা করেই মানুষ সিদ্ধি লাভ করে।"
+  },
+  {
+   "ref": "18.47",
+   "chapter": 18,
+   "verse": 47,
+   "devanagari": "श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात् ।\nस्वभावनियतं कर्म कुर्वन्नाप्नोति किल्बिषम् ॥",
+   "iast": "śreyānsvadharmo viguṇaḥ paradharmātsvanuṣṭhitāt |\nsvabhāvaniyataṃ karma kurvannāpnoti kilbiṣam",
+   "en": "It is better to perform one's own duty imperfectly than to perform another's duty perfectly, for one who follows another's duty is liable to incur sin, whereas one who performs their own duty, as dictated by their nature, does not incur sin.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.48",
+   "chapter": 18,
+   "verse": 48,
+   "devanagari": "सहजं कर्म कौन्तेय सदोषमपि न त्यजेत् ।\nसर्वारम्भा हि दोषेण धूमेनाग्निरिवावृताः ॥",
+   "iast": "sahajaṃ karma kaunteya sadoṣamapi na tyajet |\nsarvārambhā hi doṣeṇa dhūmenāgnirivāvṛtāḥ",
+   "en": "One should not give up the duty to which one is born, though it is flawed, for all enterprises are imperfect, just as fire is covered by smoke.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.49",
+   "chapter": 18,
+   "verse": 49,
+   "devanagari": "असक्तबुद्धिः सर्वत्र जितात्मा विगतस्पृहः ।\nनैष्कर्म्यसिद्धिं परमां संन्यासेनाधिगच्छति ॥",
+   "iast": "asaktabuddhiḥ sarvatra jitātmā vigataspṛhaḥ |\nnaiṣkarmyasiddhiṃ paramāṃ saṃnyāsenādhigacchati",
+   "en": "One who has unattached intelligence, has conquered their mind, and has no desires, attains the supreme perfection of freedom from action through renunciation.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.50",
+   "chapter": 18,
+   "verse": 50,
+   "devanagari": "सिद्धिं प्राप्तो यथा ब्रह्म तथाप्नोति निबोध मे ।\nसमासेनैव कौन्तेय निष्ठा ज्ञानस्य या परा ॥",
+   "iast": "siddhiṃ prāpto yathā brahma tathāpnoti nibodha me |\nsamāsenaiva kaunteya niṣṭhā jñānasya yā parā",
+   "en": "Having attained perfection, one attains Brahman; learn from me, O son of Kunti, how one attains the highest state of knowledge.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.51",
+   "chapter": 18,
+   "verse": 51,
+   "devanagari": "बुद्ध्या विशुद्धया युक्तो धृत्यात्मानं नियम्य च ।\nशब्दादीन्विषयांस्त्यक्त्वा रागद्वेषौ व्युदस्य च ॥",
+   "iast": "buddhyā viśuddhayā yukto dhṛtyātmānaṃ niyamya ca |\nśabdādīnviṣayāṃstyaktvā rāgadveṣau vyudasya ca",
+   "en": "One who has attained a pure intellect and is self-controlled, having abandoned sound and other sense objects, and having renounced attachment and aversion, attains the state of a devotee.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.52",
+   "chapter": 18,
+   "verse": 52,
+   "devanagari": "विविक्तसेवी लघ्वाशी यतवाक्कायमानसः ।\nध्यानयोगपरो नित्यं वैराग्यं समुपाश्रितः ॥",
+   "iast": "viviktasevī laghvāśī yatavākkāyamānasaḥ |\ndhyānayogaparo nityaṃ vairāgyaṃ samupāśritaḥ",
+   "en": "Living in solitude, eating lightly, controlling body, mind, and speech, and being constantly absorbed in yoga and meditation, and having taken refuge in detachment.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.53",
+   "chapter": 18,
+   "verse": 53,
+   "devanagari": "अहंकारं बलं दर्पं कामं क्रोधं परिग्रहम् ।\nविमुच्य निर्ममः शान्तो ब्रह्मभूयाय कल्पते ॥",
+   "iast": "ahaṃkāraṃ balaṃ darpaṃ kāmaṃ krodhaṃ parigraham |\nvimucya nirmamaḥ śānto brahmabhūyāya kalpate",
+   "en": "Abandoning ego, strength, arrogance, desire, anger, and the sense of possession, one becomes peaceful, free from the sense of \"I\" and \"mine,\" and is fit for becoming one with God.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.54",
+   "chapter": 18,
+   "verse": 54,
+   "devanagari": "ब्रह्मभूतः प्रसन्नात्मा न शोचति न काङ्क्षति ।\nसमः सर्वेषु भूतेषु मद्भक्तिं लभते पराम् ॥",
+   "iast": "brahmabhūtaḥ prasannātmā na śocati na kāṅkṣati |\nsamaḥ sarveṣu bhūteṣu madbhaktiṃ labhate parām",
+   "en": "One who has become one with God is joyful, peaceful, and free from worldly sorrows and desires, and is equally disposed towards all living beings, and attains supreme devotion to Me.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.55",
+   "chapter": 18,
+   "verse": 55,
+   "devanagari": "भक्त्या मामभिजानाति यावान्यश्चास्मि तत्त्वतः ।\nततो मां तत्त्वतो ज्ञात्वा विशते तदनन्तरम् ॥",
+   "iast": "bhaktyā māmabhijānāti yāvānyaścāsmi tattvataḥ |\ntato māṃ tattvato jñātvā viśate tadanantaram",
+   "en": "Through devotion, one comes to know Me in reality, and having known Me in reality, one enters into Me immediately after that.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.56",
+   "chapter": 18,
+   "verse": 56,
+   "devanagari": "सर्वकर्माण्यपि सदा कुर्वाणो मद्व्यपाश्रयः ।\nमत्प्रसादादवाप्नोति शाश्वतं पदमव्ययम् ॥",
+   "iast": "sarvakarmāṇyapi sadā kurvāṇo madvyapāśrayaḥ |\nmatprasādādavāpnoti śāśvataṃ padamavyayam",
+   "en": "Even while performing all duties, if one takes refuge in Me, one achieves the eternal, imperishable state by My grace.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.57",
+   "chapter": 18,
+   "verse": 57,
+   "devanagari": "चेतसा सर्वकर्माणि मयि संन्यस्य मत्परः ।\nबुद्धियोगमुपाश्रित्य मच्चित्तः सततं भव ॥",
+   "iast": "cetasā sarvakarmāṇi mayi saṃnyasya matparaḥ |\nbuddhiyogamupāśritya maccittaḥ satataṃ bhava",
+   "en": "Mentally dedicating all actions to Me, having Me as the supreme goal, and taking refuge in the yoga of knowledge, always think of Me.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.58",
+   "chapter": 18,
+   "verse": 58,
+   "devanagari": "मच्चित्तः सर्वदुर्गाणि मत्प्रसादात्तरिष्यसि ।\nअथ चेत्त्वमहंकारान्न श्रोष्यसि विनङ्क्ष्यसि ॥",
+   "iast": "maccittaḥ sarvadurgāṇi matprasādāttariṣyasi |\natha cettvamahaṃkārānna śroṣyasi vinaṅkṣyasi",
+   "en": "Fixing your mind on Me, you will overcome all obstacles by My grace, and if you do not listen due to ego, you will be bound by your nature.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.59",
+   "chapter": 18,
+   "verse": 59,
+   "devanagari": "यदहंकारमाश्रित्य न योत्स्य इति मन्यसे ।\nमिथ्यैष व्यवसायस्ते प्रकृतिस्त्वां नियोक्ष्यति ॥",
+   "iast": "yadahaṃkāramāśritya na yotsya iti manyase |\nmithyaiṣa vyavasāyaste prakṛtistvāṃ niyokṣyati",
+   "en": "If you think, \"I will not fight, relying on my ego,\" this resolve of yours is false, for your nature will compel you to act.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.60",
+   "chapter": 18,
+   "verse": 60,
+   "devanagari": "स्वभावजेन कौन्तेय निबद्धः स्वेन कर्मणा ।\nकर्तुं नेच्छसि यन्मोहात्करिष्यस्यवशोपि तत् ॥",
+   "iast": "svabhāvajena kaunteya nibaddhaḥ svena karmaṇā |\nkartuṃ necchasi yanmohātkariṣyasyavaśopi tat",
+   "en": "Bound by your own nature, you will do what you do not wish to do, helplessly, due to delusion.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.61",
+   "chapter": 18,
+   "verse": 61,
+   "devanagari": "ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति ।\nभ्रामयन्सर्वभूतानि यन्त्रारूढानि मायया ॥",
+   "iast": "īśvaraḥ sarvabhūtānāṃ hṛddeśe'rjuna tiṣṭhati |\nbhrāmayansarvabhūtāni yantrārūḍhāni māyayā",
+   "en": "The Lord dwells in the hearts of all beings, Arjuna, causing them to revolve as if mounted on a machine, by His power of illusion.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.62",
+   "chapter": 18,
+   "verse": 62,
+   "devanagari": "तमेव शरणं गच्छ सर्वभावेन भारत ।\nतत्प्रसादात्परां शान्तिं स्थानं प्राप्स्यसि शाश्वतम् ॥",
+   "iast": "tameva śaraṇaṃ gaccha sarvabhāvena bhārata |\ntatprasādātparāṃ śāntiṃ sthānaṃ prāpsyasi śāśvatam",
+   "en": "Take refuge in Him alone, with all your being, O descendant of Bharata, and by His grace, you will attain supreme peace and eternal abode.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.63",
+   "chapter": 18,
+   "verse": 63,
+   "devanagari": "इति ते ज्ञानमाख्यातं गुह्याद्गुह्यतरं मया ।\nविमृश्यैतदशेषेण यथेच्छसि तथा कुरु ॥",
+   "iast": "iti te jñānamākhyātaṃ guhyādguhyataraṃ mayā |\nvimṛśyaitadaśeṣeṇa yathecchasi tathā kuru",
+   "en": "Thus, I have imparted to you this knowledge, more secret than secrecy itself; reflect on it fully, and then act as you wish.",
+   "origin": {
+    "en": "generated",
+    "hi": "generated",
+    "bn": "generated"
+   },
+   "hi": "इस प्रकार मैंने तुम्हें गोपनीय से भी अधिक गोपनीय ज्ञान दिया है। इस पर पूरी तरह विचार करो, फिर जैसा चाहो वैसा करो।",
+   "bn": "এইভাবে আমি তোমাকে গোপনীয়ের চেয়েও গোপনীয় জ্ঞান দিলাম। এটি সম্পূর্ণ ভেবে দেখো, তারপর যেমন চাও তেমন করো।"
+  },
+  {
+   "ref": "18.64",
+   "chapter": 18,
+   "verse": 64,
+   "devanagari": "सर्वगुह्यतमं भूयः शृणु मे परमं वचः ।\nइष्टोऽसि मे दृढमिति ततो वक्ष्यामि ते हितम् ॥",
+   "iast": "sarvaguhyatamaṃ bhūyaḥ śṛṇu me paramaṃ vacaḥ |\niṣṭo'si me dṛḍhamiti tato vakṣyāmi te hitam",
+   "en": "The Supreme Lord said: Listen again to My supreme word, which I shall speak to you, who are very dear to Me, for your benefit.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.65",
+   "chapter": 18,
+   "verse": 65,
+   "devanagari": "मन्मना भव मद्भक्तो मद्याजी मां नमस्कुरु ।\nमामेवैष्यसि सत्यं ते प्रतिजाने प्रियोऽसि मे ॥",
+   "iast": "manmanā bhava madbhakto madyājī māṃ namaskuru |\nmāmevaiṣyasi satyaṃ te pratijāne priyo'si me",
+   "en": "The Supreme Lord said: Always think of Me, become My devotee, offer obeisance to Me, and surrender to Me alone. I promise you that you will reach Me, for you are very dear to Me.",
+   "origin": {
+    "en": "generated",
+    "hi": "generated",
+    "bn": "generated"
+   },
+   "hi": "मुझमें मन लगाओ, मेरे भक्त बनो, मेरी पूजा करो और मुझे नमस्कार करो। ऐसा करने से तुम मुझे ही प्राप्त होगे — यह मैं तुमसे सत्य प्रतिज्ञा करता हूँ, क्योंकि तुम मेरे प्रिय हो।",
+   "bn": "আমাতে মন দাও, আমার ভক্ত হও, আমার পূজা করো, আমাকে প্রণাম করো। তাহলে তুমি আমাকেই পাবে — আমি সত্য প্রতিজ্ঞা করছি, কারণ তুমি আমার প্রিয়।"
+  },
+  {
+   "ref": "18.66",
+   "chapter": 18,
+   "verse": 66,
+   "devanagari": "सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज ।\nअहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः ॥",
+   "iast": "sarvadharmānparityajya māmekaṃ śaraṇaṃ vraja |\nahaṃ tvāṃ sarvapāpebhyo mokṣyayiṣyāmi mā śucaḥ",
+   "en": "The Supreme Lord said: Abandoning all duties, take shelter of Me alone. I shall liberate you from all sins; do not grieve.",
+   "origin": {
+    "en": "generated",
+    "hi": "generated",
+    "bn": "generated"
+   },
+   "hi": "सब धर्मों को छोड़कर केवल मेरी शरण में आओ। मैं तुम्हें सब पापों से मुक्त कर दूँगा, शोक मत करो।",
+   "bn": "সব ধর্ম পরিত্যাগ করে কেবল আমার শরণ নাও। আমি তোমাকে সব পাপ থেকে মুক্ত করব, শোক কোরো না।"
+  },
+  {
+   "ref": "18.67",
+   "chapter": 18,
+   "verse": 67,
+   "devanagari": "इदं ते नातपस्काय नाभक्ताय कदाचन ।\nन चाशुश्रूषवे वाच्यं न च मां योऽभ्यसूयति ॥",
+   "iast": "idaṃ te nātapaskāya nābhaktāya kadācana |\nna cāśuśrūṣave vācyaṃ na ca māṃ yo'bhyasūyati",
+   "en": "This should never be spoken by you to one who is not austere, nor to one who is not a devotee, nor to one who does not perform sacrifices, nor to one who does not respect Me.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.68",
+   "chapter": 18,
+   "verse": 68,
+   "devanagari": "य इदं परमं गुह्यं मद्भक्तेष्वभिधास्यति ।\nभक्तिं मयि परां कृत्वा मामेवैष्यत्यसंशयः ॥",
+   "iast": "ya idaṃ paramaṃ guhyaṃ madbhakteṣvabhidhāsyati |\nbhaktiṃ mayi parāṃ kṛtvā māmevaiṣyatyasaṃśayaḥ",
+   "en": "The Supreme Lord said: One who explains this supreme secret to My devotees, showing the highest devotion to Me, will come to Me without any doubt.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.69",
+   "chapter": 18,
+   "verse": 69,
+   "devanagari": "न च तस्मान्मनुष्येषु कश्चिन्मे प्रियकृत्तमः ।\nभविता न च मे तस्मादन्यः प्रियतरो भुवि ॥",
+   "iast": "na ca tasmānmanuṣyeṣu kaścinme priyakṛttamaḥ |\nbhavitā na ca me tasmādanyaḥ priyataro bhuvi",
+   "en": "The Supreme Lord said: There is no one among men who is more dear to Me than he, nor will there be anyone more dear to Me than he in the future.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.70",
+   "chapter": 18,
+   "verse": 70,
+   "devanagari": "अध्येष्यते च य इमं धर्म्यं संवादमावयोः ।\nज्ञानयज्ञेन तेनाहमिष्टः स्यामिति मे मतिः ॥",
+   "iast": "adhyeṣyate ca ya imaṃ dharmyaṃ saṃvādamāvayoḥ |\njñānayajñena tenāhamiṣṭaḥ syāmiti me matiḥ",
+   "en": "The Supreme Lord said: And I declare that one who studies this sacred dialogue of ours, by the sacrifice of knowledge, will worship Me.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.71",
+   "chapter": 18,
+   "verse": 71,
+   "devanagari": "श्रद्धावाननसूयश्च शृणुयादपि यो नरः ।\nसोऽपि मुक्तः शुभाँल्लोकान्प्राप्नुयात्पुण्यकर्मणाम् ॥",
+   "iast": "śraddhāvānanasūyaśca śṛṇuyādapi yo naraḥ |\nso'pi muktaḥ śubhā.Nllokānprāpnuyātpuṇyakarmaṇām",
+   "en": "The Supreme Lord said: Even one who listens with faith and without envy becomes free and attains the auspicious planets of those who perform pious activities.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.72",
+   "chapter": 18,
+   "verse": 72,
+   "devanagari": "कच्चिदेतच्छ्रुतं पार्थ त्वयैकाग्रेण चेतसा ।\nकच्चिदज्ञानसम्मोहः प्रनष्टस्ते धनञ्जय ॥",
+   "iast": "kaccidetacchrutaṃ pārtha tvayaikāgreṇa cetasā |\nkaccidajñānasammohaḥ pranaṣṭaste dhanañjaya",
+   "en": "Arjuna said: My dear Lord, by Your mercy, I have heard this supreme and most confidential dialogue. My illusion is now gone, and I have gained knowledge.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.73",
+   "chapter": 18,
+   "verse": 73,
+   "devanagari": "अर्जुन उवाच ।\nनष्टो मोहः स्मृतिर्लब्धा त्वत्प्रसादान्मयाच्युत ।\nस्थितोऽस्मि गतसन्देहः करिष्ये वचनं तव ॥",
+   "iast": "arjuna uvāca |\nnaṣṭo mohaḥ smṛtirlabdhā tvatprasādānmayācyuta |\nsthito'smi gatasandehaḥ kariṣye vacanaṃ tava",
+   "en": "Arjuna said: My illusion is destroyed, and I have gained knowledge. I shall do as You say, for my doubts are dispelled.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.74",
+   "chapter": 18,
+   "verse": 74,
+   "devanagari": "सञ्जय उवाच ।\nइत्यहं वासुदेवस्य पार्थस्य च महात्मनः ।\nसंवादमिममश्रौषमद्भुतं रोमहर्षणम् ॥",
+   "iast": "sañjaya uvāca |\nityahaṃ vāsudevasya pārthasya ca mahātmanaḥ |\nsaṃvādamimamaśrauṣamadbhutaṃ romaharṣaṇam",
+   "en": "Sanjaya said: Thus I have heard this wonderful conversation between Lord Krishna and Arjuna, which causes my hair to stand on end.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.75",
+   "chapter": 18,
+   "verse": 75,
+   "devanagari": "व्यासप्रसादाच्छ्रुतवानेतद्गुह्यमहं परम् ।\nयोगं योगेश्वरात्कृष्णात्साक्षात्कथयतः स्वयम् ॥",
+   "iast": "vyāsaprasādācchrutavānetadguhyamahaṃ param |\nyogaṃ yogeśvarātkṛṣṇātsākṣātkathayataḥ svayam",
+   "en": "Sanjaya said: By the mercy of Vyasa, I have heard this most confidential and supreme secret, this yoga, directly from Lord Krishna, the Lord of yoga Himself.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.76",
+   "chapter": 18,
+   "verse": 76,
+   "devanagari": "राजन्संस्मृत्य संस्मृत्य संवादमिममद्भुतम् ।\nकेशवार्जुनयोः पुण्यं हृष्यामि च मुहुर्मुहुः ॥",
+   "iast": "rājansaṃsmṛtya saṃsmṛtya saṃvādamimamadbhutam |\nkeśavārjunayoḥ puṇyaṃ hṛṣyāmi ca muhurmuhuḥ",
+   "en": "Remembering and remembering this wonderful conversation between Kesava and Arjuna, I am delighted again and again.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.77",
+   "chapter": 18,
+   "verse": 77,
+   "devanagari": "तच्च संस्मृत्य संस्मृत्य रूपमत्यद्भुतं हरेः ।\nविस्मयो मे महान् राजन्हृष्यामि च पुनः पुनः ॥",
+   "iast": "tacca saṃsmṛtya saṃsmṛtya rūpamatyadbhutaṃ hareḥ |\nvismayo me mahān rājanhṛṣyāmi ca punaḥ punaḥ",
+   "en": "Remembering and remembering that wonderful form of the Lord, I am filled with great wonder, and I rejoice again and again.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "18.78",
+   "chapter": 18,
+   "verse": 78,
+   "devanagari": "यत्र योगेश्वरः कृष्णो यत्र पार्थो धनुर्धरः ।\nतत्र श्रीर्विजयो भूतिर्ध्रुवा नीतिर्मतिर्मम ॥",
+   "iast": "yatra yogeśvaraḥ kṛṣṇo yatra pārtho dhanurdharaḥ |\ntatra śrīrvijayo bhūtirdhruvā nītirmatirmama",
+   "en": "Wherever there is Krishna, the Master of yoga, and wherever there is Arjuna, the wielder of the bow, there will be prosperity, victory, happiness, and perpetual righteousness, and this is my conviction.",
+   "origin": {
+    "en": "generated",
+    "hi": "generated",
+    "bn": "generated"
+   },
+   "hi": "जहाँ योगेश्वर श्रीकृष्ण हैं और जहाँ धनुर्धर अर्जुन हैं, वहीं श्री, विजय, ऐश्वर्य और अटल नीति है — ऐसा मेरा मत है।",
+   "bn": "যেখানে যোগেশ্বর শ্রীকৃষ্ণ এবং যেখানে ধনুর্ধর অর্জুন, সেখানেই শ্রী, বিজয়, ঐশ্বর্য ও অটল নীতি — এই আমার বিশ্বাস।"
+  }
+ ]
+}

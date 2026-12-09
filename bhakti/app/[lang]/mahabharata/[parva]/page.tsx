@@ -1,0 +1,38 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import type { Metadata } from "next";
+import { nameIn, parva } from "@/lib/content";
+import { isLang, num, t, type Lang } from "@/lib/i18n";
+
+export function generateMetadata({ params }: { params: { parva: string } }): Metadata {
+  const p = parva(params.parva);
+  return { title: p ? `Mahabharata · ${p.en}` : "Mahabharata" };
+}
+
+export default function ParvaPage({ params }: { params: { lang: string; parva: string } }) {
+  const lang = (isLang(params.lang) ? params.lang : "en") as Lang;
+  const p = parva(params.parva);
+  if (!p) notFound();
+  const d = t(lang);
+  return (
+    <div className="wrap">
+      <p className="crumbs"><Link href={`/${lang}/mahabharata`}>{d.mahabharata.title}</Link> / {nameIn(p, lang)}</p>
+      <header className="page-top">
+        <span className="deva-title" lang="sa">{p.sa}</span>
+        <h1>{nameIn(p, lang)}</h1>
+        <p className="mono">{num(p.sections.length, lang)} {d.mahabharata.sections}</p>
+      </header>
+      <ol className="toc" style={{ padding: "24px 0" }}>
+        {p.sections.map((s) => (
+          <li key={s.n}>
+            <Link href={`/${lang}/mahabharata/${p.slug}/${s.n}`}>
+              <span className="n">{s.n}</span>
+              <span>{s.paras[0].slice(0, 70)}…</span>
+            </Link>
+          </li>
+        ))}
+      </ol>
+      <p className="mono muted">{d.mahabharata.credit}</p>
+    </div>
+  );
+}
