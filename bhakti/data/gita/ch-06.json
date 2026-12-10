@@ -1,0 +1,542 @@
+{
+ "chapter": 6,
+ "verses": [
+  {
+   "ref": "6.1",
+   "chapter": 6,
+   "verse": 1,
+   "devanagari": "श्रीभगवानुवाच ।\nअनाश्रितः कर्मफलं कार्यं कर्म करोति यः ।\nस संन्यासी च योगी च न निरग्निर्न चाक्रियः ॥",
+   "iast": "śrībhagavānuvāca |\nanāśritaḥ karmaphalaṃ kāryaṃ karma karoti yaḥ |\nsa saṃnyāsī ca yogī ca na niragnirna cākriyaḥ",
+   "en": "The Blessed Lord said: One who performs their duty without depending on the results of their actions is both a renouncer and a yogi, and not one who has merely given up their sacred fire or who does not perform their duty.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.2",
+   "chapter": 6,
+   "verse": 2,
+   "devanagari": "यं संन्यासमिति प्राहुर्योगं तं विद्धि पाण्डव ।\nन ह्यसंन्यस्तसङ्कल्पो योगी भवति कश्चन ॥",
+   "iast": "yaṃ saṃnyāsamiti prāhuryogaṃ taṃ viddhi pāṇḍava |\nna hyasaṃnyastasaṅkalpo yogī bhavati kaścana",
+   "en": "That which they call renunciation, know it to be yoga, O son of Pandu; for no one becomes a yogi who has not renounced their selfish thoughts.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.3",
+   "chapter": 6,
+   "verse": 3,
+   "devanagari": "आरुरुक्षोर्मुनेर्योगं कर्म कारणमुच्यते ।\nयोगारूढस्य तस्यैव शमः कारणमुच्यते ॥",
+   "iast": "ārurukṣormuneryogaṃ karma kāraṇamucyate |\nyogārūḍhasya tasyaiva śamaḥ kāraṇamucyate",
+   "en": "For one who is ascending the path of yoga, work is said to be the means; and for one who has ascended the path of yoga, cessation of work is said to be the means.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.4",
+   "chapter": 6,
+   "verse": 4,
+   "devanagari": "यदा हि नेन्द्रियार्थेषु न कर्मस्वनुषज्जते ।\nसर्वसङ्कल्पसंन्यासी योगारूढस्तदोच्यते ॥",
+   "iast": "yadā hi nendriyārtheṣu na karmasvanuṣajjate |\nsarvasaṅkalpasaṃnyāsī yogārūḍhastadocyate",
+   "en": "For one who has conquered the mind, the Supersoul is already reached, for he has attained tranquility by virtue of having controlled the mind, and by having overcome the effects of the modes of material nature, he has achieved a stable and peaceful life, free from the reactions of karma.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.5",
+   "chapter": 6,
+   "verse": 5,
+   "devanagari": "उद्धरेदात्मनात्मानं नात्मानमवसादयेत् ।\nआत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः ॥",
+   "iast": "uddharedātmanātmānaṃ nātmānamavasādayet |\nātmaiva hyātmano bandhurātmaiva ripurātmanaḥ",
+   "en": "One must deliver himself with the help of his mind, and not degrade himself, for the mind alone is one's friend and enemy, and it is the mind that can help one achieve self-realization and liberation.",
+   "origin": {
+    "en": "generated",
+    "hi": "generated",
+    "bn": "generated"
+   },
+   "hi": "मनुष्य अपने द्वारा अपना उद्धार करे, स्वयं को नीचे न गिराए; क्योंकि मनुष्य स्वयं ही अपना मित्र है और स्वयं ही अपना शत्रु।",
+   "bn": "মানুষ নিজেই নিজেকে উদ্ধার করুক, নিজেকে অধঃপতিত না করুক; কারণ মানুষ নিজেই নিজের বন্ধু, নিজেই নিজের শত্রু।"
+  },
+  {
+   "ref": "6.6",
+   "chapter": 6,
+   "verse": 6,
+   "devanagari": "बन्धुरात्मात्मनस्तस्य येनात्मैवात्मना जितः ।\nअनात्मनस्तु शत्रुत्वे वर्तेतात्मैव शत्रुवत् ॥",
+   "iast": "bandhurātmātmanastasya yenātmaivātmanā jitaḥ |\nanātmanastu śatrutve vartetātmaiva śatruvat",
+   "en": "For one who has conquered the mind, the mind is the best of friends, but for one who has failed to do so, the mind remains the greatest enemy, leading to bondage and suffering.",
+   "origin": {
+    "en": "generated",
+    "hi": "generated",
+    "bn": "generated"
+   },
+   "hi": "जिसने अपने मन को जीत लिया है, उसके लिए मन सबसे अच्छा मित्र है; पर जो ऐसा नहीं कर पाया, उसके लिए वही मन शत्रु के समान है।",
+   "bn": "যিনি মনকে জয় করেছেন, মন তাঁর পরম বন্ধু; কিন্তু যিনি পারেননি, তাঁর কাছে সেই মনই শত্রুর মতো।"
+  },
+  {
+   "ref": "6.7",
+   "chapter": 6,
+   "verse": 7,
+   "devanagari": "जितात्मनः प्रशान्तस्य परमात्मा समाहितः ।\nशीतोष्णसुखदुःखेषु तथा मानापमानयोः ॥",
+   "iast": "jitātmanaḥ praśāntasya paramātmā samāhitaḥ |\nśītoṣṇasukhaduḥkheṣu tathā mānāpamānayoḥ",
+   "en": "One who has conquered the mind and is self-controlled, is always united with the Supersoul, and is undisturbed by the dualities of life, such as heat and cold, pleasure and pain, and honor and dishonor.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.8",
+   "chapter": 6,
+   "verse": 8,
+   "devanagari": "ज्ञानविज्ञानतृप्तात्मा कूटस्थो विजितेन्द्रियः ।\nयुक्त इत्युच्यते योगी समलोष्टाश्मकाञ्चनः ॥",
+   "iast": "jñānavijñānatṛptātmā kūṭastho vijitendriyaḥ |\nyukta ityucyate yogī samaloṣṭāśmakāñcanaḥ",
+   "en": "A person is considered a yogi when, with a tranquil mind, he is satisfied in knowledge and realization, has controlled the senses, and is steadfast in his determination, unattached to worldly possessions, and free from the dualities of life.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.9",
+   "chapter": 6,
+   "verse": 9,
+   "devanagari": "सुहृन्मित्रार्युदासीनमध्यस्थद्वेष्यबन्धुषु ।\nसाधुष्वपि च पापेषु समबुद्धिर्विशिष्यते ॥",
+   "iast": "suhṛnmitrāryudāsīnamadhyasthadveṣyabandhuṣu |\nsādhuṣvapi ca pāpeṣu samabuddhirviśiṣyate",
+   "en": "A yogi is considered superior when, with an equal mind, he views friends, enemies, neutral parties, mediators, haters, relatives, the virtuous, and the sinful, with an unbiased and compassionate attitude.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.10",
+   "chapter": 6,
+   "verse": 10,
+   "devanagari": "योगी युञ्जीत सततमात्मानं रहसि स्थितः ।\nएकाकी यतचित्तात्मा निराशीरपरिग्रहः ॥",
+   "iast": "yogī yuñjīta satatamātmānaṃ rahasi sthitaḥ |\nekākī yatacittātmā nirāśīraparigrahaḥ",
+   "en": "A yogi should always try to concentrate his mind, in a secluded place, alone and with controlled mind and body, free from desires and possessions, and with a heart fixed on the Supreme.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.11",
+   "chapter": 6,
+   "verse": 11,
+   "devanagari": "शुचौ देशे प्रतिष्ठाप्य स्थिरमासनमात्मनः ।\nनात्युच्छ्रितं नातिनीचं चैलाजिनकुशोत्तरम् ॥",
+   "iast": "śucau deśe pratiṣṭhāpya sthiramāsanamātmanaḥ |\nnātyucchritaṃ nātinīcaṃ cailājinakuśottaram",
+   "en": "To practice yoga, one should sit in a sacred and clean place, on a seat that is not too high or too low, covered with a cloth, a deerskin, and a layer of kusha grass.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.12",
+   "chapter": 6,
+   "verse": 12,
+   "devanagari": "तत्रैकाग्रं मनः कृत्वा यतचित्तेन्द्रियक्रियः ।\nउपविश्यासने युञ्ज्याद्योगमात्मविशुद्धये ॥",
+   "iast": "tatraikāgraṃ manaḥ kṛtvā yatacittendriyakriyaḥ |\nupaviśyāsane yuñjyādyogamātmaviśuddhaye",
+   "en": "Sitting on the seat, one should concentrate the mind and control the senses, and, with a steady and tranquil mind, engage in the practice of yoga for the purification of the heart.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.13",
+   "chapter": 6,
+   "verse": 13,
+   "devanagari": "समं कायशिरोग्रीवं धारयन्नचलं स्थिरः ।\nसम्प्रेक्ष्य नासिकाग्रं स्वं दिशश्चानवलोकयन् ॥",
+   "iast": "samaṃ kāyaśirogrīvaṃ dhārayannacalaṃ sthiraḥ |\nsamprekṣya nāsikāgraṃ svaṃ diśaścānavalokayan",
+   "en": "One should sit straight, with the body, neck, and head in a straight line, and gaze at the tip of the nose, without looking around, and with a steady and controlled mind.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.14",
+   "chapter": 6,
+   "verse": 14,
+   "devanagari": "प्रशान्तात्मा विगतभीर्ब्रह्मचारिव्रते स्थितः ।\nमनः संयम्य मच्चित्तो युक्त आसीत मत्परः ॥",
+   "iast": "praśāntātmā vigatabhīrbrahmacārivrate sthitaḥ |\nmanaḥ saṃyamya maccitto yukta āsīta matparaḥ",
+   "en": "With a tranquil mind, one should sit in a steady posture, with the mind controlled and fixed on the Supreme, and, with a steady and controlled breath, engage in the practice of yoga.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.15",
+   "chapter": 6,
+   "verse": 15,
+   "devanagari": "युञ्जन्नेवं सदात्मानं योगी नियतमानसः ।\nशान्तिं निर्वाणपरमां मत्संस्थामधिगच्छति ॥",
+   "iast": "yuñjannevaṃ sadātmānaṃ yogī niyatamānasaḥ |\nśāntiṃ nirvāṇaparamāṃ matsaṃsthāmadhigacchati",
+   "en": "Thus, with a steady and controlled mind, a yogi, always engaged in the practice of yoga, achieves the highest state of peace and liberation, which is the ultimate goal of life.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.16",
+   "chapter": 6,
+   "verse": 16,
+   "devanagari": "नात्यश्नतस्तु योगोऽस्ति न चैकान्तमनश्नतः ।\nन चातिस्वप्नशीलस्य जाग्रतो नैव चार्जुन ॥",
+   "iast": "nātyaśnatastu yogo'sti na caikāntamanaśnataḥ |\nna cātisvapnaśīlasya jāgrato naiva cārjuna",
+   "en": "Yoga is not for one who eats too much, nor for one who eats too little; it is not for one who sleeps too much, nor for one who is always awake, O Arjuna.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.17",
+   "chapter": 6,
+   "verse": 17,
+   "devanagari": "युक्ताहारविहारस्य युक्तचेष्टस्य कर्मसु ।\nयुक्तस्वप्नावबोधस्य योगो भवति दुःखहा ॥",
+   "iast": "yuktāhāravihārasya yuktaceṣṭasya karmasu |\nyuktasvapnāvabodhasya yogo bhavati duḥkhahā",
+   "en": "Yoga becomes the cause of the destruction of sorrow for one who is moderate in eating, recreation, and work, and who is moderate in sleep and wakefulness.",
+   "origin": {
+    "en": "generated",
+    "hi": "generated",
+    "bn": "generated"
+   },
+   "hi": "जिसका आहार-विहार, कर्मों में प्रयत्न, सोना और जागना संतुलित है, उसके लिए योग दुःखों का नाश करने वाला होता है।",
+   "bn": "যাঁর আহার-বিহার, কাজে চেষ্টা, ঘুম ও জাগরণ পরিমিত, যোগ তাঁর সব দুঃখ দূর করে।"
+  },
+  {
+   "ref": "6.18",
+   "chapter": 6,
+   "verse": 18,
+   "devanagari": "यदा विनियतं चित्तमात्मन्येवावतिष्ठते ।\nनिःस्पृहः सर्वकामेभ्यो युक्त इत्युच्यते तदा ॥",
+   "iast": "yadā viniyataṃ cittamātmanyevāvatiṣṭhate |\nniḥspṛhaḥ sarvakāmebhyo yukta ityucyate tadā",
+   "en": "When the mind is restrained in the Self alone, and is free from all desires, then it is said to be united, for the yogi has attained peace.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.19",
+   "chapter": 6,
+   "verse": 19,
+   "devanagari": "यथा दीपो निवातस्थो नेङ्गते सोपमा स्मृता ।\nयोगिनो यतचित्तस्य युञ्जतो योगमात्मनः ॥",
+   "iast": "yathā dīpo nivātastho neṅgate sopamā smṛtā |\nyogino yatacittasya yuñjato yogamātmanaḥ",
+   "en": "As a lamp in a windless place does not flicker, so the yogi, whose mind is controlled, and who has attained peace, is not disturbed by the mind.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.20",
+   "chapter": 6,
+   "verse": 20,
+   "devanagari": "यत्रोपरमते चित्तं निरुद्धं योगसेवया ।\nयत्र चैवात्मनात्मानं पश्यन्नात्मनि तुष्यति ॥",
+   "iast": "yatroparamate cittaṃ niruddhaṃ yogasevayā |\nyatra caivātmanātmānaṃ paśyannātmani tuṣyati",
+   "en": "When the mind is restrained by the practice of yoga, and the Self is seen in the Self, then the yogi attains peace, and is satisfied with the Self.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.21",
+   "chapter": 6,
+   "verse": 21,
+   "devanagari": "सुखमात्यन्तिकं यत्तद् बुद्धिग्राह्यमतीन्द्रियम् ।\nवेत्ति यत्र न चैवायं स्थितश्चलति तत्त्वतः ॥",
+   "iast": "sukhamātyantikaṃ yattad buddhigrāhyamatīndriyam |\nvetti yatra na caivāyaṃ sthitaścalati tattvataḥ",
+   "en": "The happiness that is beyond the senses, and is attainable by the intellect, is known by the yogi, who is not attached to anything, and is not disturbed by anything.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.22",
+   "chapter": 6,
+   "verse": 22,
+   "devanagari": "यं लब्ध्वा चापरं लाभं मन्यते नाधिकं ततः ।\nयस्मिन्स्थितो न दुःखेन गुरुणापि विचाल्यते ॥",
+   "iast": "yaṃ labdhvā cāparaṃ lābhaṃ manyate nādhikaṃ tataḥ |\nyasminsthito na duḥkhena guruṇāpi vicālyate",
+   "en": "When one has attained this happiness, they consider no other gain to be greater, and they are not shaken by any sorrow, even if it is great.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.23",
+   "chapter": 6,
+   "verse": 23,
+   "devanagari": "तं विद्याद् दुःखसंयोगवियोगं योगसंज्ञितम् ।\nस निश्चयेन योक्तव्यो योगोऽनिर्विण्णचेतसा ॥",
+   "iast": "taṃ vidyād duḥkhasaṃyogaviyogaṃ yogasaṃjñitam |\nsa niścayena yoktavyo yogo'nirviṇṇacetasā",
+   "en": "This yoga, which is the separation from the union with suffering, should be practiced with determination, and with a mind that is not despondent.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.24",
+   "chapter": 6,
+   "verse": 24,
+   "devanagari": "सङ्कल्पप्रभवान्कामांस्त्यक्त्वा सर्वानशेषतः ।\nमनसैवेन्द्रियग्रामं विनियम्य समन्ततः ॥",
+   "iast": "saṅkalpaprabhavānkāmāṃstyaktvā sarvānaśeṣataḥ |\nmanasaivendriyagrāmaṃ viniyamya samantataḥ",
+   "en": "One should abandon all desires, which are born of imagination, and should restrain the group of senses with the mind, from all sides.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.25",
+   "chapter": 6,
+   "verse": 25,
+   "devanagari": "शनैः शनैरुपरमेद् बुद्ध्या धृतिगृहीतया ।\nआत्मसंस्थं मनः कृत्वा न किञ्चिदपि चिन्तयेत् ॥",
+   "iast": "śanaiḥ śanairuparamed buddhyā dhṛtigṛhītayā |\nātmasaṃsthaṃ manaḥ kṛtvā na kiñcidapi cintayet",
+   "en": "One should gradually attain peace, by means of the intellect, with patience, and should not think of anything else, having made the mind steady in the Self.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.26",
+   "chapter": 6,
+   "verse": 26,
+   "devanagari": "यतो यतो निश्चरति मनश्चञ्चलमस्थिरम् ।\nततस्ततो नियम्यैतदात्मन्येव वशं नयेत् ॥",
+   "iast": "yato yato niścarati manaścañcalamasthiram |\ntatastato niyamyaitadātmanyeva vaśaṃ nayet",
+   "en": "Wherever the mind wanders, one should restrain it, and bring it back to the Self, for the mind is restless, and unsteady.",
+   "origin": {
+    "en": "generated",
+    "hi": "generated",
+    "bn": "generated"
+   },
+   "hi": "यह चंचल और अस्थिर मन जहाँ-जहाँ भटके, वहाँ-वहाँ से उसे रोककर बार-बार आत्मा में ही लगाना चाहिए।",
+   "bn": "চঞ্চল ও অস্থির মন যেখানে যেখানে ছুটে যায়, সেখান থেকে তাকে ফিরিয়ে এনে বারবার আত্মায় স্থির করতে হবে।"
+  },
+  {
+   "ref": "6.27",
+   "chapter": 6,
+   "verse": 27,
+   "devanagari": "प्रशान्तमनसं ह्येनं योगिनं सुखमुत्तमम् ।\nउपैति शान्तरजसं ब्रह्मभूतमकल्मषम् ॥",
+   "iast": "praśāntamanasaṃ hyenaṃ yoginaṃ sukhamuttamam |\nupaiti śāntarajasaṃ brahmabhūtamakalmaṣam",
+   "en": "The yogi, whose mind is peaceful, and who has attained the highest happiness, is united with the Self, and is free from all impurities.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.28",
+   "chapter": 6,
+   "verse": 28,
+   "devanagari": "युञ्जन्नेवं सदात्मानं योगी विगतकल्मषः ।\nसुखेन ब्रह्मसंस्पर्शमत्यन्तं सुखमश्नुते ॥",
+   "iast": "yuñjannevaṃ sadātmānaṃ yogī vigatakalmaṣaḥ |\nsukhena brahmasaṃsparśamatyantaṃ sukhamaśnute",
+   "en": "The yogi, who has attained peace, and is free from all impurities, always practices yoga, and attains the highest happiness, by means of the contact with the Self.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.29",
+   "chapter": 6,
+   "verse": 29,
+   "devanagari": "सर्वभूतस्थमात्मानं सर्वभूतानि चात्मनि ।\nईक्षते योगयुक्तात्मा सर्वत्र समदर्शनः ॥",
+   "iast": "sarvabhūtasthamātmānaṃ sarvabhūtāni cātmani |\nīkṣate yogayuktātmā sarvatra samadarśanaḥ",
+   "en": "The yogi, who sees the Self in all beings, and all beings in the Self, sees everything with an equal eye, and is united with all.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.30",
+   "chapter": 6,
+   "verse": 30,
+   "devanagari": "यो मां पश्यति सर्वत्र सर्वं च मयि पश्यति ।\nतस्याहं न प्रणश्यामि स च मे न प्रणश्यति ॥",
+   "iast": "yo māṃ paśyati sarvatra sarvaṃ ca mayi paśyati |\ntasyāhaṃ na praṇaśyāmi sa ca me na praṇaśyati",
+   "en": "He who sees Me everywhere and sees everything in Me, to him I am never lost, nor is he ever lost to Me.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.31",
+   "chapter": 6,
+   "verse": 31,
+   "devanagari": "सर्वभूतस्थितं यो मां भजत्येकत्वमास्थितः ।\nसर्वथा वर्तमानोऽपि स योगी मयि वर्तते ॥",
+   "iast": "sarvabhūtasthitaṃ yo māṃ bhajatyekatvamāsthitaḥ |\nsarvathā vartamāno'pi sa yogī mayi vartate",
+   "en": "He who, being established in unity, worships Me dwelling in all beings, that yogi, in whatever way he leads his life, lives in Me.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.32",
+   "chapter": 6,
+   "verse": 32,
+   "devanagari": "आत्मौपम्येन सर्वत्र समं पश्यति योऽर्जुन ।\nसुखं वा यदि वा दुःखं स योगी परमो मतः ॥",
+   "iast": "ātmaupamyena sarvatra samaṃ paśyati yo'rjuna |\nsukhaṃ vā yadi vā duḥkhaṃ sa yogī paramo mataḥ",
+   "en": "He who sees with equal eye the well-wisher, friend, foe, the indifferent, the neutral, the hateful, the relative, the virtuous and the sinful, he excels.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.33",
+   "chapter": 6,
+   "verse": 33,
+   "devanagari": "अर्जुन उवाच ।\nयोऽयं योगस्त्वया प्रोक्तः साम्येन मधुसूदन ।\nएतस्याहं न पश्यामि चञ्चलत्वात्स्थितिं स्थिराम् ॥",
+   "iast": "arjuna uvāca |\nyo'yaṃ yogastvayā proktaḥ sāmyena madhusūdana |\netasyāhaṃ na paśyāmi cañcalatvātsthitiṃ sthirām",
+   "en": "This yoga which I have thus explained to thee, O Arjuna, by considering the equal status of the individual self and the Supreme Self, I do not see a stable situation, due to restlessness.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.34",
+   "chapter": 6,
+   "verse": 34,
+   "devanagari": "चञ्चलं हि मनः कृष्ण प्रमाथि बलवद् दृढम् ।\nतस्याहं निग्रहं मन्ये वायोरिव सुदुष्करम् ॥",
+   "iast": "cañcalaṃ hi manaḥ kṛṣṇa pramāthi balavad dṛḍham |\ntasyāhaṃ nigrahaṃ manye vāyoriva suduṣkaram",
+   "en": "The mind is very restless, turbulent, strong and obstinate, O Krishna. It seems to me that it is more difficult to control the mind than to control the wind.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.35",
+   "chapter": 6,
+   "verse": 35,
+   "devanagari": "श्रीभगवानुवाच ।\nअसंशयं महाबाहो मनो दुर्निग्रहं चलम् ।\nअभ्यासेन तु कौन्तेय वैराग्येण च गृह्यते ॥",
+   "iast": "śrībhagavānuvāca |\nasaṃśayaṃ mahābāho mano durnigrahaṃ calam |\nabhyāsena tu kaunteya vairāgyeṇa ca gṛhyate",
+   "en": "Undoubtedly, O mighty Arjuna, the mind is restless and difficult to restrain, but it can be controlled by constant practice and detachment.",
+   "origin": {
+    "en": "generated",
+    "hi": "generated",
+    "bn": "generated"
+   },
+   "hi": "हे महाबाहो, निःसंदेह मन चंचल है और इसे वश में करना कठिन है, परंतु अभ्यास और वैराग्य से इसे वश में किया जा सकता है।",
+   "bn": "হে মহাবাহু, নিঃসন্দেহে মন চঞ্চল ও দুর্দমনীয়, কিন্তু অভ্যাস ও বৈরাগ্যের দ্বারা তাকে বশ করা যায়।"
+  },
+  {
+   "ref": "6.36",
+   "chapter": 6,
+   "verse": 36,
+   "devanagari": "असंयतात्मना योगो दुष्प्राप इति मे मतिः ।\nवश्यात्मना तु यतता शक्योऽवाप्तुमुपायतः ॥",
+   "iast": "asaṃyatātmanā yogo duṣprāpa iti me matiḥ |\nvaśyātmanā tu yatatā śakyo'vāptumupāyataḥ",
+   "en": "For one whose mind is uncontrolled, I consider yoga to be difficult to attain; but by controlled mind, with diligent practice, it can be achieved.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.37",
+   "chapter": 6,
+   "verse": 37,
+   "devanagari": "अर्जुन उवाच ।\nअयतिः श्रद्धयोपेतो योगाच्चलितमानसः ।\nअप्राप्य योगसंसिद्धिं कां गतिं कृष्ण गच्छति ॥",
+   "iast": "arjuna uvāca |\nayatiḥ śraddhayopeto yogāccalitamānasaḥ |\naprāpya yogasaṃsiddhiṃ kāṃ gatiṃ kṛṣṇa gacchati",
+   "en": "Arjuna said: O Krishna, what is the destination of the man who begins yoga with faith but does not persevere and whose mind wanders away from yoga without attaining the highest state?",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.38",
+   "chapter": 6,
+   "verse": 38,
+   "devanagari": "कच्चिन्नोभयविभ्रष्टश्छिन्नाभ्रमिव नश्यति ।\nअप्रतिष्ठो महाबाहो विमूढो ब्रह्मणः पथि ॥",
+   "iast": "kaccinnobhayavibhraṣṭaśchinnābhramiva naśyati |\napratiṣṭho mahābāho vimūḍho brahmaṇaḥ pathi",
+   "en": "Does he not lose everything and fall like a broken cloud, having no support, being lost on the path to Self-realization, O mighty-armed Krishna?",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.39",
+   "chapter": 6,
+   "verse": 39,
+   "devanagari": "एतन्मे संशयं कृष्ण छेत्तुमर्हस्यशेषतः ।\nत्वदन्यः संशयस्यास्य छेत्ता न ह्युपपद्यते ॥",
+   "iast": "etanme saṃśayaṃ kṛṣṇa chettumarhasyaśeṣataḥ |\ntvadanyaḥ saṃśayasyāsya chettā na hyupapadyate",
+   "en": "This is my doubt, O Krishna, and you should completely dispel it; for there is no one else who can remove this doubt.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.40",
+   "chapter": 6,
+   "verse": 40,
+   "devanagari": "श्रीभगवानुवाच ।\nपार्थ नैवेह नामुत्र विनाशस्तस्य विद्यते ।\nन हि कल्याणकृत्कश्चिद् दुर्गतिं तात गच्छति ॥",
+   "iast": "śrībhagavānuvāca |\npārtha naiveha nāmutra vināśastasya vidyate |\nna hi kalyāṇakṛtkaścid durgatiṃ tāta gacchati",
+   "en": "The Blessed Lord said: O son of Prtha, neither in this world nor in the next is there destruction to be feared by him; for one who has taken the path to righteousness, O my son, there is no misery.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.41",
+   "chapter": 6,
+   "verse": 41,
+   "devanagari": "प्राप्य पुण्यकृतां लोकानुषित्वा शाश्वतीः समाः ।\nशुचीनां श्रीमतां गेहे योगभ्रष्टोऽभिजायते ॥",
+   "iast": "prāpya puṇyakṛtāṃ lokānuṣitvā śāśvatīḥ samāḥ |\nśucīnāṃ śrīmatāṃ gehe yogabhraṣṭo'bhijāyate",
+   "en": "Having reached the worlds of the pious and lived there for eternal years, he who fell from yoga is reborn in the house of the pure and the wealthy.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.42",
+   "chapter": 6,
+   "verse": 42,
+   "devanagari": "अथवा योगिनामेव कुले भवति धीमताम् ।\nएतद्धि दुर्लभतरं लोके जन्म यदीदृशम् ॥",
+   "iast": "athavā yogināmeva kule bhavati dhīmatām |\netaddhi durlabhataraṃ loke janma yadīdṛśam",
+   "en": "Or he may be born in a family of yogis; indeed, such a birth is rare in this world.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.43",
+   "chapter": 6,
+   "verse": 43,
+   "devanagari": "तत्र तं बुद्धिसंयोगं लभते पौर्वदेहिकम् ।\nयतते च ततो भूयः संसिद्धौ कुरुनन्दन ॥",
+   "iast": "tatra taṃ buddhisaṃyogaṃ labhate paurvadehikam |\nyatate ca tato bhūyaḥ saṃsiddhau kurunandana",
+   "en": "There, he regains the mental state of his previous life, and with that, he again strives for perfection, O son of Kurus.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.44",
+   "chapter": 6,
+   "verse": 44,
+   "devanagari": "पूर्वाभ्यासेन तेनैव ह्रियते ह्यवशोऽपि सः ।\nजिज्ञासुरपि योगस्य शब्दब्रह्मातिवर्तते ॥",
+   "iast": "pūrvābhyāsena tenaiva hriyate hyavaśo'pi saḥ |\njijñāsurapi yogasya śabdabrahmātivartate",
+   "en": "Even if one is not willing, he is carried away by his previous practice, and even if one is a seeker of yoga, he surpasses the stage of Vedic knowledge.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.45",
+   "chapter": 6,
+   "verse": 45,
+   "devanagari": "प्रयत्नाद्यतमानस्तु योगी संशुद्धकिल्बिषः ।\nअनेकजन्मसंसिद्धस्ततो याति परां गतिम् ॥",
+   "iast": "prayatnādyatamānastu yogī saṃśuddhakilbiṣaḥ |\nanekajanmasaṃsiddhastato yāti parāṃ gatim",
+   "en": "But the yogi who strives with effort, and is purified of sins, perfected through many births, reaches the supreme goal.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.46",
+   "chapter": 6,
+   "verse": 46,
+   "devanagari": "तपस्विभ्योऽधिको योगी ज्ञानिभ्योऽपि मतोऽधिकः ।\nकर्मिभ्यश्चाधिको योगी तस्माद्योगी भवार्जुन ॥",
+   "iast": "tapasvibhyo'dhiko yogī jñānibhyo'pi mato'dhikaḥ |\nkarmibhyaścādhiko yogī tasmādyogī bhavārjuna",
+   "en": "The yogi is considered superior to the ascetics, and even superior to those who have knowledge; the yogi is also superior to those who perform rituals, therefore, become a yogi, O Arjuna.",
+   "origin": {
+    "en": "generated"
+   }
+  },
+  {
+   "ref": "6.47",
+   "chapter": 6,
+   "verse": 47,
+   "devanagari": "योगिनामपि सर्वेषां मद्गतेनान्तरात्मना ।\nश्रद्धावान्भजते यो मां स मे युक्ततमो मतः ॥",
+   "iast": "yogināmapi sarveṣāṃ madgatenāntarātmanā |\nśraddhāvānbhajate yo māṃ sa me yuktatamo mataḥ",
+   "en": "And of all yogis, those who worship me with faith, and with their inner self absorbed in me, are considered the best yogis by me.",
+   "origin": {
+    "en": "generated"
+   }
+  }
+ ]
+}
