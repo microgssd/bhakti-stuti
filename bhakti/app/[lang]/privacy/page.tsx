@@ -1,0 +1,54 @@
+import type { Metadata } from "next";
+import { isLang, type Lang } from "@/lib/i18n";
+
+export const metadata: Metadata = { title: "Privacy" };
+
+const TEXT: Record<Lang, { title: string; body: string[] }> = {
+  en: {
+    title: "Privacy",
+    body: [
+      "You can read everything on Bhakti-Stuti without an account.",
+      "If you sign in with Google, we receive your name, email address and profile picture from Google. We use them only to run your account and membership.",
+      "When you are signed in, we record when you last visited, your IP address and the approximate location (city, region, country) that our hosting provider derives from it. We use this to understand who uses the site and to prevent abuse. We do not sell or share it.",
+      "Questions you ask Shree AI are sent to our AI provider to produce the answer. Please do not include personal details in your questions.",
+      "Membership payments are handled by Razorpay. We never see or store your card or UPI details; we keep a record of the payment and its status.",
+      "Bhakti-Stuti shows no advertising and uses no advertising trackers.",
+      "To delete your account and its data, write to us from the email address you signed in with. Contact: [CONTACT EMAIL]",
+    ],
+  },
+  hi: {
+    title: "गोपनीयता",
+    body: [
+      "भक्ति-स्तुति पर सब कुछ बिना खाते के पढ़ा जा सकता है।",
+      "Google से साइन इन करने पर हमें Google से आपका नाम, ईमेल पता और प्रोफ़ाइल चित्र मिलता है। इनका उपयोग केवल आपके खाते और सदस्यता के लिए होता है।",
+      "साइन इन रहने पर हम आपकी पिछली विज़िट का समय, आपका IP पता और उससे अनुमानित स्थान (शहर, राज्य, देश) दर्ज करते हैं, जो हमारा होस्टिंग प्रदाता देता है। इसका उपयोग यह समझने और दुरुपयोग रोकने के लिए होता है कि साइट कौन इस्तेमाल करता है। हम इसे न बेचते हैं, न साझा करते हैं।",
+      "श्री AI से पूछे गए प्रश्न उत्तर बनाने के लिए हमारे AI प्रदाता को भेजे जाते हैं। कृपया प्रश्नों में निजी जानकारी न लिखें।",
+      "सदस्यता भुगतान Razorpay संभालता है। हम आपका कार्ड या UPI विवरण न देखते हैं, न रखते हैं; केवल भुगतान और उसकी स्थिति का रिकॉर्ड रखते हैं।",
+      "भक्ति-स्तुति पर कोई विज्ञापन या विज्ञापन ट्रैकर नहीं है।",
+      "खाता और उसका डेटा हटाने के लिए उसी ईमेल से हमें लिखें जिससे आपने साइन इन किया था। संपर्क: [CONTACT EMAIL]",
+    ],
+  },
+  bn: {
+    title: "গোপনীয়তা",
+    body: [
+      "ভক্তি-স্তুতির সবকিছু অ্যাকাউন্ট ছাড়াই পড়া যায়।",
+      "Google দিয়ে সাইন ইন করলে আমরা Google থেকে আপনার নাম, ইমেল ঠিকানা আর প্রোফাইল ছবি পাই। এগুলো শুধু আপনার অ্যাকাউন্ট আর সদস্যপদের জন্য ব্যবহার হয়।",
+      "সাইন ইন থাকলে আমরা আপনার শেষ ভিজিটের সময়, আপনার IP ঠিকানা আর তা থেকে আনুমানিক অবস্থান (শহর, রাজ্য, দেশ) রাখি, যা আমাদের হোস্টিং প্রদানকারী জানায়। সাইটটি কারা ব্যবহার করেন তা বোঝা আর অপব্যবহার ঠেকানোর জন্য এটি ব্যবহার হয়। আমরা এটি বিক্রি বা শেয়ার করি না।",
+      "শ্রী AI-কে করা প্রশ্ন উত্তর তৈরির জন্য আমাদের AI প্রদানকারীর কাছে পাঠানো হয়। প্রশ্নে ব্যক্তিগত তথ্য লিখবেন না।",
+      "সদস্যপদের পেমেন্ট Razorpay সামলায়। আমরা আপনার কার্ড বা UPI-র তথ্য দেখি না, রাখিও না; শুধু পেমেন্ট আর তার অবস্থার রেকর্ড রাখি।",
+      "ভক্তি-স্তুতিতে কোনো বিজ্ঞাপন বা বিজ্ঞাপন-ট্র্যাকার নেই।",
+      "অ্যাকাউন্ট ও তার তথ্য মুছতে যে ইমেল দিয়ে সাইন ইন করেছিলেন, সেখান থেকে আমাদের লিখুন। যোগাযোগ: [CONTACT EMAIL]",
+    ],
+  },
+};
+
+export default function PrivacyPage({ params }: { params: { lang: string } }) {
+  const lang = (isLang(params.lang) ? params.lang : "en") as Lang;
+  const x = TEXT[lang];
+  return (
+    <div className="wrap">
+      <header className="page-top"><h1>{x.title}</h1></header>
+      <article className="reading" lang={lang}>{x.body.map((p, i) => <p key={i}>{p}</p>)}</article>
+    </div>
+  );
+}

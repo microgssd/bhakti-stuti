@@ -1,0 +1,57 @@
+import Link from "next/link";
+import PracticeBar from "@/components/practice/PracticeBar";
+import { notFound } from "next/navigation";
+import type { Metadata } from "next";
+import InlineShree from "@/components/InlineShree";
+import EditionBar from "@/components/ramayana/EditionBar";
+import ManasText from "@/components/ramayana/ManasText";
+import { editionCounts, kanda, manas } from "@/lib/content";
+import { isLang, num, t, type Lang } from "@/lib/i18n";
+import { ramT } from "@/lib/i18n-ramayana";
+
+export const revalidate = 86400;
+
+export function generateMetadata({ params }: { params: { kanda: string; n: string } }): Metadata {
+  const m = manas(params.kanda);
+  return { title: m ? `श्रीरामचरितमानस · ${m.title} · दोहा ${params.n}` : "Ramcharitmanas" };
+}
+
+export default function ManasPage({ params }: { params: { lang: string; kanda: string; n: string } }) {
+  const lang = (isLang(params.lang) ? params.lang : "en") as Lang;
+  const k = kanda(params.kanda);
+  const m = k && manas(k.slug);
+  const idx = m ? m.sections.findIndex((s) => s.n === Number(params.n)) : -1;
+  if (!k || !m || idx < 0) notFound();
+  const r = ramT(lang);
+  const s = m.sections[idx];
+  const prev = m.sections[idx - 1], next = m.sections[idx + 1];
+  const base = `/${lang}/ramayana/${k.slug}`;
+  const counts = editionCounts(k.slug);
+  const links = {
+    manas: `${base}?ed=manas`,
+    ...(counts.en ? { en: `${base}?ed=en` } : {}),
+    ...(counts.sa ? { sa: `${base}?ed=sa` } : {}),
+    ...(counts.kb ? { kb: `${base}?ed=kb` } : {}),
+  };
+  return (
+    <div className="wrap">
+      <p className="crumbs"><Link href={`/${lang}/ramayana?ed=manas`}>{r.title}</Link> / <Link href={`${base}?ed=manas`} lang="hi">{m.title}</Link> / {r.section} {num(s.n, lang)}</p>
+      <header className="page-top" style={{ borderBottom: "1px solid #0e0e0e" }}>
+        <span className="label" lang="hi">श्रीरामचरितमानस · {m.title}</span>
+        <h1 lang="hi">{m.title} — दोहा {num(s.n, "hi")}</h1>
+      </header>
+      <EditionBar lang={lang} current="manas" links={links} />
+      <PracticeBar lang={lang} read={`manas:${k.slug}:${s.n}`} save={`manas:${k.slug}:${s.n}`} listen={{ selector: ".manas", voice: "hi-IN" }} />
+      <ManasText blocks={s.blocks} lang={lang} />
+      <div style={{ padding: "8px 0 4px" }}>
+        <InlineShree key={`rcm-${k.book}.${s.n}`} lang={lang} label={t(lang).misc.explain} refs={[`RCM ${k.book}.${s.n}`]}
+          question={r.explainManas.replace("{kanda}", m.title).replace("{n}", String(s.n))} />
+      </div>
+      <div className="pager">
+        {prev ? <Link className="btn" href={`${base}/manas/${prev.n}`}>← {r.section} {num(prev.n, lang)}</Link> : <span />}
+        {next ? <Link className="btn solid" href={`${base}/manas/${next.n}`}>{r.section} {num(next.n, lang)} →</Link> : <span />}
+      </div>
+      <p className="mono muted">{r.credits.manas}</p>
+    </div>
+  );
+}
