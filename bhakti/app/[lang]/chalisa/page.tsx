@@ -1,0 +1,39 @@
+import type { Metadata } from "next";
+import InlineShree from "@/components/InlineShree";
+import { chalisa, playlists } from "@/lib/content";
+import { PlayButton } from "@/components/BhajanPlayer";
+import { isLang, num, t, type Lang } from "@/lib/i18n";
+
+export const metadata: Metadata = { title: "Hanuman Chalisa with meaning" };
+
+export default function ChalisaPage({ params }: { params: { lang: string } }) {
+  const lang = (isLang(params.lang) ? params.lang : "en") as Lang;
+  const d = t(lang);
+  const c = chalisa();
+  const Block = ({ label, line, id, n }: { label: string; line: { text: string; en: string; hi?: string; bn?: string }; id?: string; n?: number }) => (
+    <li id={id} style={{ borderTop: "1px solid #0e0e0e", padding: "20px 0", display: "grid", gridTemplateColumns: "90px minmax(0,1fr)", gap: 16 }}>
+      <span className="label">{label}</span>
+      <span style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+        <span className="sanskrit" lang="hi" style={{ fontSize: 22 }}>{line.text}</span>
+        <span lang={lang !== "en" && line[lang] ? lang : "en"} style={{ fontSize: 16 }}>{(lang !== "en" && line[lang]) || line.en}</span>
+        {n && <InlineShree lang={lang} label={d.misc.explain} refs={[`HC ${n}`]} question={d.misc.explainChaupai.replace("{n}", String(n))} small />}
+      </span>
+    </li>
+  );
+  return (
+    <div className="wrap">
+      <header className="page-top">
+        <span className="deva-title" lang="hi">श्री हनुमान चालीसा</span>
+        <h1>{d.chalisa.title}</h1>
+        <p>{d.chalisa.by}</p>
+        {(() => { const h = playlists().find((p) => p.slug === "chalisa"); return h ? <div><PlayButton source={{ id: h.slug, videos: h.videos, list: h.list }} label={h.title[lang]} text={`${t(lang).bhajan.play} · ${h.title[lang]}`} /></div> : null; })()}
+        {lang === "en" && <p className="mono muted">{c.note}</p>}
+      </header>
+      <ol style={{ listStyle: "none", margin: 0, padding: "12px 0" }}>
+        {c.opening.map((x, i) => <Block key={`o${i}`} label={d.chalisa.doha} line={x} />)}
+        {c.chaupai.map((x) => <Block key={x.n} id={`c${x.n}`} n={x.n} label={`${d.chalisa.chaupai} ${num(x.n!, lang)}`} line={x} />)}
+        {c.closing.map((x, i) => <Block key={`c${i}`} label={d.chalisa.doha} line={x} />)}
+      </ol>
+    </div>
+  );
+}

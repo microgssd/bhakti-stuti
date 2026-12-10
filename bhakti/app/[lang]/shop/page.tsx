@@ -1,0 +1,45 @@
+import Link from "next/link";
+import type { Metadata } from "next";
+import ProductCard from "@/components/ProductCard";
+import PdfCard from "@/components/PdfCard";
+import { products } from "@/lib/content";
+import { authEnabled } from "@/lib/supabase/server";
+import { PDF_LANG_NAMES, isPdfLang, shopCatalog } from "@/lib/pdf-shop";
+import { isLang, t, type Lang } from "@/lib/i18n";
+import VidhiArt from "@/components/icons/VidhiArt";
+
+export const metadata: Metadata = { title: "Shop — devotional PDF books" };
+export const revalidate = 60;
+
+/** PDF books only (jewellery was removed from the site). Filter by the language a book is available in. */
+export default async function ShopPage({ params, searchParams }: { params: { lang: string }; searchParams: { pl?: string } }) {
+  const lang = (isLang(params.lang) ? params.lang : "en") as Lang;
+  const d = t(lang).shop;
+  // PDFs come from Supabase (managed in Admin → PDF books). Until Supabase is connected, the old list is shown.
+  const all = authEnabled() ? await shopCatalog() : [];
+  const legacy = authEnabled() ? [] : products().filter((p) => p.category === "pdf");
+  const langs = [...new Set(all.flatMap((p) => p.files.map((f) => f.lang)))];
+  const pl = isPdfLang(searchParams.pl) && langs.includes(searchParams.pl) ? searchParams.pl : null;
+  const pdfs = pl ? all.filter((p) => p.files.some((f) => f.lang === pl)) : all;
+  return (
+    <div className="wrap">
+      <VidhiArt main="book" left="lotus" right="diya" tone="gold" height={150} />
+      <header className="page-top">
+        <span className="deva-title" lang="hi">पूर्णता साज</span>
+        <h1>{d.title}</h1>
+        <p>{d.sub}</p>
+      </header>
+      {langs.length > 1 && (
+        <nav className="chips shop-langs" aria-label={d.pdf}>
+          <Link href={`/${lang}/shop`} className={!pl ? "on" : ""}>{d.all}</Link>
+          {langs.map((l) => <Link key={l} href={`/${lang}/shop?pl=${l}`} className={pl === l ? "on" : ""}>{PDF_LANG_NAMES[l]}</Link>)}
+        </nav>
+      )}
+      <div className="products">
+        {pdfs.map((p) => <PdfCard key={p.slug} p={p} lang={lang} />)}
+        {legacy.map((p) => <ProductCard key={p.slug} p={p} lang={lang} />)}
+      </div>
+      <p className="mono muted">{d.note}</p>
+    </div>
+  );
+}
