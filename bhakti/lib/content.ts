@@ -212,8 +212,8 @@ export const parvas = () => load<Parva[]>("mahabharata/parvas.json");
 export const parva = (slug: string) => (parvas().some((p) => p.slug === slug) ? load<ParvaFull>(`mahabharata/${slug}.json`) : undefined);
 
 /* ---------------- Chalisa & Vastu ---------------- */
-export type ChalisaLine = { n?: number; text: string; en: string; hi?: string; bn?: string };
-export const chalisa = () => load<{ author: string; note: string; opening: ChalisaLine[]; chaupai: ChalisaLine[]; closing: ChalisaLine[] }>("chalisa.json");
+export type ChalisaLine = { n?: number; text: string; en: string; hi?: string; /** Bengali meaning. */ bn?: string; /** The Awadhi text written in Bengali script. */ textBn?: string };
+export const chalisa = () => load<{ author: string; note: string; noteBn?: string; opening: ChalisaLine[]; chaupai: ChalisaLine[]; closing: ChalisaLine[] }>("chalisa.json");
 
 type L3 = Record<Lang, string>;
 export type VastuData = {
