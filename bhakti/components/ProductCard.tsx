@@ -1,4 +1,5 @@
-import { shopLink, type Product } from "@/lib/content";
+import Link from "next/link";
+import type { Product } from "@/lib/content";
 import { num, t, type Lang } from "@/lib/i18n";
 import { acc } from "@/lib/i18n-account";
 
@@ -20,7 +21,7 @@ export default function ProductCard({ p, lang }: { p: Product; lang: Lang }) {
         <h3>{p.name[lang]}</h3>
         <p style={{ margin: 0 }}>{p.desc[lang]}</p>
         <span className="price">{p.price != null ? `₹${num(p.price.toLocaleString("en-IN"), lang)}` : d.price}</span>
-        <a className="btn solid" href={shopLink(p)} target="_blank" rel="noopener" style={{ justifyContent: "center" }}>{d.buy} ↗</a>
+        <Link className="btn solid" href={`/${lang}/shop`} style={{ justifyContent: "center" }}>{d.buy} →</Link>
         {p.memberFile && process.env.NEXT_PUBLIC_SUPABASE_URL && (
           <a className="member-dl" href={`/api/members/pdf?slug=${p.slug}&lang=${lang}`}>★ {acc(lang).freeForMembers} — {acc(lang).download}</a>
         )}
