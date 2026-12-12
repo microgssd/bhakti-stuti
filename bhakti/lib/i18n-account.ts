@@ -27,7 +27,7 @@ const en = {
   adFreeTitle: "Ad-free for everyone",
   panelLabel: "YOUR MEMBER PANEL",
   panelTitle: "Everything you keep, in one place",
-  panelSub: "This is the panel members get. Scroll inside the phone to see it all.",
+  panelSub: "This is the panel members get. Watch it on the phone.",
   panelPoints: [
     ["Daily japa", "your mala count each day, shown as a year of red squares"],
     ["Reading journey", "where you stopped in the Gita, Ramayana and Mahabharata, with progress"],
@@ -109,7 +109,7 @@ const hi: Dict = {
   adFreeTitle: "सभी के लिए विज्ञापन-मुक्त",
   panelLabel: "आपका सदस्य पैनल",
   panelTitle: "जो कुछ आप सहेजते हैं, सब एक जगह",
-  panelSub: "सदस्यों को यह पैनल मिलता है। पूरा देखने के लिए फ़ोन के अंदर स्क्रॉल करें।",
+  panelSub: "सदस्यों को यह पैनल मिलता है। फ़ोन पर देखें।",
   panelPoints: [
     ["रोज़ का जप", "हर दिन की माला गिनती, पूरे साल के लाल खानों में"],
     ["पठन यात्रा", "गीता, रामायण और महाभारत में आप कहाँ रुके, प्रगति के साथ"],
@@ -186,7 +186,7 @@ const bn: Dict = {
   adFreeTitle: "সবার জন্য বিজ্ঞাপনমুক্ত",
   panelLabel: "আপনার সদস্য প্যানেল",
   panelTitle: "যা কিছু আপনি রাখেন, সব এক জায়গায়",
-  panelSub: "সদস্যরা এই প্যানেলটি পান। পুরোটা দেখতে ফোনের ভেতরে স্ক্রল করুন।",
+  panelSub: "সদস্যরা এই প্যানেলটি পান। ফোনে দেখুন।",
   panelPoints: [
     ["রোজের জপ", "প্রতিদিনের মালা গোনা, সারা বছরের লাল ঘরে"],
     ["পাঠের যাত্রা", "গীতা, রামায়ণ ও মহাভারতে কোথায় থেমেছেন, অগ্রগতি সহ"],
