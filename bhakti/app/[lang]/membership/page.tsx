@@ -5,6 +5,7 @@ import { isLang, type Lang } from "@/lib/i18n";
 import { acc } from "@/lib/i18n-account";
 import { FREE_DAILY } from "@/lib/limits";
 import { pt } from "@/lib/i18n-practice";
+import MemberPanelDemo from "@/components/MemberPanelDemo";
 
 export const metadata: Metadata = { title: "Membership · ₹199 / month" };
 
@@ -54,11 +55,7 @@ export default function MembershipPage({ params }: { params: { lang: string } })
           </p>
           <JoinButton lang={lang} />
         </div>
-        <div className="phone">
-          <div className="phone-screen" tabIndex={0} aria-label={a.panelSub}>
-            <img src="/img/membership/member-panel.webp" alt={a.panelTitle} width={400} height={3207} loading="lazy" decoding="async" />
-          </div>
-        </div>
+        <MemberPanelDemo label={a.panelSub} />
       </section>
 
       <section className="adfree" aria-label={a.adFreeTitle}>
