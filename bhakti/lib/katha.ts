@@ -16,22 +16,33 @@ export type StoryCard = Omit<Story, "pages" | "lesson"> & { cover: { src: string
 export const KATHA_GROUPS: KathaGroup[] = ["avatars", "ramayana", "mahabharata", "devotees", "ganesha-krishna"];
 export const KATHA_TAG = "katha";
 
-const load = unstable_cache(async (): Promise<Story[]> => {
+// Two caches, so long stories never make one huge cache entry (Next.js won't cache an entry over 2 MB):
+// the library list keeps only what the cards need, and each story is cached on its own.
+const loadCards = unstable_cache(async (): Promise<StoryCard[]> => {
   if (!authEnabled()) return [];
   const { data, error } = await supabaseAdmin().from("katha_stories")
-    .select("slug, grp, ord, age, minutes, title, summary, lesson, pages").eq("published", true).order("grp").order("ord");
+    .select("slug, grp, ord, age, minutes, title, summary, pages").eq("published", true);
   if (error) { console.error("katha:", error.message); return []; }
-  return (data ?? []) as Story[];
-}, ["katha-stories-v2"], { revalidate: 3600, tags: [KATHA_TAG] });
+  return ((data ?? []) as (Omit<StoryCard, "cover"> & { pages: StoryPage[] })[])
+    .map(({ pages, ...card }) => ({ ...card, cover: coverOf(card.slug, pages.map((p) => ({ en: "", hi: "", bn: "", img: p.img })) as StoryPage[]) }))
+    .sort((a, b) => KATHA_GROUPS.indexOf(a.grp) - KATHA_GROUPS.indexOf(b.grp) || a.ord - b.ord);
+}, ["katha-cards-v3"], { revalidate: 3600, tags: [KATHA_TAG] });
+
+const loadStory = unstable_cache(async (slug: string): Promise<Story | null> => {
+  if (!authEnabled()) return null;
+  const { data, error } = await supabaseAdmin().from("katha_stories")
+    .select("slug, grp, ord, age, minutes, title, summary, lesson, pages").eq("published", true).eq("slug", slug).maybeSingle();
+  if (error) { console.error("katha:", error.message); return null; }
+  return (data as Story | null) ?? null;
+}, ["katha-story-v3"], { revalidate: 3600, tags: [KATHA_TAG] });
 
 export async function listStories(): Promise<StoryCard[]> {
-  const all = await load();
-  return all.map(({ pages, lesson: _l, ...card }) => ({ ...card, cover: coverOf(card.slug, pages) }))
-    .sort((a, b) => KATHA_GROUPS.indexOf(a.grp) - KATHA_GROUPS.indexOf(b.grp) || a.ord - b.ord);
+  return loadCards();
 }
 
 export async function getStory(slug: string): Promise<Story | null> {
-  return (await load()).find((s) => s.slug === slug) ?? null;
+  if (!/^[a-z0-9-]{2,60}$/.test(slug)) return null;
+  return loadStory(slug);
 }
 
 export const t3 = (x: T3 | undefined, lang: Lang) => (x ? x[lang] || x.en : "");
