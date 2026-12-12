@@ -1080,7 +1080,7 @@ html[lang="en"] .mantra .m-main { font-family: Georgia, "Noto Serif", serif; fon
   body.kr-print-ok .kr-nav, body.kr-print-ok .kr-dots, body.kr-print-ok .kr-more, body.kr-print-ok .member-pitch, body.kr-print-ok .kr-note { display: none !important; }
   body.kr-print-ok .kr-pages { border: 0; background: none; }
   body.kr-print-ok .kr-page { display: block !important; page-break-after: always; break-after: page; padding: 0; }
-   body.kr-print-ok .kr-text { font-size: 18pt; max-width: none; }
+  body.kr-print-ok .kr-text { font-size: 18pt; max-width: none; }
   body.kr-print-ok .kr-text p { break-inside: auto; }
 }
 
@@ -1121,7 +1121,12 @@ html[lang="en"] .mantra .m-main { font-family: Georgia, "Noto Serif", serif; fon
 @media (prefers-reduced-motion: reduce) { .sk-line { animation: none; } }
 .sa-page-text { min-height: 220px; field-sizing: content; max-height: 70vh; }
 .sa-over { color: #a01812 !important; font-weight: 600; }
-/* Membership: preview of the member panel inside a phone frame (scroll inside the screen) */
+
+/* Membership: the member panel from the app design, playing by itself inside a phone frame (no interaction).
+   Smoothness: only `transform` and `opacity` animate, so the browser's GPU does the work (no layout per frame).
+   The design is 390 px wide and is scaled with transform to the screen (316 px on desktop, 276 px on phones).
+   It holds on each section (2.8s), glides to the next (2.6s, soft ease), then fades back to the top: 37.0s a loop.
+   --mp-end = how far it travels to show the end of the panel, in design px (content height - visible height + tab bar). */
 .panel-peek { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 40px; align-items: start; margin: 40px 0; padding: 32px; border: 2px solid var(--ink); background: #fffaf0; }
 .panel-peek h2 { margin: 6px 0 8px; }
 .panel-peek-list { list-style: none; counter-reset: pp; padding: 0; margin: 18px 0; display: grid; gap: 12px; }
@@ -1130,14 +1135,40 @@ html[lang="en"] .mantra .m-main { font-family: Georgia, "Noto Serif", serif; fon
 .panel-peek-list b { display: block; }
 .panel-peek-list span { color: #555; font-size: 15px; }
 .panel-peek-note { font-size: 12px; line-height: 1.6; margin: 0 0 16px; }
-.phone { position: sticky; top: 90px; width: 340px; padding: 12px; border-radius: 48px; background: #141210; box-shadow: 0 0 0 2px #3a332c, 0 24px 48px rgba(20, 18, 16, 0.25); }
-.phone::before { content: ""; position: absolute; top: 22px; left: 50%; width: 96px; height: 26px; margin-left: -48px; border-radius: 14px; background: #000; z-index: 2; }
-.phone-screen { height: 680px; overflow-y: auto; border-radius: 38px; background: #f5efe4; scrollbar-width: none; overscroll-behavior: contain; }
-.phone-screen::-webkit-scrollbar { display: none; }
-.phone-screen:focus-visible { outline: 3px solid var(--vermilion); outline-offset: 2px; }
-.phone-screen img { display: block; width: 100%; height: auto; }
+.phone { --mp-scale: 0.8103; --mp-end: 2370; position: sticky; top: 90px; width: 340px; padding: 12px; box-sizing: border-box; border-radius: 48px; background: #141210; box-shadow: 0 0 0 2px #3a332c, 0 24px 48px rgba(20, 18, 16, 0.25); }
+.phone::before { content: ""; position: absolute; top: 20px; left: 50%; width: 92px; height: 24px; margin-left: -46px; border-radius: 14px; background: #000; z-index: 3; }
+.phone-screen { position: relative; height: 660px; overflow: hidden; border-radius: 36px; background: #f7f1e7; isolation: isolate; contain: paint; }
+.mp-stage { width: 390px; transform: scale(var(--mp-scale)); transform-origin: 0 0; }
+.mp-scroll { padding-top: 30px; background: #0e0a07; transform: translate3d(0, 0, 0); will-change: transform, opacity; backface-visibility: hidden; }
+.mp-demo.playing .mp-scroll { animation: mp-tour 37.0s infinite; }
+.mp-tabbar { position: absolute; left: 0; bottom: 0; z-index: 2; width: 390px; transform: scale(var(--mp-scale)); transform-origin: 0 100%; }
+.mp-demo [inert] { user-select: none; }
+@keyframes mp-tour {
+  0.000% { transform: translate3d(0, -0px, 0); opacity: 1; animation-timing-function: linear; }
+  7.568% { transform: translate3d(0, -0px, 0); opacity: 1; animation-timing-function: cubic-bezier(0.65, 0, 0.35, 1); }
+  14.595% { transform: translate3d(0, -310px, 0); opacity: 1; animation-timing-function: linear; }
+  22.162% { transform: translate3d(0, -310px, 0); opacity: 1; animation-timing-function: cubic-bezier(0.65, 0, 0.35, 1); }
+  29.189% { transform: translate3d(0, -685px, 0); opacity: 1; animation-timing-function: linear; }
+  36.757% { transform: translate3d(0, -685px, 0); opacity: 1; animation-timing-function: cubic-bezier(0.65, 0, 0.35, 1); }
+  43.784% { transform: translate3d(0, -1061px, 0); opacity: 1; animation-timing-function: linear; }
+  51.351% { transform: translate3d(0, -1061px, 0); opacity: 1; animation-timing-function: cubic-bezier(0.65, 0, 0.35, 1); }
+  58.378% { transform: translate3d(0, -1614px, 0); opacity: 1; animation-timing-function: linear; }
+  65.946% { transform: translate3d(0, -1614px, 0); opacity: 1; animation-timing-function: cubic-bezier(0.65, 0, 0.35, 1); }
+  72.973% { transform: translate3d(0, -1952px, 0); opacity: 1; animation-timing-function: linear; }
+  80.541% { transform: translate3d(0, -1952px, 0); opacity: 1; animation-timing-function: cubic-bezier(0.65, 0, 0.35, 1); }
+  87.568% { transform: translate3d(0, calc(-1px * var(--mp-end)), 0); opacity: 1; animation-timing-function: linear; }
+  95.135% { transform: translate3d(0, calc(-1px * var(--mp-end)), 0); opacity: 1; animation-timing-function: ease-in-out; }
+  97.568% { transform: translate3d(0, calc(-1px * var(--mp-end)), 0); opacity: 0; animation-timing-function: linear; }
+  97.595% { transform: translate3d(0, -0px, 0); opacity: 0; animation-timing-function: ease-in-out; }
+  100.000% { transform: translate3d(0, -0px, 0); opacity: 1; animation-timing-function: linear; }
+}
 @media (max-width: 860px) {
-  .panel-peek { grid-template-columns: 1fr; padding: 20px; gap: 24px; }
-  .phone { position: static; margin: 0 auto; width: min(320px, 100%); }
+  .panel-peek { grid-template-columns: 1fr; padding: 20px 16px; gap: 24px; }
+  .phone { --mp-scale: 0.7077; --mp-end: 2393; position: relative; top: auto; margin: 0 auto; width: 300px; }
   .phone-screen { height: 560px; }
+}
+/* Reduced motion: no animation; the visitor can scroll the panel by hand instead. */
+@media (prefers-reduced-motion: reduce) {
+  .mp-demo.playing .mp-scroll { animation: none; }
+  .phone-screen { overflow-y: auto; overscroll-behavior: contain; }
 }
