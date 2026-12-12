@@ -12,6 +12,8 @@ type LK = (typeof LANGS)[number][0];
 const GROUP_NAMES: Record<string, string> = { avatars: "Boons and avatars", ramayana: "Ramayana", mahabharata: "Mahabharata heroes", devotees: "Child devotees", "ganesha-krishna": "Ganesha and Krishna" };
 const empty3 = (): L3 => ({ en: "", hi: "", bn: "" });
 const pad = (k: number) => String(k + 1).padStart(3, "0");
+/** Same limit as the server (app/api/admin/stories/route.ts). A blank line starts a new paragraph on the site. */
+const PAGE_LIMIT = 20000;
 
 async function post<T = Record<string, unknown>>(url: string, body: unknown): Promise<T> {
   const r = await fetch(url, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) });
@@ -148,7 +150,7 @@ export default function StoryAdmin({ stories, groups, artBase }: { stories: Admi
         <label>Group<select value={s.grp} onChange={(e) => set({ grp: e.target.value })}>{groups.map((g) => <option key={g} value={g}>{GROUP_NAMES[g] ?? g}</option>)}</select></label>
         <label>Order in group<input type="number" min={0} max={999} value={s.ord} onChange={(e) => set({ ord: Number(e.target.value) })} /></label>
         <label>Age (from)<input type="number" min={2} max={16} value={s.age} onChange={(e) => set({ age: Number(e.target.value) })} /></label>
-        <label>Reading time (min)<input type="number" min={1} max={60} value={s.minutes} onChange={(e) => set({ minutes: Number(e.target.value) })} /></label>
+        <label>Reading time (min)<input type="number" min={1} max={120} value={s.minutes} onChange={(e) => set({ minutes: Number(e.target.value) })} /></label>
         <label className="sa-check"><input type="checkbox" checked={s.published !== false} onChange={(e) => set({ published: e.target.checked })} /> Show on site</label>
       </fieldset>
 
@@ -186,8 +188,11 @@ export default function StoryAdmin({ stories, groups, artBase }: { stories: Admi
                     {s.pages.length > 1 && <button type="button" className="btn small sa-del" onClick={() => removePage(k)}>Remove</button>}
                   </span>
                 </div>
-                <textarea rows={7} value={p[lang]} lang={lang} onChange={(e) => setPage(k, { [lang]: e.target.value } as Partial<Page>)} aria-label={`Page ${k + 1} text`} />
-                <span className="muted sa-count">{p[lang].trim().split(/\s+/).filter(Boolean).length} words</span>
+                <textarea className="sa-page-text" rows={10} value={p[lang]} lang={lang} placeholder="Leave a blank line between paragraphs." onChange={(e) => setPage(k, { [lang]: e.target.value } as Partial<Page>)} aria-label={`Page ${k + 1} text`} />
+                <span className={`muted sa-count${p[lang].length > PAGE_LIMIT ? " sa-over" : ""}`}>
+                  {p[lang].trim().split(/\s+/).filter(Boolean).length} words · {p[lang].length.toLocaleString("en-IN")} / {PAGE_LIMIT.toLocaleString("en-IN")} characters
+                  {p[lang].length > PAGE_LIMIT ? " — too long, split it into two pages" : ""}
+                </span>
               </div>
             </li>
           );
