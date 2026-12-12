@@ -1053,7 +1053,9 @@ html[lang="en"] .mantra .m-main { font-family: Georgia, "Noto Serif", serif; fon
 .kr.all .kr-page + .kr-page { border-top: 2px dashed #e3ddcf; }
 .kr-pic { margin: 0; }
 .kr-pic img { width: 100%; height: auto; display: block; aspect-ratio: 12 / 7; background: #f7d9a8; }
-.kr-text { font-family: Georgia, "Noto Serif Devanagari", "Noto Serif Bengali", serif; font-size: 20px; line-height: 1.8; margin: 16px 4px 4px; }
+.kr-text { font-family: Georgia, "Noto Serif Devanagari", "Noto Serif Bengali", serif; font-size: 20px; line-height: 1.8; margin: 16px auto 4px; max-width: 70ch; overflow-wrap: break-word; }
+.kr-text p { margin: 0 0 0.9em; white-space: pre-line; text-wrap: pretty; }
+.kr-text p:last-child { margin-bottom: 0; }
 .kr.big .kr-text { font-size: 26px; line-height: 1.75; }
 .kr-text:lang(hi), .kr-text:lang(bn) { font-family: inherit; }
 .kr-lesson { margin: 18px 4px 4px; padding: 14px 16px; background: #fff3d6; border: 1.5px dashed var(--vermilion); }
@@ -1078,7 +1080,8 @@ html[lang="en"] .mantra .m-main { font-family: Georgia, "Noto Serif", serif; fon
   body.kr-print-ok .kr-nav, body.kr-print-ok .kr-dots, body.kr-print-ok .kr-more, body.kr-print-ok .member-pitch, body.kr-print-ok .kr-note { display: none !important; }
   body.kr-print-ok .kr-pages { border: 0; background: none; }
   body.kr-print-ok .kr-page { display: block !important; page-break-after: always; break-after: page; padding: 0; }
-  body.kr-print-ok .kr-text { font-size: 18pt; }
+   body.kr-print-ok .kr-text { font-size: 18pt; max-width: none; }
+  body.kr-print-ok .kr-text p { break-inside: auto; }
 }
 
 .kt-noimg { aspect-ratio: 12 / 7; display: grid; place-items: center; font: 64px 'Rozha One', serif; color: #c4211a; background: #f7ecd2; border-bottom: 2px solid var(--ink); }
@@ -1116,3 +1119,5 @@ html[lang="en"] .mantra .m-main { font-family: Georgia, "Noto Serif", serif; fon
 .sk-line { height: 14px; margin: 8px 0; border-radius: 4px; background: linear-gradient(90deg, #efe6d2 25%, #f7f0e0 50%, #efe6d2 75%); background-size: 200% 100%; animation: sk-shimmer 1.2s ease-in-out infinite; }
 @keyframes sk-shimmer { from { background-position: 200% 0; } to { background-position: -200% 0; } }
 @media (prefers-reduced-motion: reduce) { .sk-line { animation: none; } }
+.sa-page-text { min-height: 220px; field-sizing: content; max-height: 70vh; }
+.sa-over { color: #a01812 !important; font-weight: 600; }
