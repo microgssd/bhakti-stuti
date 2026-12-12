@@ -119,7 +119,9 @@ export default function StoryReader({ lang, title, pages, lesson }: { lang: Lang
                 <img src={p.img} alt="" width={1200} height={700} loading={k < 2 ? "eager" : "lazy"} />
               </figure>
             )}
-            <p className="kr-text" lang={lang}>{p.text}</p>
+            <div className="kr-text" lang={lang}>
+              {p.text.split(/\n\s*\n/).map((para, j) => <p key={j}>{para}</p>)}
+            </div>
             {k === last && (
               <div className="kr-lesson">
                 <b>{d.teaches}</b>
