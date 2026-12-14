@@ -1,0 +1,50 @@
+{
+  "slug": "karna-gift",
+  "group": "mahabharata",
+  "order": 3,
+  "age": 6,
+  "minutes": 6,
+  "title": { "en": "Karna's Great Gift", "hi": "दानवीर कर्ण", "bn": "দানবীর কর্ণ" },
+  "summary": {
+    "en": "Karna was born with golden armour that kept him safe. He also had a rule: he never said no to anyone who asked for help.",
+    "hi": "कर्ण जन्म से ही सुनहरे कवच के साथ थे, जो उनकी रक्षा करता था। उनका एक नियम भी था: माँगने वाले को वे कभी मना नहीं करते थे।",
+    "bn": "কর্ণ জন্ম থেকেই এমন সোনালি কবচ নিয়ে এসেছিলেন যা তাঁকে রক্ষা করত। তাঁর একটা নিয়মও ছিল: কেউ কিছু চাইলে তিনি কখনও না বলতেন না।"
+  },
+  "lesson": {
+    "en": "Giving with a big heart — even when it costs us something precious — is what makes a person truly great.",
+    "hi": "बड़े दिल से देना — तब भी जब उसमें हमारी कोई कीमती चीज़ चली जाए — यही किसी को सच में महान बनाता है।",
+    "bn": "বড় মন নিয়ে দেওয়া — এমনকি যখন তাতে আমাদের প্রিয় কিছু চলে যায় — সেটাই মানুষকে সত্যিকারের মহান করে।"
+  },
+  "pages": [
+    {
+      "en": "One morning, on the banks of a river, a kind charioteer named Adhiratha and his wife Radha found a little basket floating towards them. Inside was a baby boy, glowing like the morning sun! He wore shining golden armour on his chest and bright earrings in his ears — and they were part of his body. \"A gift from the gods,\" whispered Radha, holding him close. They named him Karna and loved him as their own.",
+      "hi": "एक सुबह नदी के किनारे अधिरथ नाम के एक दयालु सारथी और उनकी पत्नी राधा ने अपनी ओर बहती एक छोटी-सी टोकरी देखी। उसमें एक शिशु था, सुबह के सूरज जैसा चमकता! उसकी छाती पर सुनहरा कवच था और कानों में चमकते कुंडल — और वे उसके शरीर का ही हिस्सा थे। \"देवताओं का उपहार है,\" राधा ने उसे सीने से लगाकर धीरे से कहा। उन्होंने उसका नाम कर्ण रखा और अपने बच्चे की तरह पाला।",
+      "bn": "এক সকালে নদীর ধারে অধিরথ নামে এক দয়ালু সারথি আর তাঁর স্ত্রী রাধা দেখলেন, একটা ছোট ঝুড়ি ভেসে আসছে তাঁদের দিকে। ভিতরে এক শিশুপুত্র, ভোরের সূর্যের মতো উজ্জ্বল! তার বুকে ঝলমলে সোনালি কবচ, কানে উজ্জ্বল কুণ্ডল — আর সেগুলো তার শরীরেরই অংশ। \"দেবতাদের উপহার,\" ফিসফিস করে বললেন রাধা, শিশুটিকে বুকে জড়িয়ে। তাঁরা নাম রাখলেন কর্ণ, আর নিজের ছেলের মতো মানুষ করলেন।"
+    },
+    {
+      "en": "Karna grew up strong and became one of the finest archers in the land. His golden armour kept him safe — no arrow could pierce it. Every day at noon, he stood in the river and prayed to Surya, the Sun God. And after his prayer, he kept a special promise: whoever came to him and asked for something, he would give it. No one ever left Karna's side empty-handed.",
+      "hi": "कर्ण बलवान होकर बड़े हुए और देश के सबसे श्रेष्ठ धनुर्धरों में से एक बने। उनका सुनहरा कवच उनकी रक्षा करता — कोई बाण उसे भेद नहीं सकता था। हर दिन दोपहर को वे नदी में खड़े होकर सूर्यदेव की आराधना करते। और प्रार्थना के बाद वे एक विशेष वचन निभाते: जो कोई उनके पास आकर कुछ माँगे, वे उसे दे देंगे। कर्ण के पास से कोई कभी खाली हाथ नहीं लौटा।",
+      "bn": "কর্ণ বলবান হয়ে বড় হলেন, হলেন দেশের সেরা ধনুর্ধরদের একজন। তাঁর সোনালি কবচ তাঁকে রক্ষা করত — কোনো তির তা ভেদ করতে পারত না। রোজ দুপুরে তিনি নদীতে দাঁড়িয়ে সূর্যদেবের আরাধনা করতেন। আর প্রার্থনার পর একটি বিশেষ প্রতিজ্ঞা রাখতেন: যে তাঁর কাছে এসে কিছু চাইবে, তিনি তাকে তা দেবেন। কর্ণের কাছ থেকে কেউ কোনোদিন খালি হাতে ফেরেনি।"
+    },
+    {
+      "en": "One night Surya came to Karna in a dream. \"My son, listen carefully. Tomorrow Indra, king of the gods, will come disguised as a brahmin to ask for your armour and earrings. Without them, you will not be safe. Please refuse him.\" Karna bowed. \"Lord, you know my promise. If someone asks me for help after my prayer, I cannot say no — even to save my own life.\"",
+      "hi": "एक रात सूर्यदेव कर्ण के स्वप्न में आए। \"मेरे पुत्र, ध्यान से सुनो। कल देवराज इंद्र ब्राह्मण का वेश धरकर तुम्हारा कवच और कुंडल माँगने आएँगे। उनके बिना तुम सुरक्षित नहीं रहोगे। कृपया उन्हें मना कर देना।\" कर्ण ने प्रणाम किया। \"प्रभु, आप मेरा वचन जानते हैं। प्रार्थना के बाद कोई मुझसे कुछ माँगे, तो मैं मना नहीं कर सकता — अपने प्राण बचाने के लिए भी नहीं।\"",
+      "bn": "এক রাতে সূর্যদেব কর্ণের স্বপ্নে এলেন। \"পুত্র, মন দিয়ে শোনো। কাল দেবরাজ ইন্দ্র ব্রাহ্মণের ছদ্মবেশে তোমার কবচ-কুণ্ডল চাইতে আসবেন। সেগুলো ছাড়া তুমি নিরাপদ থাকবে না। দয়া করে তাঁকে ফিরিয়ে দিও।\" কর্ণ প্রণাম করে বললেন, \"প্রভু, আপনি আমার প্রতিজ্ঞা জানেন। প্রার্থনার পর কেউ আমার কাছে কিছু চাইলে আমি না বলতে পারি না — নিজের প্রাণ বাঁচাতেও না।\""
+    },
+    {
+      "en": "The next day, as Karna finished his noon prayer, an old brahmin with a long white beard came slowly along the riverbank. \"O generous Karna,\" he said, \"I have heard that you never refuse anyone. I have come to ask for your golden armour and your earrings.\" Karna knew at once who it was. He smiled gently. \"They are yours.\"",
+      "hi": "अगले दिन, जैसे ही कर्ण ने दोपहर की प्रार्थना पूरी की, लंबी सफ़ेद दाढ़ी वाला एक बूढ़ा ब्राह्मण धीरे-धीरे नदी किनारे आया। \"हे दानी कर्ण,\" उसने कहा, \"मैंने सुना है कि तुम कभी किसी को मना नहीं करते। मैं तुम्हारा सुनहरा कवच और कुंडल माँगने आया हूँ।\" कर्ण तुरंत समझ गए कि वह कौन है। वे कोमलता से मुस्कुराए। \"ये आपके हैं।\"",
+      "bn": "পরের দিন, কর্ণ দুপুরের প্রার্থনা শেষ করতেই লম্বা সাদা দাড়িওয়ালা এক বৃদ্ধ ব্রাহ্মণ ধীরে ধীরে নদীর পাড় ধরে এলেন। \"হে দানশীল কর্ণ,\" বললেন তিনি, \"শুনেছি তুমি কাউকে ফেরাও না। আমি তোমার সোনালি কবচ আর কুণ্ডল চাইতে এসেছি।\" কর্ণ তখনই বুঝলেন ইনি কে। কোমল হেসে বললেন, \"এগুলো আপনার।\""
+    },
+    {
+      "en": "Slowly and carefully, Karna took off the armour that had been part of him since he was born, and the earrings too. It was hard and it hurt, but he did not stop, and he did not stop smiling. Then he placed them in the brahmin's hands. The sky seemed to hold its breath. Even the birds in the trees fell silent, watching the greatest gift ever given.",
+      "hi": "धीरे-धीरे और सावधानी से कर्ण ने वह कवच उतारा जो जन्म से उनके शरीर का हिस्सा था, और कुंडल भी। यह कठिन था और पीड़ा देता था, पर वे रुके नहीं, और उनकी मुस्कान भी नहीं रुकी। फिर उन्होंने उन्हें ब्राह्मण के हाथों में रख दिया। मानो आकाश भी साँस रोके देख रहा था। पेड़ों पर बैठे पक्षी भी चुप हो गए, अब तक के सबसे बड़े दान को देखते हुए।",
+      "bn": "ধীরে ধীরে, যত্ন করে কর্ণ খুলে ফেললেন সেই কবচ, যা জন্ম থেকে তাঁর শরীরের অংশ, আর কুণ্ডল দুটিও। কাজটা কঠিন, ব্যথাও লাগছিল, কিন্তু তিনি থামলেন না, তাঁর হাসিও থামল না। তারপর সেগুলো ব্রাহ্মণের হাতে তুলে দিলেন। আকাশও যেন দম বন্ধ করে দেখছিল। গাছের পাখিরাও চুপ করে গেল, দেখছিল সবচেয়ে বড় দান।"
+    },
+    {
+      "en": "Indra could not hide any longer. He showed his true form, his eyes full of tears. \"Karna, I came to take something from you, but you have given me a lesson instead. No one in the three worlds is as generous as you.\" He gave Karna a mighty weapon, the Shakti, as a blessing. And from that day, people everywhere called him Daanveer Karna — Karna, the hero of giving.",
+      "hi": "इंद्र अब और छिप न सके। उन्होंने अपना असली रूप दिखाया, उनकी आँखों में आँसू थे। \"कर्ण, मैं तुमसे कुछ लेने आया था, पर तुमने बदले में मुझे एक सीख दे दी। तीनों लोकों में तुम जैसा दानी कोई नहीं।\" उन्होंने आशीर्वाद के रूप में कर्ण को एक शक्तिशाली अस्त्र, शक्ति, दिया। और उस दिन से हर जगह लोग उन्हें दानवीर कर्ण कहने लगे — दान के वीर।",
+      "bn": "ইন্দ্র আর লুকিয়ে থাকতে পারলেন না। নিজের আসল রূপ দেখালেন, চোখ ভরা জল। \"কর্ণ, আমি তোমার কাছ থেকে কিছু নিতে এসেছিলাম, কিন্তু তুমি বদলে আমাকে একটা শিক্ষা দিলে। তিন লোকে তোমার মতো দানশীল আর কেউ নেই।\" আশীর্বাদ হিসেবে তিনি কর্ণকে দিলেন এক শক্তিশালী অস্ত্র — শক্তি। আর সেদিন থেকে সব জায়গায় মানুষ তাঁকে বলতে লাগল দানবীর কর্ণ — দানের বীর।"
+    }
+  ]
+}
