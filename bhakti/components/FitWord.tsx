@@ -5,18 +5,30 @@ import { useLayoutEffect, useRef } from "react";
  * The big word of the day. It starts at `max` px and shrinks until it fits its box on one line, on every
  * screen and in every script (Bengali letters are much wider than Devanagari, which broke the old sizing).
  */
-export default function FitWord({ text, lang, max, min = 44, className }: { text: string; lang: string; max: number; min?: number; className?: string }) {
+export default function FitWord({ text, lang, max, min = 64, className }: { text: string; lang: string; max: number; min?: number; className?: string }) {
   const ref = useRef<HTMLDivElement>(null);
   useLayoutEffect(() => {
     const el = ref.current;
     if (!el) return;
     const box = el.parentElement!;
     const fit = () => {
-      let size = max;
-      el.style.fontSize = `${size}px`;
       const room = box.clientWidth;
-      if (el.scrollWidth > room) size = Math.max(min, Math.floor(size * (room / el.scrollWidth) * 0.98));
-      el.style.fontSize = `${size}px`;
+      // 1) One line, as big as fits.
+      el.style.whiteSpace = "nowrap";
+      el.style.fontSize = `${max}px`;
+      let size = max;
+      if (el.scrollWidth > room) size = Math.floor(max * (room / el.scrollWidth) * 0.98);
+      // 2) A long phrase ("तमसो मा ज्योतिर्गमय") would get tiny on a phone: let it go onto two lines instead,
+      //    at the biggest size where every word still fits the box.
+      if (size < min && /\s/.test(text)) {
+        el.style.whiteSpace = "normal";
+        size = Math.min(max, Math.round(min * 1.9));
+        el.style.fontSize = `${size}px`;
+        while (size > 24 && el.scrollWidth > room) { size = Math.floor(size * 0.93); el.style.fontSize = `${size}px`; }
+        return;
+      }
+      // 3) One long single word: keep it on one line and let it shrink further rather than spill out.
+      el.style.fontSize = `${Math.max(Math.min(size, max), 24)}px`;
     };
     fit();
     const ro = new ResizeObserver(fit);
