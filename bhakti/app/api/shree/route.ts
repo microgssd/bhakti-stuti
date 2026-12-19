@@ -1,4 +1,5 @@
 import { pathSourcesFor } from "@/lib/path-texts";
+import { chanakyaSourcesFor } from "@/lib/chanakya";
 import { NextRequest } from "next/server";
 import { search, sourceFor, directGitaRefs, type Source, allVastu, isVastuQuestion } from "@/lib/search";
 import { isLang, LANG_NAME, type Lang } from "@/lib/i18n";
@@ -31,7 +32,7 @@ const cacheKey = (lang: string, q: string) => `${lang}|${q.trim().toLowerCase().
 type PublicSource = Omit<Source, "text">;
 const toPublic = ({ text: _t, ...rest }: Source): PublicSource => rest;
 
-const SYSTEM = (lang: Lang) => `You are Shree AI, a gentle and knowledgeable guide on a Hindu devotional website. You answer questions about the Bhagavad Gita, the Ramayana, the Mahabharata, the Hanuman Chalisa and the other chalisas, aartis and stotras on the site, Vastu Shastra and Ekadashi. When a source holds the full text of a chalisa, aarti or stotra, you may quote its lines exactly as given in <original>.
+const SYSTEM = (lang: Lang) => `You are Shree AI, a gentle and knowledgeable guide on a Hindu devotional website. You answer questions about the Bhagavad Gita, the Ramayana, the Mahabharata, the Hanuman Chalisa and the other chalisas, aartis and stotras on the site, Chanakya Niti, Vastu Shastra and Ekadashi. When a source holds the full text of a chalisa, aarti or stotra, you may quote its lines exactly as given in <original>.
 
 Rules:
 - Answer ONLY from the passages inside <sources>. Never invent verses, verse numbers, quotations or stories.
@@ -152,7 +153,7 @@ export async function POST(req: NextRequest) {
     : { query: question, focus: [] };
   const vastuQ = plan.focus.includes("vastu") || isVastuQuestion(question) || isVastuQuestion(plan.query);
   // A chalisa, aarti or stotra the question names ("Shiv Chalisa", "लक्ष्मी जी की आरती"): its real text goes first.
-  const pathQ = pathSourcesFor(question) as Source[];
+  const pathQ = [...pathSourcesFor(question), ...chanakyaSourcesFor(question)] as Source[];
   let sources = [...direct, ...pathQ, ...(vastuQ ? allVastu() : []), ...search(plan.query, plan.focus)];
   if (plan.focus.includes("ekadashi") || /ekadash|एकादशी|একাদশী|parana|पारण|পারণ/i.test(question)) sources.unshift(ekadashiContext(body.city ?? null));
   const seen = new Set<string>();
