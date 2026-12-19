@@ -75,6 +75,16 @@ for (const r of vastu.rooms) docs.push({ id: `VASTU ${r.slug}`, cite: `VASTU ${r
 const ch = read("chalisa.json");
 for (const c of ch.chaupai) docs.push({ id: `HC ${c.n}`, cite: `HC ${c.n}`, type: "chalisa", title: "Hanuman Chalisa", text: c.en });
 
+// Chanakya Niti: one document per verse (English meaning + Roman-letter Sanskrit).
+try {
+  for (const c of read("chanakya.json").chapters) {
+    for (const v of c.verses) {
+      const cite = `CHANAKYA ${c.n}.${v.n}`;
+      docs.push({ id: cite, cite, type: "chanakya", title: `Chanakya Niti chapter ${c.n} niti kautilya`, text: `${v.en} ${v.latn.replace(/\n/g, " ")}` });
+    }
+  }
+} catch (e) { console.warn("search index: chanakya.json missing", e.message); }
+
 const ms = new MiniSearch(SEARCH_OPTIONS);
 ms.addAll(docs);
 fs.writeFileSync(path.join(DATA, "search-index.json"), JSON.stringify(ms));
