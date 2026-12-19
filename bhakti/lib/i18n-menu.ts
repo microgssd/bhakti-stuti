@@ -1,6 +1,6 @@
 import type { Lang } from "./i18n";
 
-export type MenuIcon = "book" | "bow" | "chariot" | "scroll" | "diya" | "music" | "bell" | "mala" | "cal" | "lamp" | "moon" | "home" | "quiz" | "bag";
+export type MenuIcon = "book" | "bow" | "chariot" | "scroll" | "diya" | "music" | "bell" | "mala" | "cal" | "lamp" | "moon" | "home" | "quiz" | "bag" | "hands" | "niti";
 export type MenuItem = { slug: string; icon: MenuIcon; label: Record<Lang, string>; sub: Record<Lang, string> };
 export type MenuGroup = { id: string; label: Record<Lang, string>; blurb: Record<Lang, string>; items: MenuItem[] };
 
@@ -11,11 +11,12 @@ export const MENU: MenuGroup[] = [
   {
     id: "scriptures",
     label: L("Scriptures", "शास्त्र", "শাস্ত্র"),
-    blurb: L("The Gita, the two great epics and stories to read every day.", "गीता, दोनों महाकाव्य और रोज़ पढ़ने लायक कथाएँ।", "গীতা, দুই মহাকাব্য আর রোজ পড়ার মতো গল্প।"),
+    blurb: L("The Gita, the two great epics, Chanakya's wisdom and stories to read every day.", "गीता, दोनों महाकाव्य, चाणक्य का ज्ञान और रोज़ पढ़ने लायक कथाएँ।", "গীতা, দুই মহাকাব্য, চাণক্যের জ্ঞান আর রোজ পড়ার মতো গল্প।"),
     items: [
       { slug: "gita", icon: "book", label: L("Bhagavad Gita", "भगवद्गीता", "ভগবদ্গীতা"), sub: L("700 verses with meaning", "700 श्लोक, अर्थ सहित", "৭০০ শ্লোক, অর্থসহ") },
       { slug: "ramayana", icon: "bow", label: L("Ramayana", "रामायण", "রামায়ণ"), sub: L("Valmiki's epic, kanda by kanda", "वाल्मीकि रामायण, कांड दर कांड", "বাল্মীকি রামায়ণ, কাণ্ড ধরে") },
       { slug: "mahabharata", icon: "chariot", label: L("Mahabharata", "महाभारत", "মহাভারত"), sub: L("The great epic, parva by parva", "महाकाव्य, पर्व दर पर्व", "মহাকাব্য, পর্ব ধরে") },
+      { slug: "chanakya", icon: "niti", label: L("Chanakya Niti", "चाणक्य नीति", "চাণক্য নীতি"), sub: L("17 chapters of practical wisdom", "व्यावहारिक ज्ञान के 17 अध्याय", "ব্যবহারিক জ্ঞানের ১৭টি অধ্যায়") },
       { slug: "katha", icon: "scroll", label: L("Stories", "कथाएँ", "গল্প"), sub: L("Katha for every day", "रोज़ की कथा", "প্রতিদিনের কথা") },
     ],
   },
@@ -43,11 +44,12 @@ export const MENU: MenuGroup[] = [
   {
     id: "life",
     label: L("Life", "जीवन", "জীবন"),
-    blurb: L("Vastu for your home, a knowledge test and books.", "घर के लिए वास्तु, ज्ञान परीक्षा और पुस्तकें।", "বাড়ির বাস্তু, জ্ঞানের পরীক্ষা আর বই।"),
+    blurb: L("Vastu for your home, a knowledge test, books, and a way to offer seva.", "घर के लिए वास्तु, ज्ञान परीक्षा, पुस्तकें और सेवा का अवसर।", "বাড়ির বাস্তু, জ্ঞানের পরীক্ষা, বই আর সেবার সুযোগ।"),
     items: [
       { slug: "vastu", icon: "home", label: L("Vastu", "वास्तु", "বাস্তু"), sub: L("For home and work", "घर और कार्यस्थल", "বাড়ি ও কাজের জায়গা") },
       { slug: "pariksha", icon: "quiz", label: L("Pariksha", "परीक्षा", "পরীক্ষা"), sub: L("Test your knowledge", "ज्ञान परखें", "জ্ঞান যাচাই") },
       { slug: "shop", icon: "bag", label: L("Shop", "दुकान", "দোকান"), sub: L("Books and PDFs", "पुस्तकें और PDF", "বই ও PDF") },
+      { slug: "seva", icon: "hands", label: L("Seva", "सेवा", "সেবা"), sub: L("Support our mission", "हमारे संकल्प में सहयोग", "আমাদের সংকল্পে সহযোগিতা") },
     ],
   },
 ];
@@ -67,4 +69,6 @@ export const MENU_ICON: Record<MenuIcon, string> = {
   home: "M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6",
   quiz: "M4 12a8 8 0 1 0 16 0 8 8 0 1 0-16 0M10 10a2 2 0 1 1 3 2c-1 .5-1 1-1 2M12 17v.01",
   bag: "M5 8h14l-1 12H6zM9 8a3 3 0 0 1 6 0",
+  niti: "M5 20 17 8M17 8c1-3 3-4 5-4-1 2-1 4-4 5M14 11l2 2M4 6h8M4 10h5",
+  hands: "M12 21V11c0-2-.4-4.5-1.5-6.5-.4-.7-1.4-.7-1.7 0-.7 1.8-.7 4-.4 6l-2.2 3.6c-.7 1.4-.7 3 0 4l1.8 2.9M12 21V11c0-2 .4-4.5 1.5-6.5.4-.7 1.4-.7 1.7 0 .7 1.8.7 4 .4 6l2.2 3.6c.7 1.4.7 3 0 4l-1.8 2.9",
 };
