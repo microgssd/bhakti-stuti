@@ -23,19 +23,6 @@ const fmt = (n: number, lang: Lang) => {
   return lang === "bn" ? s.replace(/\d/g, (d) => "০১২৩৪৫৬৭৮৯"[+d]) : s;
 };
 
-function Chakra() {
-  return (
-    <svg className="gb-chakra" viewBox="0 0 200 200" aria-hidden="true">
-      <circle cx="100" cy="100" r="92" /><circle cx="100" cy="100" r="70" className="soft" /><circle cx="100" cy="100" r="16" />
-      {Array.from({ length: 24 }, (_, i) => {
-        const a = (i * Math.PI) / 12;
-        return <line key={i} x1={100 + 16 * Math.cos(a)} y1={100 + 16 * Math.sin(a)} x2={100 + 70 * Math.cos(a)} y2={100 + 70 * Math.sin(a)} className="soft" />;
-      })}
-      {Array.from({ length: 12 }, (_, i) => <path key={i} transform={`rotate(${i * 30} 100 100)`} d="M100 8 Q106 18 100 26 Q94 18 100 8" />)}
-    </svg>
-  );
-}
-
 /** Home page "Granth" section: Gita (chapter of the day) + Ramayana, Mahabharata and Chanakya Niti tiles. */
 export default function GranthBento({ lang }: { lang: Lang }) {
   const s = T[lang];
@@ -53,8 +40,8 @@ export default function GranthBento({ lang }: { lang: Lang }) {
         </div>
       </div>
       <div className="gb-grid">
-        <Link href={`/${lang}/gita/${ch.n}`} className="gb-tile gb-gita">
-          <Chakra />
+        <Link href={`/${lang}/gita/${ch.n}`} className="gb-tile gb-img gb-photo gb-gita">
+          <img src="/img/home/gita-1200.webp" srcSet="/img/home/gita-700.webp 700w, /img/home/gita-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" />
           <span className="gb-pill">{s.chOfDay} · {fmt(ch.n, lang)}</span>
           <span className="gb-sa" lang="sa">{ch.sa}</span>
           <span className="gb-chname">{lang === "en" ? `${ch.translit} · ${ch.en}` : nameIn(ch, lang)}</span>
@@ -64,13 +51,13 @@ export default function GranthBento({ lang }: { lang: Lang }) {
           </span>
           <span className="gb-go" aria-hidden="true">→</span>
         </Link>
-        <Link href={`/${lang}/ramayana`} className="gb-tile gb-img gb-ram">
-          <img src="/img/ramayana/sundara/001.svg" alt="" loading="lazy" />
+        <Link href={`/${lang}/ramayana`} className="gb-tile gb-img gb-photo gb-ram">
+          <img src="/img/home/ramayana-700.webp" srcSet="/img/home/ramayana-700.webp 700w, /img/home/ramayana-1200.webp 1200w" sizes="(max-width: 760px) 50vw, 25vw" alt="" loading="lazy" />
           <span className="gb-foot"><b>{s.ram}</b><small>{s.ramMeta(fmt(ks.length, lang))}</small></span>
           <span className="gb-go" aria-hidden="true">→</span>
         </Link>
-        <Link href={`/${lang}/mahabharata`} className="gb-tile gb-img gb-mbh">
-          <img src="/img/mahabharata/bhishma/001.svg" alt="" loading="lazy" />
+        <Link href={`/${lang}/mahabharata`} className="gb-tile gb-img gb-photo gb-mbh">
+          <img src="/img/home/mahabharata-700.webp" srcSet="/img/home/mahabharata-700.webp 700w, /img/home/mahabharata-1200.webp 1200w" sizes="(max-width: 760px) 50vw, 25vw" alt="" loading="lazy" />
           <span className="gb-foot"><b>{s.mbh}</b><small>{s.mbhMeta(fmt(ps.length, lang), fmt(sections, lang))}</small></span>
           <span className="gb-go" aria-hidden="true">→</span>
         </Link>
