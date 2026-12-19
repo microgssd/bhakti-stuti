@@ -1976,3 +1976,12 @@ html[data-theme="night"] .mc-row em { color: #e9c46a; }
 }
 @media (prefers-reduced-motion: reduce) { .mb-mand, .mb .sv-flame, .mb .sv-glow { animation: none; } }
 .mb-diya, .sv-diya { overflow: visible; }
+/* Granth tiles with painted artwork (v30) */
+.gb-photo img { transform: none; transform-origin: center; }
+.gb-photo:hover img { transform: scale(1.05); }
+.gb-gita img { object-position: 30% 25%; }
+.gb-ram img { object-position: 38% 22%; }
+.gb-mbh img { object-position: 68% 40%; }
+.gb-gita.gb-img::before { background: linear-gradient(180deg, rgba(30,8,5,.15) 25%, rgba(30,8,5,.55) 55%, rgba(30,8,5,.94)); }
+.gb-gita .gb-sa, .gb-gita .gb-chname { text-shadow: 0 2px 12px rgba(0,0,0,.7); }
+@media (max-width: 760px) { .gb-gita img { object-position: 40% 20%; } .gb-mbh img { object-position: 72% 40%; } }
