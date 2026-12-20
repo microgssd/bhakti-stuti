@@ -1,6 +1,7 @@
 import Link from "next/link";
+import GitaSa, { saText } from "@/components/gita/GitaSa";
 import type { Lang } from "@/lib/i18n";
-import { gitaChapters, istDayNumber, kandas, nameIn, parvas } from "@/lib/content";
+import { gitaChapters, istDayNumber, kandas, nameIn, parvas, gitaChapterNames } from "@/lib/content";
 import { CHANAKYA, CHANAKYA_TOTAL } from "@/lib/chanakya";
 
 const T = {
@@ -43,7 +44,7 @@ export default function GranthBento({ lang }: { lang: Lang }) {
         <Link href={`/${lang}/gita/${ch.n}`} className="gb-tile gb-img gb-photo gb-gita">
           <img src="/img/home/gita-1200.webp" srcSet="/img/home/gita-700.webp 700w, /img/home/gita-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" />
           <span className="gb-pill">{s.chOfDay} · {fmt(ch.n, lang)}</span>
-          <span className="gb-sa" lang="sa">{ch.sa}</span>
+          <GitaSa as="span" className="gb-sa" text={saText(ch.sa, gitaChapterNames(ch.n).bn, gitaChapterNames(ch.n).iast)} />
           <span className="gb-chname">{lang === "en" ? `${ch.translit} · ${ch.en}` : nameIn(ch, lang)}</span>
           <span className="gb-foot">
             <b>{s.gita}</b>
