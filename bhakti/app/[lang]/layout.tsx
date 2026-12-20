@@ -41,6 +41,7 @@ export default function LangLayout({ children, params }: { children: React.React
         <link rel="preload" as="image" href="/intro/frame.webp" />
         <link rel="preload" as="image" href="/intro/door-left.webp" />
         <link rel="preload" as="image" href="/intro/door-right.webp" />
+        <script dangerouslySetInnerHTML={{ __html: `try{var g=localStorage.getItem("bhakti-gita-script");if(g==="deva"||g==="beng"||g==="latn")document.documentElement.dataset.gs=g}catch(e){}` }} />
         <script dangerouslySetInnerHTML={{ __html: `try{if(sessionStorage.getItem("bhakti-intro-seen"))document.documentElement.classList.add("intro-seen")}catch(e){}` }} />
         {/* Day/night before the first paint, so there is no white flash: saved choice, else the device setting. */}
         <script dangerouslySetInnerHTML={{ __html: `try{var t=localStorage.getItem("bhakti-theme");if(t!=="night"&&t!=="day")t=matchMedia("(prefers-color-scheme: dark)").matches?"night":"day";document.documentElement.dataset.theme=t;if(t==="night"){var m=document.querySelector('meta[name="theme-color"]');m&&m.setAttribute("content","#150b09")}}catch(e){}` }} />
