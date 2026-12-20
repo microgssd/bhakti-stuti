@@ -1,0 +1,51 @@
+import type { Lang } from "./i18n";
+
+const S = {
+  en: {
+    title: "Chanakya Niti", sub: "Timeless wisdom on wealth, friendship, learning and life",
+    metaDesc: "Chanakya Niti in Sanskrit with meanings in English, Hindi and Bangla: all 17 chapters, verse by verse.",
+    intro: "Chanakya, also known as Kautilya and Vishnugupta, was a teacher of Takshashila and the guide who helped Chandragupta Maurya found an empire. The verses gathered as Chanakya Niti (Chanakya Niti Darpana) are short, sharp lessons on money, friends, family, learning, speech and the right use of time, still quoted in Indian homes today.",
+    chapters: "Chapters", chapter: (n: number) => `Chapter ${n}`, verses: (n: number) => `${n} verses`, soon: "Coming soon",
+    eraTitle: "A note on some verses",
+    eraIntro: "A few verses reflect the social views of their time about women, caste and birth. We show the whole text faithfully, and mark those verses with a short note. They are part of history, not advice for today.",
+    eraBadge: "Of its time",
+    era: "This verse reflects the social views of its era. We show it faithfully as part of the text; it is not advice for today.",
+    script: "Script", size: "Text size", meaning: "Meaning",
+    prev: "Previous chapter", next: "Next chapter", all: "All chapters",
+    start: "Start reading", ask: "Ask Shree AI about Chanakya",
+    source: "Sanskrit text: Chanakya Niti Darpana from Sanskrit Wikisource (CC BY-SA 4.0), proofread by Bhakti-Stuti; chapters 1–3 follow the common reading. Meanings in English, Hindi and Bangla written by Bhakti-Stuti.",
+    soonText: "This chapter is being prepared and will be added soon.",
+  },
+  hi: {
+    title: "चाणक्य नीति", sub: "धन, मित्रता, विद्या और जीवन पर कालजयी ज्ञान",
+    metaDesc: "संस्कृत में चाणक्य नीति, हिंदी, अंग्रेज़ी और बांग्ला अर्थ सहित: सभी 17 अध्याय, श्लोक दर श्लोक।",
+    intro: "चाणक्य, जिन्हें कौटिल्य और विष्णुगुप्त भी कहा जाता है, तक्षशिला के आचार्य थे और उन्होंने चंद्रगुप्त मौर्य को साम्राज्य स्थापित करने में मार्ग दिखाया। चाणक्य नीति (चाणक्य नीति दर्पण) के श्लोक धन, मित्र, परिवार, विद्या, वाणी और समय के सही उपयोग पर छोटे पर गहरे पाठ हैं, जो आज भी भारतीय घरों में उद्धृत किए जाते हैं।",
+    chapters: "अध्याय", chapter: (n: number) => `अध्याय ${n}`, verses: (n: number) => `${n} श्लोक`, soon: "जल्द आ रहा है",
+    eraTitle: "कुछ श्लोकों के बारे में",
+    eraIntro: "कुछ श्लोक स्त्रियों, जाति और जन्म के बारे में अपने समय की सामाजिक सोच को दर्शाते हैं। हम पूरा ग्रंथ ज्यों का त्यों दे रहे हैं और ऐसे श्लोकों पर एक छोटी टिप्पणी लगाई है। वे इतिहास का अंश हैं, आज के लिए सलाह नहीं।",
+    eraBadge: "अपने समय का",
+    era: "यह श्लोक अपने समय की सामाजिक सोच को दर्शाता है। हम इसे ग्रंथ के अंश के रूप में ज्यों का त्यों दे रहे हैं; यह आज के लिए सलाह नहीं है।",
+    script: "लिपि", size: "अक्षर का आकार", meaning: "अर्थ",
+    prev: "पिछला अध्याय", next: "अगला अध्याय", all: "सभी अध्याय",
+    start: "पढ़ना शुरू करें", ask: "चाणक्य के बारे में श्री AI से पूछें",
+    source: "संस्कृत पाठ: संस्कृत विकिस्रोत का चाणक्यनीतिदर्पण (CC BY-SA 4.0), भक्ति-स्तुति द्वारा संशोधित; अध्याय 1–3 प्रचलित पाठ के अनुसार। हिंदी, अंग्रेज़ी और बांग्ला अर्थ भक्ति-स्तुति द्वारा लिखे गए।",
+    soonText: "यह अध्याय तैयार किया जा रहा है और जल्द ही जोड़ा जाएगा।",
+  },
+  bn: {
+    title: "চাণক্য নীতি", sub: "ধন, বন্ধুত্ব, বিদ্যা আর জীবন নিয়ে চিরকালের জ্ঞান",
+    metaDesc: "সংস্কৃতে চাণক্য নীতি, বাংলা, হিন্দি ও ইংরেজি অর্থসহ: সব ১৭টি অধ্যায়, শ্লোক ধরে ধরে।",
+    intro: "চাণক্য, যাঁকে কৌটিল্য ও বিষ্ণুগুপ্ত নামেও ডাকা হয়, ছিলেন তক্ষশিলার আচার্য, যিনি চন্দ্রগুপ্ত মৌর্যকে সাম্রাজ্য গড়ার পথ দেখিয়েছিলেন। চাণক্য নীতি (চাণক্য নীতি দর্পণ)-র শ্লোকগুলি ধন, বন্ধু, পরিবার, বিদ্যা, বাক্য আর সময়ের সঠিক ব্যবহার নিয়ে ছোট অথচ গভীর শিক্ষা, যা আজও ভারতের ঘরে ঘরে উদ্ধৃত হয়।",
+    chapters: "অধ্যায়", chapter: (n: number) => `অধ্যায় ${n}`, verses: (n: number) => `${n}টি শ্লোক`, soon: "শীঘ্রই আসছে",
+    eraTitle: "কয়েকটি শ্লোক সম্পর্কে",
+    eraIntro: "কিছু শ্লোক নারী, জাতি ও জন্ম নিয়ে তাদের সময়ের সামাজিক ভাবনার প্রতিফলন। আমরা পুরো গ্রন্থটি যথাযথভাবে দিচ্ছি এবং সেই শ্লোকগুলিতে একটি ছোট টীকা যোগ করেছি। সেগুলি ইতিহাসের অংশ, আজকের জন্য পরামর্শ নয়।",
+    eraBadge: "সে যুগের",
+    era: "এই শ্লোকটি তার যুগের সামাজিক ভাবনার প্রতিফলন। গ্রন্থের অংশ হিসেবে আমরা এটি যথাযথভাবে দিচ্ছি; এটি আজকের জন্য পরামর্শ নয়।",
+    script: "লিপি", size: "অক্ষরের মাপ", meaning: "অর্থ",
+    prev: "আগের অধ্যায়", next: "পরের অধ্যায়", all: "সব অধ্যায়",
+    start: "পড়া শুরু করুন", ask: "চাণক্য সম্পর্কে শ্রী AI-কে জিজ্ঞাসা করুন",
+    source: "সংস্কৃত পাঠ: সংস্কৃত উইকিসংকলনের চাণক্যনীতিদর্পণ (CC BY-SA 4.0), ভক্তি-স্তুতির সংশোধিত; অধ্যায় ১–৩ প্রচলিত পাঠ অনুযায়ী। বাংলা, হিন্দি ও ইংরেজি অর্থ ভক্তি-স্তুতির লেখা।",
+    soonText: "এই অধ্যায়টি প্রস্তুত হচ্ছে, শীঘ্রই যোগ করা হবে।",
+  },
+};
+export type ChanakyaStrings = (typeof S)["en"];
+export const ct = (l: Lang): ChanakyaStrings => (S[l] ?? S.en) as ChanakyaStrings;
