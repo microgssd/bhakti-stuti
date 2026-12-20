@@ -46,6 +46,12 @@ export function gitaBengaliScript(ref: string): string | undefined {
   return load<{ verses: Record<string, string> }>("gita/bn-script.json").verses[ref];
 }
 
+/** A chapter's Sanskrit name in Bengali letters and Roman (IAST), from the Bengali-script edition. */
+export function gitaChapterNames(n: number): { bn?: string; iast?: string } {
+  if (!has("gita/bn-script.json")) return {};
+  return load<{ chapters: Record<string, { bn: string; iast: string }> }>("gita/bn-script.json").chapters[String(n)] ?? {};
+}
+
 /** Meaning in the requested language, falling back to English. */
 export function verseMeaning(v: Verse, lang: Lang): { text: string; lang: Lang; origin?: string } {
   const own = lang === "en" ? v.en : v[lang];
