@@ -2,7 +2,9 @@ import Link from "next/link";
 import PracticeBar from "@/components/practice/PracticeBar";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { gitaChapter, gitaChapters, nameIn, verseMeaning } from "@/lib/content";
+import { gitaBengaliScript, gitaChapter, gitaChapterNames, gitaChapters, nameIn, verseMeaning } from "@/lib/content";
+import GitaSa, { saText } from "@/components/gita/GitaSa";
+import GitaScriptToggle from "@/components/gita/GitaScriptToggle";
 import { LANGS, isLang, num, t, type Lang } from "@/lib/i18n";
 
 export function generateStaticParams() {
@@ -20,22 +22,24 @@ export default function ChapterPage({ params }: { params: { lang: string; chapte
   if (!ch) notFound();
   const d = t(lang);
   const verses = gitaChapter(n);
+  const names = gitaChapterNames(n);
   return (
     <div className="wrap">
       <p className="crumbs"><Link href={`/${lang}/gita`}>{d.gita.title}</Link> / {d.gita.chapter} {num(n, lang)}</p>
       <header className="page-top">
-        <span className="deva-title" lang="sa">{ch.sa}</span>
+        <GitaSa as="span" className="deva-title" text={saText(ch.sa, names.bn, names.iast)} />
         <h1>{num(n, lang)}. {nameIn(ch, lang)}</h1>
         <p className="mono">{ch.translit} · {num(ch.verses, lang)} {d.gita.verses}</p>
       </header>
       <PracticeBar lang={lang} read={`gita:ch${n}`} />
+      <GitaScriptToggle lang={lang} />
       <ol className="verse-list">
         {verses.map((v) => (
           <li key={v.ref}>
             <Link href={`/${lang}/gita/${n}/${v.verse}`}>
               <span className="ref">{num(v.ref, lang)}</span>
               <span style={{ display: "flex", flexDirection: "column", gap: 6 }}>
-                <span className="sanskrit" lang="sa" style={{ fontSize: 18 }}>{v.devanagari}</span>
+                <GitaSa as="span" className="sanskrit gs-list" text={saText(v.devanagari, gitaBengaliScript(v.ref))} />
                 <span style={{ fontSize: 16 }}>{verseMeaning(v, lang).text}</span>
               </span>
             </Link>
