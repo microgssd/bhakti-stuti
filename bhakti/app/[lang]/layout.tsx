@@ -25,7 +25,7 @@ export function generateStaticParams() {
 }
 
 const FONTS =
-  "https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;900&family=Cormorant+SC:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Martel:wght@600;700&family=Rozha+One&family=Lora:ital,wght@0,400;0,500;1,400&family=JetBrains+Mono:wght@400;500&family=Tiro+Devanagari+Sanskrit&family=Noto+Sans+Devanagari:wght@400;500;700&family=Noto+Sans+Bengali:wght@400;500;700&family=Noto+Serif+Bengali:wght@400;600&display=swap";
+  "https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;900&family=Cormorant+SC:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Martel:wght@600;700&family=Rozha+One&family=Lora:ital,wght@0,400;0,500;1,400&family=JetBrains+Mono:wght@400;500&family=Tiro+Devanagari+Sanskrit:ital@0;1&family=Tiro+Bangla:ital@0;1&family=Noto+Sans+Devanagari:wght@400;500;700&family=Noto+Sans+Bengali:wght@400;500;700&family=Noto+Serif+Bengali:wght@400;600&display=swap";
 
 export default function LangLayout({ children, params }: { children: React.ReactNode; params: { lang: string } }) {
   if (!isLang(params.lang)) notFound();
