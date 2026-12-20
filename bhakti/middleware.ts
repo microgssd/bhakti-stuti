@@ -20,7 +20,7 @@ export function middleware(req: NextRequest) {
         return NextResponse.rewrite(url);
       }
     }
-    return NextResponse.next();
+    return withSeoLinks(NextResponse.next(), pathname);
   }
   const pref = req.cookies.get("lang")?.value;
   const accept = req.headers.get("accept-language") ?? "";
@@ -31,3 +31,28 @@ export function middleware(req: NextRequest) {
 }
 
 export const config = { matcher: ["/((?!api|_next|favicon.ico|robots.txt|.*\\.).*)"] };
+
+/** Pages that are personal or functional: no canonical/hreflang, and an X-Robots-Tag noindex for safety. */
+const PRIVATE = /^\/(en|hi|bn)\/(admin|profile|my-pdfs|devices|members|certificate|sankalp|pariksha\/[^/]+\/|practice)(\/|$)/;
+
+/**
+ * canonical + hreflang as HTTP Link headers on every page (Google reads both from headers), so every page has them even
+ * where the page itself sets none. Built from NEXT_PUBLIC_SITE_URL, like the sitemaps.
+ */
+function withSeoLinks(res: NextResponse, pathname: string) {
+  const site = (process.env.NEXT_PUBLIC_SITE_URL || "https://bhaktistuti.vercel.app").replace(/\/+$/, "");
+  const clean = pathname.replace(/\/+$/, "") || "/";
+  if (PRIVATE.test(clean + "/")) {
+    res.headers.set("X-Robots-Tag", "noindex, nofollow");
+    return res;
+  }
+  if (/^\/(en|hi|bn)\/ramayana\/[^/]+\/v\//.test(clean)) return res; // edition views: noindex pages, canonical is the kanda page
+  const rest = clean.replace(/^\/(en|hi|bn)/, "");
+  const links = [
+    `<${site}${clean}>; rel="canonical"`,
+    ...LANGS.map((l) => `<${site}/${l}${rest}>; rel="alternate"; hreflang="${l}"`),
+    `<${site}/en${rest}>; rel="alternate"; hreflang="x-default"`,
+  ];
+  res.headers.set("Link", links.join(", "));
+  return res;
+}
