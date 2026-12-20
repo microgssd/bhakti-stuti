@@ -1985,3 +1985,24 @@ html[data-theme="night"] .mc-row em { color: #e9c46a; }
 .gb-gita.gb-img::before { background: linear-gradient(180deg, rgba(30,8,5,.15) 25%, rgba(30,8,5,.55) 55%, rgba(30,8,5,.94)); }
 .gb-gita .gb-sa, .gb-gita .gb-chname { text-shadow: 0 2px 12px rgba(0,0,0,.7); }
 @media (max-width: 760px) { .gb-gita img { object-position: 40% 20%; } .gb-mbh img { object-position: 72% 40%; } }
+
+/* ---------- Gita shloka script: Devanagari / Bengali / Roman (v31) ---------- */
+.gs > span { display: none; white-space: pre-line; }
+html[data-gs="deva"] .gs > .gs-deva, html[data-gs="beng"] .gs > .gs-beng, html[data-gs="latn"] .gs > .gs-latn,
+html:not([data-gs])[lang="hi"] .gs > .gs-deva, html:not([data-gs])[lang="bn"] .gs > .gs-beng, html:not([data-gs])[lang="en"] .gs > .gs-latn { display: inline; }
+.gs > .gs-beng { font-family: "Noto Serif Bengali", var(--sanskrit), serif; }
+.gs > .gs-latn { font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; letter-spacing: 0; }
+.gs-main > span { font-size: 1em; }
+.verse-card .gs-main > .gs-beng { font-size: .92em; line-height: 1.75; }
+.verse-card .gs-main > .gs-latn { font-size: 1.08em; line-height: 1.55; }
+.gs-list { font-size: 18px; }
+.gs-list > .gs-latn { font-size: 19px; }
+.deva-title.gs > .gs-latn, .gb-sa.gs > .gs-latn { font-weight: 600; }
+.gb-sa.gs > .gs-latn { font-size: .92em; }
+.hh-deva.gs > .gs-latn { font-size: 1.05em; }
+/* the Roman pronunciation line is redundant when the shloka itself is in Roman letters */
+html[data-gs="latn"] .gs-pron, html:not([data-gs])[lang="en"] .gs-pron { display: none; }
+.gs-tools { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: 16px 0 4px; }
+.gs-tools-l { font: 600 12px/1 var(--mono, monospace); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+html[lang="hi"] .gs-tools-l, html[lang="bn"] .gs-tools-l { letter-spacing: 0; text-transform: none; font-size: 14px; }
+@media (max-width: 420px) { .gs-tools .cn-seg button { padding: 7px 11px; font-size: 13px; } }
