@@ -2006,3 +2006,24 @@ html[data-gs="latn"] .gs-pron, html:not([data-gs])[lang="en"] .gs-pron { display
 .gs-tools-l { font: 600 12px/1 var(--mono, monospace); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 html[lang="hi"] .gs-tools-l, html[lang="bn"] .gs-tools-l { letter-spacing: 0; text-transform: none; font-size: 14px; }
 @media (max-width: 420px) { .gs-tools .cn-seg button { padding: 7px 11px; font-size: 13px; } }
+
+/* ---------- Verses everywhere in Tiro (v33): Tiro Devanagari Sanskrit for Devanagari and Roman (IAST), Tiro Bangla for Bengali letters ---------- */
+:root { --verse-deva: "Tiro Devanagari Sanskrit", "Noto Serif Devanagari", serif; --verse-latn: "Tiro Devanagari Sanskrit", Georgia, serif; --verse-beng: "Tiro Bangla", "Noto Serif Bengali", serif; }
+[lang="sa"], .sanskrit, .hh-deva, .cn-deva, .gb-sa, .deva-title, .gs > .gs-deva, .manas .chaupais p, .manas .verse-lines p { font-family: var(--verse-deva); font-weight: 400; }
+[lang="sa-Latn"], .iast, .hh-iast, .cn-latn, .gs > .gs-latn { font-family: var(--verse-latn); font-style: normal; font-weight: 400; letter-spacing: 0; }
+[lang="sa-Beng"], .bn-sanskrit, .cn-beng, .gs > .gs-beng { font-family: var(--verse-beng); font-weight: 400; }
+/* reading comfort: Tiro is a text face, so give lines a little more air and keep the Roman a touch smaller than the Devanagari */
+.verse-card .gs-main > .gs-latn { font-size: .9em; line-height: 1.7; }
+.verse-card .gs-main > .gs-beng { font-size: .95em; line-height: 1.8; }
+.verse-card .iast { font-size: 17px; line-height: 1.7; }
+.gs-list > .gs-latn { font-size: 17px; line-height: 1.65; }
+.cn-latn { font-size: calc(19px * var(--cn-z, 1)); line-height: 1.75; }
+.hh-iast { font-size: 13.5px; }
+.gb-sa { font-size: clamp(22px, 2.6vw, 30px); }
+.gb-sa.gs > .gs-latn { font-size: .85em; font-weight: 400; }
+.deva-title.gs > .gs-latn { font-weight: 400; }
+/* script switch: readable gold text on the selected maroon pill everywhere (v31 relied on --g1, which only exists inside some sections) */
+.gs-tools .cn-seg { border-color: #c9a24a; }
+.gs-tools .cn-seg button { color: var(--ink); }
+.gs-tools .cn-seg button.on { background: #7a1f14; color: #f6dc8f; }
+html[data-theme="night"] .gs-tools .cn-seg button { color: #f3e6c8; }
