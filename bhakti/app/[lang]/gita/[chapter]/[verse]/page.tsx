@@ -5,7 +5,9 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { gitaBengaliScript, gitaChapter, gitaChapters, gitaVerse, nameIn, verseMeaning } from "@/lib/content";
 import { LANGS, isLang, num, t, type Lang } from "@/lib/i18n";
-import { toBengaliScript } from "@/lib/bengali-script";
+import { toIast } from "@/lib/iast";
+import GitaSa, { saText } from "@/components/gita/GitaSa";
+import GitaScriptToggle from "@/components/gita/GitaScriptToggle";
 
 export function generateStaticParams() {
   return LANGS.flatMap((lang) => gitaChapters().flatMap((c) => gitaChapter(c.n).map((v) => ({ lang, chapter: String(c.n), verse: String(v.verse) }))));
@@ -37,22 +39,17 @@ export default function VersePage({ params }: { params: { lang: string; chapter:
         <span className="label">{lang === "en" ? `BG ${v.ref}` : `${d.gita.title} ${num(v.ref, lang)}`}</span>
         <h1>{d.gita.verse} {num(v.ref, lang)}</h1>
       </header>
+      <GitaScriptToggle lang={lang} />
       {v.preface && (
         <div className="notice" style={{ marginTop: 16 }}>
-          {d.gita.preface}<br /><span className="sanskrit" lang="sa">{v.preface.devanagari}</span><br />{v.preface.en}
+          {d.gita.preface}<br /><GitaSa as="span" className="sanskrit" text={saText(v.preface.devanagari)} /><br />{v.preface.en}
         </div>
       )}
       <section className="verse-card">
-        <p className="sanskrit" lang="sa" style={{ margin: 0 }}>{v.devanagari}</p>
-        {lang === "bn" && (
-          <div className="verse-row">
-            <span className="label">{d.gita.pronounce}</span>
-            <p className="bn-sanskrit" lang="bn" style={{ margin: 0 }}>{gitaBengaliScript(v.ref) ?? toBengaliScript(v.devanagari)}</p>
-          </div>
-        )}
-        <div className="verse-row">
-          {lang === "bn" && <span className="label">{d.gita.iast}</span>}
-          <p className="iast" style={{ margin: 0 }}>{v.iast}</p>
+        <GitaSa className="sanskrit gs-main" text={saText(v.devanagari, gitaBengaliScript(v.ref))} />
+        <div className="verse-row gs-pron">
+          <span className="label">{d.gita.iast}</span>
+          <p className="iast" style={{ margin: 0 }} lang="sa-Latn">{toIast(v.devanagari)}</p>
         </div>
       </section>
       <section style={{ padding: "28px 0", display: "flex", flexDirection: "column", gap: 14, borderBottom: "1px solid var(--rule)" }}>
@@ -71,7 +68,7 @@ export default function VersePage({ params }: { params: { lang: string; chapter:
             <dl>
               {words.map((w, i) => (
                 <div key={i}>
-                  <dt lang={lang === "bn" ? "bn" : "sa"}>{lang === "bn" ? toBengaliScript(w.sa) : w.sa}</dt>
+                  <dt><GitaSa as="span" text={saText(w.sa)} /></dt>
                   <dd lang={lang}>{w[lang]}</dd>
                 </div>
               ))}
