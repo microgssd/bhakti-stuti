@@ -1,4 +1,6 @@
 import Link from "next/link";
+import GitaSa, { saText } from "@/components/gita/GitaSa";
+import { toIast } from "@/lib/iast";
 import AskBand from "@/components/AskBand";
 import AppNudge from "@/components/AppNudge";
 import FitWord from "@/components/FitWord";
@@ -9,7 +11,7 @@ import MissionBand from "@/components/home/MissionBand";
 import { listStories, t3 } from "@/lib/katha";
 import { kt, fillK } from "@/lib/i18n-katha";
 import { PlayButton } from "@/components/BhajanPlayer";
-import { gitaChapters, istWeekday, nameIn, playlistForDay, scriptureLabel, verseOfTheDay, verseMeaning, wordOfTheDay } from "@/lib/content";
+import { gitaBengaliScript, gitaChapters, istWeekday, nameIn, playlistForDay, scriptureLabel, verseOfTheDay, verseMeaning, wordOfTheDay } from "@/lib/content";
 import { isLang, num, t, type Lang } from "@/lib/i18n";
 import { cityById, daysBetween, todayIn, upcomingEkadashis, upcomingMoonDays } from "@/lib/panchang";
 import { products, vastu } from "@/lib/content";
@@ -108,8 +110,8 @@ export default async function Home({ params }: { params: { lang: string } }) {
                 <Link href={`/${lang}/gita/${verse.chapter}/${verse.verse}`} className="hh-ref">{HH[lang].bg} {num(verse.chapter, lang)}.{num(verse.verse, lang)} →</Link>
               </div>
               <div className="hh-divider" aria-hidden="true"><span /><HinduIcon name="lotus" size={20} /><span /></div>
-              <p className="hh-deva" lang="sa">{verse.devanagari}</p>
-              <p className="hh-iast">{verse.iast}</p>
+              <GitaSa className="hh-deva" text={saText(verse.devanagari, gitaBengaliScript(verse.ref))} />
+              <p className="hh-iast gs-pron" lang="sa-Latn">{toIast(verse.devanagari)}</p>
               <p className="hh-mean" lang={meaning.lang}>{meaning.text}</p>
               <Link href={`/${lang}/gita/${verse.chapter}/${verse.verse}`} className="hh-btn red">{HH[lang].read}</Link>
             </div>
