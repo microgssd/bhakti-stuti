@@ -10,7 +10,7 @@
     "translate:gita": "node scripts/translate-gita.mjs",
     "import:translations": "node scripts/import-translations.mjs",
     "import:krittibas": "node scripts/import-krittibas.mjs",
-    "prebuild": "node scripts/fetch-data.mjs && node scripts/build-search.mjs",
+    "prebuild": "node scripts/fetch-data.mjs && node scripts/build-search.mjs && node scripts/copy-pdf-worker.mjs",
     "predev": "node scripts/fetch-data.mjs && node scripts/build-search.mjs --if-missing",
     "prestart": "node scripts/ensure-search.mjs",
     "check:ai": "node scripts/check-ai.mjs",
@@ -31,6 +31,7 @@
     "minisearch": "^7.1.0",
     "next": "^14.2.35",
     "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "4.10.38",
     "react": "18.3.1",
     "react-dom": "18.3.1"
   },
