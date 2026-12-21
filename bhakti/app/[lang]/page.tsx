@@ -5,6 +5,8 @@ import AskBand from "@/components/AskBand";
 import AppNudge from "@/components/AppNudge";
 import FitWord from "@/components/FitWord";
 import HomeQuizTease from "@/components/quiz/HomeQuizTease";
+import StoryDrift from "@/components/home/StoryDrift";
+import VastuCompass from "@/components/home/VastuCompass";
 import GranthBento from "@/components/home/GranthBento";
 import MoonCards from "@/components/home/MoonCards";
 import MissionBand from "@/components/home/MissionBand";
@@ -51,6 +53,12 @@ function MoonIcon({ kind }: { kind: "purnima" | "amavasya" | "ekadashi" }) {
   return <svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="22" fill="#c4211a" /><circle cx="35" cy="22" r="18" fill="#f2f0ea" /><text x="15" y="41" textAnchor="middle" fontFamily="'Rozha One', serif" fontSize="12" fill="#f2f0ea">११</text></svg>;
 }
 
+const HX = {
+  en: { tonight: "Tonight's story", vastuTitle: "Every direction has a purpose", centre: "Centre" },
+  hi: { tonight: "आज रात की कहानी", vastuTitle: "हर दिशा का अपना उद्देश्य है", centre: "मध्य" },
+  bn: { tonight: "আজ রাতের গল্প", vastuTitle: "প্রতিটি দিকের নিজস্ব উদ্দেশ্য আছে", centre: "মধ্য" },
+} as const;
+
 const HH = {
   en: { akshara: "Akshara of the day", puja: "Morning Puja Mode", japa: "Begin 108 Japa", sloka: "Today’s sacred sloka", read: "Read Verse & Meaning", bg: "BG" },
   hi: { akshara: "आज का अक्षर", puja: "प्रातः पूजा", japa: "108 जप आरम्भ करें", sloka: "आज का पावन श्लोक", read: "श्लोक और अर्थ पढ़ें", bg: "गीता" },
@@ -88,7 +96,6 @@ export default async function Home({ params }: { params: { lang: string } }) {
     .sort((a, b) => a[1].localeCompare(b[1])).slice(0, 4)
     .map(([slug, date]) => ({ v: vidhiBySlug(slug)!, date }));
   const vd = vastu();
-  const vastuPick = ["NE", "SE", "SW", "N"].map((c) => vd.directions.find((x) => x.code === c)).filter(Boolean) as typeof vd.directions;
   const books = authEnabled()
     ? (await shopCatalog()).slice(0, 4).map((p) => ({ key: p.slug, name: pickName(p.name, lang), price: p.price, img: coverUrl(p.cover_path) }))
     : products().filter((p) => p.category === "pdf").slice(0, 4).map((p) => ({ key: p.slug, name: p.name[lang], price: p.price, img: p.image }));
@@ -175,20 +182,20 @@ export default async function Home({ params }: { params: { lang: string } }) {
         <HomeQuizTease lang={lang} />
 
         {stories.length > 0 && (
-          <section className="home-block" aria-labelledby="katha-h">
-            <header className="hb-head">
-              <h2 id="katha-h">{kt(lang).teaseTitle}</h2>
-              <p className="muted">{kt(lang).teaseSub}</p>
+          <section className="kt2" aria-labelledby="katha-h">
+            <span className="kt2-stars" aria-hidden="true" /><span className="kt2-moon" aria-hidden="true" />
+            <header className="kt2-head">
+              <div>
+                <span className="kt2-kick">{kt(lang).teaseTitle}</span>
+                <h2 id="katha-h">{HX[lang].tonight}</h2>
+                <p>{kt(lang).teaseSub}</p>
+              </div>
+              <Link className="kt2-all" href={`/${lang}/katha`}>{kt(lang).more} →</Link>
             </header>
-            <div className="kt-grid">
-              {stories.slice(0, 4).map((s) => (
-                <Link key={s.slug} href={`/${lang}/katha/${s.slug}`} className="kt-card">
-                  {s.cover ? <img src={s.cover.thumb} alt="" width={336} height={196} loading="lazy" /> : <div className="kt-noimg" aria-hidden="true">ॐ</div>}
-                  <div className="kt-body"><b>{t3(s.title, lang)}</b><span className="mono muted">{fillK(kt(lang).min, { n: num(s.minutes, lang) })} · {fillK(kt(lang).ages, { n: num(s.age, lang) })}</span></div>
-                </Link>
-              ))}
-            </div>
-            <Link className="see-more" href={`/${lang}/katha`}>{kt(lang).more} →</Link>
+            <StoryDrift label={kt(lang).teaseTitle} cards={stories.slice(0, 10).map((s) => ({
+              href: `/${lang}/katha/${s.slug}`, img: s.cover?.thumb, title: t3(s.title, lang),
+              tags: [fillK(kt(lang).min, { n: num(s.minutes, lang) }), fillK(kt(lang).ages, { n: num(s.age, lang) })],
+            }))} />
           </section>
         )}
 
@@ -228,21 +235,11 @@ export default async function Home({ params }: { params: { lang: string } }) {
           </div>
         </section>
 
-        <section className="home-block" aria-labelledby="va-h">
-          <header className="hb-head">
-            <h2 id="va-h"><HinduIcon name="home" size={34} /> {h.vastu}</h2>
-            <p className="muted">{h.vastuSub}</p>
-          </header>
-          <div className="vastu-glimpse">
-            {vastuPick.map((x) => (
-              <Link key={x.code} href={`/${lang}/vastu`} className="vg-card">
-                <span className="vg-code">{x.code}</span>
-                <b>{x.name[lang]}</b>
-                <span className="muted">{x.element[lang]} · {x.room[lang]}</span>
-              </Link>
-            ))}
-          </div>
-          <Link className="see-more" href={`/${lang}/vastu`}>{h.vastuMore} →</Link>
+        <section className="va2" aria-labelledby="va-h">
+          <VastuCompass pick="NE" centreLabel={HX[lang].centre}
+            dirs={vd.directions.map((x) => ({ code: x.code, label: x.code === "C" ? HX[lang].centre : x.code, sa: x.sa, name: x.name[lang], element: x.element[lang], room: x.room[lang], text: x.text[lang] }))}
+            head={<header className="va2-head"><span className="va2-kick">{h.vastu}</span><h2 id="va-h">{HX[lang].vastuTitle}</h2><p>{h.vastuSub}</p></header>}
+            foot={<Link className="va2-go" href={`/${lang}/vastu`}>{h.vastuMore} →</Link>} />
         </section>
 
         {books.length > 0 && (
