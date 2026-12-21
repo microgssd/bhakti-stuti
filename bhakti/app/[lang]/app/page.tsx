@@ -1,3 +1,4 @@
+import AppDownloadButton from "@/components/AppDownloadButton";
 import type { Metadata } from "next";
 import { isLang, type Lang } from "@/lib/i18n";
 import { appT } from "@/lib/i18n-app";
@@ -32,10 +33,7 @@ export default async function AppPage({ params }: { params: { lang: string } }) 
             <p className="ap-lead">{t.lead}</p>
             {r ? (
               <>
-                <a className="ap-dl" href="/api/app/download" download>
-                  <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" /></svg>
-                  {t.download}
-                </a>
+                <AppDownloadButton href="/api/app/download" download size="lg" top={`${t.free} · ${mb(r.bytes)}`} label={t.download} />
                 <p className="ap-meta">{t.version(r.version_name, mb(r.bytes), date)} · {t.needs}</p>
               </>
             ) : (
