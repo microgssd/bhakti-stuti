@@ -1,3 +1,5 @@
+import { NEXT_MARK, fallbackNext, nextSplitter } from "@/lib/ask-questions";
+import { istDayNumber } from "@/lib/content";
 import { pathSourcesFor } from "@/lib/path-texts";
 import { asksChanakya, chanakyaFallback, chanakyaSourcesFor } from "@/lib/chanakya";
 import { NextRequest } from "next/server";
@@ -25,7 +27,7 @@ function allowed(ip: string) {
   hits.set(ip, list);
   return true;
 }
-type Cached = { sources: PublicSource[]; text: string; at: number };
+type Cached = { sources: PublicSource[]; text: string; next: string[]; at: number };
 const cache = new Map<string, Cached>();
 const cacheKey = (lang: string, q: string) => `${lang}|${q.trim().toLowerCase().replace(/\s+/g, " ")}`;
 
@@ -43,7 +45,8 @@ Rules:
 - Keep answers warm, clear and practical: 80–220 words, short paragraphs, no headings. Respect all traditions; do not take sides between sampradayas.
 - Some Chanakya Niti verses carry the social views of their era (about women, caste or birth). When you use one, say plainly that it reflects its time, and do not present it as advice for today.
 - Vastu content is traditional guidance, not engineering advice. For health, legal, financial or crisis situations, gently suggest speaking to a qualified person or someone they trust.
-- Ekadashi dates depend on location and tradition; when dates are provided, mention the city and suggest confirming with a local panchang.`;
+- Ekadashi dates depend on location and tradition; when dates are provided, mention the city and suggest confirming with a local panchang.
+- After the answer, on a new line write ${NEXT_MARK} and then exactly 3 short follow-up questions, one per line, that this person might naturally ask you next. Write them as the person would say them, in the same language and script as your answer, under 12 words each, each ending with "?". They must be about the subject of this answer, differ from questions already asked, and be answerable from the scriptures and topics above. No numbering and no citations in them.`;
 
 type Plan = { query: string; focus: string[] };
 
@@ -138,6 +141,7 @@ export async function POST(req: NextRequest) {
       start(c) {
         c.enqueue(encoder.encode(JSON.stringify({ type: "sources", sources: hit.sources }) + "\n"));
         c.enqueue(encoder.encode(JSON.stringify({ type: "delta", text: hit.text }) + "\n"));
+        c.enqueue(encoder.encode(JSON.stringify({ type: "next", questions: hit.next }) + "\n"));
         c.enqueue(encoder.encode(JSON.stringify({ type: "done" }) + "\n"));
         c.close();
       },
@@ -181,14 +185,20 @@ export async function POST(req: NextRequest) {
       const pub = sources.map(toPublic);
       send({ type: "sources", sources: pub });
       let full = "";
+      const split = nextSplitter();
+      const show = (text: string) => { if (text) { full += text; send({ type: "delta", text }); } };
       try {
-        for await (const text of llmStream(cfg, { system: SYSTEM(lang), messages, maxTokens: 900 })) {
-          full += text;
-          send({ type: "delta", text });
-        }
+        for await (const text of llmStream(cfg, { system: SYSTEM(lang), messages, maxTokens: 1100 })) show(split.push(text));
+        const { rest, next: made } = split.end();
+        show(rest);
+        const asked = [...history.filter((m: { role?: string }) => m?.role === "user").map((m: { content?: unknown }) => String(m.content ?? "")), question];
+        const cited = pub.map((s) => s.cite).filter((c) => full.includes(`[[${c}]]`));
+        const fresh = made.filter((q) => !asked.some((a) => a.trim().toLowerCase() === q.toLowerCase()));
+        const next = fresh.length ? fresh : fallbackNext(cited.length ? cited : pub.map((s) => s.cite), asked, lang, istDayNumber());
+        send({ type: "next", questions: next });
         if (history.length === 0) {
           if (cache.size > 500) cache.delete(cache.keys().next().value as string);
-          cache.set(key, { sources: pub, text: full, at: Date.now() });
+          cache.set(key, { sources: pub, text: full, next, at: Date.now() });
         }
         send({ type: "done" });
       } catch (e) {
