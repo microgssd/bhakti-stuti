@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { gitaBengaliScript, gitaChapter, gitaChapterNames, gitaChapters, nameIn, verseMeaning } from "@/lib/content";
 import GitaSa, { saText } from "@/components/gita/GitaSa";
+import { GitaPlay, GitaPlayChapter } from "@/components/gita/GitaAudio";
 import GitaScriptToggle from "@/components/gita/GitaScriptToggle";
 import { abs, pageMeta } from "@/lib/site";
 import JsonLd, { breadcrumbs } from "@/components/seo/JsonLd";
@@ -36,6 +37,7 @@ export default function ChapterPage({ params }: { params: { lang: string; chapte
   const d = t(lang);
   const verses = gitaChapter(n);
   const names = gitaChapterNames(n);
+  const refs = verses.map((v) => v.ref);
   return (
     <div className="wrap">
       <JsonLd data={breadcrumbs([[d.gita.title, abs(`/${lang}/gita`)], [`${d.gita.chapter} ${num(n, lang)} · ${nameIn(ch, lang)}`, abs(`/${lang}/gita/${n}`)]])} />
@@ -45,9 +47,10 @@ export default function ChapterPage({ params }: { params: { lang: string; chapte
         <h1>{num(n, lang)}. {nameIn(ch, lang)}</h1>
         <p className="mono">{ch.translit} · {num(ch.verses, lang)} {d.gita.verses}</p>
       </header>
+      <GitaPlayChapter lang={lang} queue={refs} />
       <PracticeBar lang={lang} read={`gita:ch${n}`} />
       <GitaScriptToggle lang={lang} />
-      <ol className="verse-list">
+      <ol className="verse-list has-audio">
         {verses.map((v) => (
           <li key={v.ref}>
             <Link href={`/${lang}/gita/${n}/${v.verse}`}>
@@ -57,6 +60,7 @@ export default function ChapterPage({ params }: { params: { lang: string; chapte
                 <span style={{ fontSize: 16 }}>{verseMeaning(v, lang).text}</span>
               </span>
             </Link>
+            <GitaPlay lang={lang} vref={v.ref} queue={refs} />
           </li>
         ))}
       </ol>
