@@ -5,6 +5,7 @@ import AskBand from "@/components/AskBand";
 import AppNudge from "@/components/AppNudge";
 import FitWord from "@/components/FitWord";
 import HomeQuizTease from "@/components/quiz/HomeQuizTease";
+import { GitaPlay } from "@/components/gita/GitaAudio";
 import TimeHero from "@/components/home/TimeHero";
 import StoryDrift from "@/components/home/StoryDrift";
 import VastuCompass from "@/components/home/VastuCompass";
@@ -62,9 +63,9 @@ const HX = {
 } as const;
 
 const HH = {
-  en: { word: "Word of the day", puja: "Morning Puja Mode", japa: "Begin 108 Japa", sloka: "Sloka of the day", read: "Read Verse & Meaning", bg: "BG" },
-  hi: { word: "आज का शब्द", puja: "प्रातः पूजा", japa: "108 जप आरम्भ करें", sloka: "आज का श्लोक", read: "श्लोक और अर्थ पढ़ें", bg: "गीता" },
-  bn: { word: "আজকের শব্দ", puja: "প্রভাতী পূজা", japa: "১০৮ জপ শুরু করুন", sloka: "আজকের শ্লোক", read: "শ্লোক ও অর্থ পড়ুন", bg: "গীতা" },
+  en: { word: "Word of the day", puja: "Morning Puja Mode", japa: "Begin 108 Japa", sloka: "Sloka of the day", read: "Read Verse & Meaning", bg: "BG", play: "Play today’s sloka", japaS: "108 Japa", gita: "Gita" },
+  hi: { word: "आज का शब्द", puja: "प्रातः पूजा", japa: "108 जप आरम्भ करें", sloka: "आज का श्लोक", read: "श्लोक और अर्थ पढ़ें", bg: "गीता", play: "आज का श्लोक सुनें", japaS: "108 जप", gita: "गीता" },
+  bn: { word: "আজকের শব্দ", puja: "প্রভাতী পূজা", japa: "১০৮ জপ শুরু করুন", sloka: "আজকের শ্লোক", read: "শ্লোক ও অর্থ পড়ুন", bg: "গীতা", play: "আজকের শ্লোক শুনুন", japaS: "১০৮ জপ", gita: "গীতা" },
 } as const;
 
 /** Keeps the closing danda on the line of its last word. */
@@ -126,7 +127,7 @@ export default async function Home({ params }: { params: { lang: string } }) {
           <div className="nh-tm">
             {days.map(({ iso, today: isToday, pic }) => (
               <picture className="nh-pic" data-day={iso} key={iso} hidden={!isToday} suppressHydrationWarning>
-                <source media="(min-width: 600px) and (max-width: 900px)" srcSet={`/img/darshan/${pic.id}-wide.webp`} />
+                <source media="(max-width: 900px)" srcSet={`/img/darshan/${pic.id}-wide.webp`} />
                 <img src={`/img/darshan/${pic.id}.webp`} alt={pic.name[lang]} width={840} height={1024} loading={isToday ? "eager" : "lazy"} decoding="async" fetchPriority={isToday ? "high" : "auto"} />
               </picture>
             ))}
@@ -134,6 +135,26 @@ export default async function Home({ params }: { params: { lang: string } }) {
           </div>
           {days.map(({ iso, today: isToday, verse, word, wordSource, meaning }) => (
           <div className="hh-day" data-day={iso} key={iso} hidden={!isToday} suppressHydrationWarning>
+            {/* Phones: two small cards and two buttons, so Shree AI shows without scrolling. */}
+            <div className="mh">
+              <details className="mh-w">
+                <summary>
+                  <small>{HH[lang].word}</small>
+                  <FitWord className="mh-big" text={lang === "bn" ? word.bn : word.sa} lang={lang === "bn" ? "bn" : "sa"} max={33} min={17} />
+                  <span>{word.m[lang]}</span>
+                </summary>
+                <p className="mh-tr">{word.tr}{wordSource ? `, ${wordSource}` : ""}</p>
+                <p lang={lang}>{word.t[lang]}</p>
+              </details>
+              <Link className="mh-s" href={`/${lang}/gita/${verse.chapter}/${verse.verse}`}>
+                <small>{HH[lang].sloka}</small>
+                <b>{HH[lang].gita} {num(verse.chapter, lang)}.{num(verse.verse, lang)}</b>
+                <span lang={meaning.lang}>{meaning.text}</span>
+              </Link>
+              <GitaPlay lang={lang} vref={`${verse.chapter}.${verse.verse}`} queue={[`${verse.chapter}.${verse.verse}`]} wide label={HH[lang].play}
+                fallback={<Link href={`/${lang}/gita/${verse.chapter}/${verse.verse}`} className="ga-wide">{HH[lang].read}</Link>} />
+              <Link href={`/${lang}/japa`} className="mh-j">{HH[lang].japaS}</Link>
+            </div>
             <div className="nh-w">
               <Corners />
               <div className="nh-top"><span>{HH[lang].word}</span>{wordSource && <span className="nh-pill">{wordSource}</span>}</div>
