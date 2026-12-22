@@ -73,10 +73,3 @@ export function kalas(y: number, m: number, d: number, lat: number, lon: number)
 
 /** Abhijit muhurta: the eighth of the day's fifteen muhurtas. */
 export const abhijit = (k: Kala) => { const q = (k.set - k.rise) / 15; return [k.rise + 7 * q, k.rise + 8 * q] as const; };
-
-/** Clock hour for the hero drawing, stretched so sunrise is 6.3 and sunset 17.4 all year round. */
-export function sceneHour(k: Kala, at: number) {
-  const R = 6.3, S = 17.4, day = k.set - k.rise, night = DAY - day;
-  const h = at < k.rise ? R - ((k.rise - at) / night) * (24 - S + R) : at <= k.set ? R + ((at - k.rise) / day) * (S - R) : S + ((at - k.set) / night) * (24 - S + R);
-  return (h + 24) % 24;
-}
