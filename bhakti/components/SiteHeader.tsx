@@ -4,6 +4,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { LANGS, LANG_LABEL, t, type Lang } from "@/lib/i18n";
 import { MENU, MENU_ICON, type MenuIcon } from "@/lib/i18n-menu";
+import MenuSheet from "./MenuSheet";
 import AccountMenu from "./AccountMenu";
 import ThemeToggle from "./ThemeToggle";
 
@@ -20,7 +21,7 @@ function Icon({ name }: { name: MenuIcon }) {
   );
 }
 
-/** Temple-toran header: maroon bar, four menu groups with drop-down panels (desktop) or a full mandala sheet (phone). */
+/** Temple-toran header: maroon bar, four menu groups with drop-down panels (desktop) or a sheet from the bottom (phone). */
 export default function SiteHeader({ lang }: { lang: Lang }) {
   const path = usePathname() || `/${lang}`;
   const rest = path.split("/").slice(2).join("/");
@@ -102,37 +103,14 @@ export default function SiteHeader({ lang }: { lang: Lang }) {
             {!phone && <AccountMenu lang={lang} />}
             <ThemeToggle lang={lang} />
             <button type="button" className="sh-menu" aria-expanded={sheet} aria-controls="sh-sheet" onClick={() => setSheet((o) => !o)}>
-              {sheet ? d.nav.close : d.nav.menu}
+              {d.nav.menu}
             </button>
           </div>
         </div>
         <div className="sh-edge" aria-hidden="true" />
       </div>
 
-      {sheet && (
-        <div className="sh-sheet" id="sh-sheet">
-          <svg className="sh-mand" viewBox="0 0 200 200" aria-hidden="true">
-            <circle cx="100" cy="100" r="96" /><circle cx="100" cy="100" r="72" /><circle cx="100" cy="100" r="44" />
-            {Array.from({ length: 16 }, (_, i) => <path key={i} transform={`rotate(${i * 22.5} 100 100)`} d="M100 4 Q112 40 100 56 Q88 40 100 4" />)}
-          </svg>
-          <div className="sh-sheet-in">
-            <Link href={`/${lang}/ask`} className="sh-aipill"><span aria-hidden="true">✦</span> {d.nav.ask}</Link>
-            {MENU.map((g) => (
-              <section key={g.id}>
-                <h3 className="sh-gh">{g.label[lang]}</h3>
-                <div className="sh-tiles">
-                  {g.items.map((i) => (
-                    <Link key={i.slug} href={`/${lang}/${i.slug}`} className={`sh-tl${isOn(i.slug) ? " on" : ""}`} aria-current={isOn(i.slug) ? "page" : undefined}>
-                      <Icon name={i.icon} />{i.label[lang]}
-                    </Link>
-                  ))}
-                </div>
-              </section>
-            ))}
-            <div className="sh-foot">{langs}{phone && <AccountMenu lang={lang} />}</div>
-          </div>
-        </div>
-      )}
+      {sheet && <MenuSheet lang={lang} isOn={isOn} onClose={() => setSheet(false)} foot={<>{langs}{phone && <AccountMenu lang={lang} />}</>} />}
     </header>
   );
 }
