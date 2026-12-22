@@ -5,6 +5,7 @@ import AskBand from "@/components/AskBand";
 import AppNudge from "@/components/AppNudge";
 import FitWord from "@/components/FitWord";
 import HomeQuizTease from "@/components/quiz/HomeQuizTease";
+import TimeHero from "@/components/home/TimeHero";
 import StoryDrift from "@/components/home/StoryDrift";
 import VastuCompass from "@/components/home/VastuCompass";
 import GranthBento from "@/components/home/GranthBento";
@@ -15,7 +16,7 @@ import { kt, fillK } from "@/lib/i18n-katha";
 import { PlayButton } from "@/components/BhajanPlayer";
 import { gitaBengaliScript, gitaChapters, istWeekday, nameIn, playlistForDay, scriptureLabel, verseOfTheDay, verseMeaning, wordOfTheDay } from "@/lib/content";
 import { isLang, num, t, type Lang } from "@/lib/i18n";
-import { cityById, daysBetween, todayIn, upcomingEkadashis, upcomingMoonDays } from "@/lib/panchang";
+import { CITIES, cityById, daysBetween, todayIn, upcomingEkadashis, upcomingMoonDays } from "@/lib/panchang";
 import { products, vastu } from "@/lib/content";
 import { authEnabled } from "@/lib/supabase/server";
 import { coverUrl, pickName, shopCatalog } from "@/lib/pdf-shop";
@@ -110,6 +111,7 @@ export default async function Home({ params }: { params: { lang: string } }) {
   return (
     <>
       <div className="home-warm"><div className="wrap">
+        <TimeHero lang={lang} cities={CITIES} />
         <section className="hh" aria-label={d.home.wordLabel}>
           {days.map(({ iso, today: isToday, verse, word, wordSource, meaning, weekdayLabel }) => (
           <div className="hh-day" data-day={iso} key={iso} hidden={!isToday} suppressHydrationWarning>
