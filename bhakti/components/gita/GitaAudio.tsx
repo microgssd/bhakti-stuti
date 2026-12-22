@@ -179,7 +179,7 @@ function Ico({ k }: { k: "play" | "pause" | "prev" | "next" | "close" }) {
 }
 
 /** Round play button on one shloka. It plays that shloka alone; `queue` is what the player's next button goes to. */
-export function GitaPlay({ lang, vref, queue, wide = false, book = "gita" }: { lang: Lang; vref: string; queue: string[]; wide?: boolean; book?: AudioBook }) {
+export function GitaPlay({ lang, vref, queue, wide = false, book = "gita", label, fallback = null }: { lang: Lang; vref: string; queue: string[]; wide?: boolean; book?: AudioBook; label?: string; /** Shown while there is no recording to play. */ fallback?: React.ReactNode }) {
   const { ready, need, current, playing, loading, toggle } = useContext(C);
   const btn = useRef<HTMLButtonElement>(null);
   const id = audioId(book, vref);
@@ -194,11 +194,11 @@ export function GitaPlay({ lang, vref, queue, wide = false, book = "gita" }: { l
     }
     was.current = on;
   }, [on, playing, wide]);
-  if (!ready[book]) return null;
+  if (!ready[book]) return <>{fallback}</>;
   const live = on && playing;
   return (
     <button ref={btn} type="button" className={`${wide ? "ga-wide" : "ga-btn"}${on ? " on" : ""}`} onClick={() => toggle(id, queue.map((x) => audioId(book, x)))} aria-label={`${live ? T[lang].pause : T[lang].play} ${num(vref, lang)}`}>
-      {on && loading ? <i className="ga-spin" /> : <Ico k={live ? "pause" : "play"} />}{wide && <span>{live ? T[lang].pause : T[lang].play}</span>}
+      {on && loading ? <i className="ga-spin" /> : <Ico k={live ? "pause" : "play"} />}{wide && <span>{live ? T[lang].pause : label ?? T[lang].play}</span>}
     </button>
   );
 }
