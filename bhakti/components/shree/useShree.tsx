@@ -7,7 +7,7 @@ import { signInWithGoogle } from "@/lib/signin";
 import { fill, pt } from "@/lib/i18n-practice";
 
 export type Src = { cite: string; label: string; href: string; original?: string };
-export type Turn = { q: string; a: string; sources: Src[]; status: "loading" | "streaming" | "done" | "error"; error?: string; limit?: { signedIn: boolean; n: number; member?: boolean } };
+export type Turn = { q: string; a: string; sources: Src[]; next?: string[]; status: "loading" | "streaming" | "done" | "error"; error?: string; limit?: { signedIn: boolean; n: number; member?: boolean } };
 
 export { MARK } from "@/lib/shree-mark";
 import { MARK } from "@/lib/shree-mark";
@@ -50,6 +50,7 @@ export function useShree(lang: Lang, refs: string[] = []) {
           const ev = JSON.parse(line);
           if (ev.type === "sources") update((x) => ({ ...x, sources: ev.sources, status: "streaming" }));
           else if (ev.type === "delta") update((x) => ({ ...x, a: x.a + ev.text }));
+          else if (ev.type === "next") update((x) => ({ ...x, next: Array.isArray(ev.questions) ? ev.questions.filter((q: unknown) => typeof q === "string").slice(0, 3) : [] }));
           else if (ev.type === "done") update((x) => ({ ...x, status: "done" }));
           else if (ev.type === "error") {
             // Only show the technical reason to the site owner testing locally.
@@ -85,7 +86,7 @@ function Answer({ text, sources, lang }: { text: string; sources: Src[]; lang: L
 }
 
 /** Renders the questions, streamed answers and cited sources. */
-export function Turns({ turns, lang, hideFirstQuestion = false }: { turns: Turn[]; lang: Lang; hideFirstQuestion?: boolean }) {
+export function Turns({ turns, lang, hideFirstQuestion = false, onAsk }: { turns: Turn[]; lang: Lang; hideFirstQuestion?: boolean; onAsk?: (q: string) => void }) {
   const d = t(lang).ask;
   return (
     <>
@@ -120,6 +121,12 @@ export function Turns({ turns, lang, hideFirstQuestion = false }: { turns: Turn[
                     </Link>
                   ))}
                 </div>
+              </div>
+            )}
+            {onAsk && i === turns.length - 1 && x.status === "done" && (x.next?.length ?? 0) > 0 && (
+              <div className="ask-next">
+                <p className="label">{{ en: "Ask next", hi: "आगे पूछें", bn: "এরপর জিজ্ঞাসা করুন" }[lang]}</p>
+                {x.next!.map((q) => <button key={q} type="button" onClick={() => onAsk(q)}>{q}<span aria-hidden="true">↗</span></button>)}
               </div>
             )}
           </section>
