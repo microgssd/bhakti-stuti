@@ -2288,8 +2288,6 @@ html[data-theme="night"] .nh-s { background: linear-gradient(120deg, #24130d, #1
 .th-br { display: inline-flex; align-items: center; gap: 13px; margin: 10px 0 9px; font: 600 20px/1.2 var(--se); white-space: nowrap; font-variant-numeric: lining-nums tabular-nums; } .th-br em { width: 34px; height: 1px; background: #e9c98a; } .th-bk { width: 9px; height: 36px; border: 1.6px solid #e9c98a; border-right: 0; border-radius: 9px 0 0 9px; } .th-bk.r { transform: scaleX(-1); }
 .th-ln { height: 4px; border-radius: 4px; background: rgba(255,246,225,.22); overflow: hidden; } .th-ln u { display: block; height: 100%; border-radius: 4px; background: #efb04a; } .th .th-lf { margin-top: 6px; font: 600 14px/1.4 var(--sans); color: #ffe2a0; }
 .th-nx { display: flex; flex-wrap: wrap; align-items: center; gap: 0 7px; width: 100%; min-height: 46px; margin-top: 4px; padding: 6px 0; border: 0; background: none; color: #fff6e1; font: 500 15px/1.4 var(--sans); text-align: left; cursor: pointer; } .th-nx .r { font-variant-numeric: tabular-nums; } .th-nx svg { color: #e9c98a; } .th-nx:focus-visible { outline: 2px solid #ffe2a0; outline-offset: 2px; border-radius: 8px; }
-@media (max-width: 900px) { .nh { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; gap: 8px; padding: 8px; } .nh-tm { grid-row: auto; min-height: 740px; } .nh-pic { inset: 0 0 auto; height: 460px; } .nh-w, .nh-s { padding: 32px 26px 30px; } .nh-co { width: 38px; } .nh-w::before { width: 58%; opacity: .45; } .th { padding: 0 26px 16px; } }
-@media (max-width: 480px) { .nh-tr { font-size: 23px; } .nh-sa { font-size: 21px; } .nh-bt .nh-go { flex: 1 1 100%; } .nh-pill { margin-right: 10px; } .th .th-h { font-size: 42px; } .th-ck { font-size: 68px; } }
 .nh-bd, .nh-bd > div { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
 /* Computers: the hero stays about three quarters of the screen, so Shree AI and the next section show at first glance. */
 @media (min-width: 901px) {
@@ -2423,3 +2421,29 @@ body:has(.adm) :is(.toran, .site-footer, .tabbar, .app-bar, .member-pitch-wrap) 
   .rav.on { width: 42%; max-width: 440px; margin: 24px 0 0 auto; }
   .rav.on + ol { margin-top: calc(min(42%, 440px) * -0.5625) !important; padding-right: calc(min(42%, 440px) + 32px) !important; }
 }
+
+/* ===== v47 Home hero on phones and small tablets: a banner with the day's painting, two small cards, two buttons ===== */
+.mh, .th .th-m { display: none; }
+@media (max-width: 900px) {
+  .nh { display: block; margin: 12px 0 16px; padding: 0; border-radius: 0; background: none; box-shadow: none; }
+  .nh-w, .nh-s, .th > .th-d, .th > .th-ck, .th > .th-nm, .th > .th-no, .th > .th-br, .th > .th-ln, .th > .th-lf, .th > .th-nx { display: none; }
+  .nh-tm { min-height: 0; height: clamp(190px, 50vw, 330px); border-radius: 20px; } .nh-tm::after { display: none; }
+  .nh-pic { inset: 0; } .nh-pic img { object-position: 50% 22%; } .nh-pic::after { height: 66%; background: linear-gradient(rgba(42,13,8,0), rgba(42,13,8,.88)); }
+  .th { position: static; min-height: 0; padding: 0 18px 8px; } .th > * { position: relative; } .th .th-h { font-size: clamp(31px, 8.6vw, 42px); line-height: 1.15; }
+  .th > .th-m { position: static; display: flex; align-items: center; gap: 5px; min-height: 30px; padding: 0 0 4px; border: 0; background: none; color: #ffeccb; font: 500 14.5px/1.4 var(--sans); text-align: start; cursor: pointer; }
+  .th-m > * { position: relative; } .th-m::before { content: ""; position: absolute; inset: 0; border-radius: 20px; } .th-m:focus-visible { outline: 0; } .th-m:focus-visible::before { box-shadow: inset 0 0 0 3px #ffe2a0; } .th-m svg { color: #f3cf7a; }
+  .mh { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
+  .mh-w, .mh-s { grid-column: span 3; min-width: 0; border-radius: 18px; padding: 13px 14px 14px; text-decoration: none; }
+  .mh small { display: block; font: 600 13px/1.35 var(--sans); } .mh summary { list-style: none; cursor: pointer; } .mh summary::-webkit-details-marker { display: none; }
+  .mh-w { background: #3a120b; color: #f8e6c6; } .mh-w small { color: #ecca8c; } .mh-w summary > span:last-child { display: block; font: 500 14px/1.4 var(--sans); }
+  .mh-big { display: block; max-width: 100%; margin: 3px 0 1px; font-family: var(--display-deva); line-height: 1.42; color: #f3cf7a; } .mh-big:lang(bn) { font-family: var(--bangla); font-weight: 600; }
+  .mh-w[open] { grid-column: 1 / -1; } .mh-w p { margin: 8px 0 0; font: 400 15.5px/1.55 "Lora", var(--sanskrit), serif; } .mh-w p:lang(bn) { font-family: var(--bangla); } .mh-w .mh-tr { color: #ecca8c; font-size: 14.5px; }
+  .mh-s { background: #fffaf0; color: #2b140b; box-shadow: 0 6px 18px rgba(90,42,16,.1); } .mh-s small { color: #8a4b16; } .mh-s b { display: block; margin: 5px 0 3px; font: 600 25px/1.25 "Cormorant Garamond", "Martel", "Noto Serif Bengali", serif; font-variant-numeric: lining-nums; }
+  .mh-s span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; font: 400 14px/1.42 var(--sans); } .mh-w:focus-within, .mh-s:focus-visible, .mh-j:focus-visible { outline: 3px solid #d9a441; outline-offset: 2px; } .mh-w:not(:has(summary:focus-visible)) { outline: 0; }
+  .mh > .ga-wide { grid-column: span 4; } .mh-j { grid-column: span 2; }
+  .mh > .ga-wide, .mh-j {  align-self: stretch; justify-content: center; min-height: 48px; padding: 8px 14px; border-radius: 99px; font: 600 15.5px/1.3 var(--sans); text-decoration: none; text-align: center; }
+  .mh-w[open] + .mh-s { grid-column: 1 / -1; }
+  .mh > .ga-wide { color: #2a1206; background: linear-gradient(#fbe7a6, #e3b150); } .mh-j { display: flex; align-items: center; color: #5a2a10; box-shadow: inset 0 0 0 1.5px #a8781f; }
+  html[data-theme="night"] .mh-s { background: #24130d; color: #f6ead6; } html[data-theme="night"] .mh-s small, html[data-theme="night"] .mh-j { color: #ecca8c; }
+}
+@media (max-width: 340px) { .mh { gap: 9px; } .mh-w, .mh-s { padding: 11px; } .mh > .ga-wide, .mh-j { font-size: 14px; padding-inline: 8px; } }
