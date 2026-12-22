@@ -2400,3 +2400,26 @@ body:has(.adm) :is(.toran, .site-footer, .tabbar, .app-bar, .member-pitch-wrap) 
   .adm-g4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } .adm-g2, .adm-g3 { grid-template-columns: minmax(0, 1fr); } .adm-hero { padding: 20px; } .adm-num { padding: 16px; } .adm .admin-search { flex-wrap: wrap; } .adm .admin-search input { flex-basis: 100%; }
 }
 @media (prefers-reduced-motion: reduce) { .adm-lights i, .adm-flame .fl, .adm-mandala, .ga-spin { animation: none; } }
+
+/* Shree AI: follow-up questions under the last answer */
+.ask-next { display: grid; border-bottom: 1px solid var(--line, #d9cdb8); }
+.ask-next .label { margin: 0 0 8px; }
+.ask-next button { display: flex; justify-content: space-between; align-items: center; gap: 14px; min-height: 48px; padding: 10px 2px; border: 0; border-top: 1px solid var(--line, #d9cdb8); background: none; color: inherit; font: inherit; line-height: 1.4; text-align: start; cursor: pointer; }
+.ask-next button span { color: #c4211a; flex: none; }
+.ask-next button:hover, .ask-next button:focus-visible { text-decoration: underline; text-underline-offset: 4px; }
+
+/* A YouTube video inside a reading page (Hanuman Chalisa) */
+.rav { display: block; width: 100%; max-width: 720px; margin: 24px auto 28px; padding: 0; border: 0; border-radius: 24px; overflow: hidden; background: #52160b; color: #fff3e0; text-align: start; cursor: pointer; font: inherit; }
+.rav img { display: block; width: 100%; height: auto; }
+.rav-text { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 14px 16px 14px 20px; }
+.rav-text b { display: block; font-size: 19px; line-height: 1.35; }
+.rav-text small { display: block; font-size: 14px; line-height: 1.45; color: #f0dec2; }
+.rav-text i { flex: none; display: grid; place-items: center; width: 54px; height: 54px; border-radius: 50%; background: linear-gradient(135deg, #f8dc9a, #c4943f); color: #2a0b06; }
+.rav:focus-visible { outline: 3px solid #c4211a; outline-offset: 3px; }
+.rav.on { position: sticky; top: var(--rav-top, 8px); z-index: 20; aspect-ratio: 16 / 9; cursor: default; background: #000; box-shadow: 0 14px 34px rgba(40, 12, 6, 0.28); }
+.rav.on iframe { display: block; width: 100%; height: 100%; border: 0; }
+@media (max-width: 760px) { .rav.on { top: 0; width: calc(100% + 36px); max-width: none; margin-inline: -18px; border-radius: 0; } }
+@media (min-width: 761px) {
+  .rav.on { width: 42%; max-width: 440px; margin: 24px 0 0 auto; }
+  .rav.on + ol { margin-top: calc(min(42%, 440px) * -0.5625) !important; padding-right: calc(min(42%, 440px) + 32px) !important; }
+}
