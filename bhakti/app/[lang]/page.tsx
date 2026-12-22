@@ -137,7 +137,7 @@ export default async function Home({ params }: { params: { lang: string } }) {
             <div className="nh-w">
               <Corners />
               <div className="nh-top"><span>{HH[lang].word}</span>{wordSource && <span className="nh-pill">{wordSource}</span>}</div>
-              <div className="nh-fit"><FitWord className="nh-big" text={lang === "bn" ? word.bn : word.sa} lang={lang === "bn" ? "bn" : "sa"} max={124} min={52} /></div>
+              <div className="nh-fit"><FitWord className="nh-big" text={lang === "bn" ? word.bn : word.sa} lang={lang === "bn" ? "bn" : "sa"} max={92} min={52} /></div>
               <p className="nh-tr">{word.tr}, {word.m[lang]}</p>
               <p className="nh-th" lang={lang}>{word.t[lang]}</p>
               <div className="nh-bt">
@@ -148,10 +148,16 @@ export default async function Home({ params }: { params: { lang: string } }) {
             <div className="nh-s">
               <Corners />
               <div className="nh-top"><span>{HH[lang].sloka}</span><Link href={`/${lang}/gita/${verse.chapter}/${verse.verse}`} className="nh-pill">{HH[lang].bg} {num(verse.chapter, lang)}.{num(verse.verse, lang)}</Link></div>
-              <GitaSa className="nh-sa" text={saText(glue(verse.devanagari), glue(gitaBengaliScript(verse.ref)))} />
-              <p className="nh-ia gs-pron" lang="sa-Latn">{toIast(verse.devanagari)}</p>
-              <p className="nh-me" lang={meaning.lang}>{meaning.text}</p>
-              <Link href={`/${lang}/gita/${verse.chapter}/${verse.verse}`} className="nh-go red">{HH[lang].read}</Link>
+              <div className="nh-bd">
+                <div>
+                  <GitaSa className="nh-sa" text={saText(glue(verse.devanagari), glue(gitaBengaliScript(verse.ref)))} />
+                  <p className="nh-ia gs-pron" lang="sa-Latn">{toIast(verse.devanagari).replace(/ +(\|)/g, "\u00a0$1")}</p>
+                </div>
+                <div>
+                  <p className="nh-me" lang={meaning.lang}>{meaning.text}</p>
+                  <Link href={`/${lang}/gita/${verse.chapter}/${verse.verse}`} className="nh-go red">{HH[lang].read}</Link>
+                </div>
+              </div>
             </div>
           </div>
           ))}
