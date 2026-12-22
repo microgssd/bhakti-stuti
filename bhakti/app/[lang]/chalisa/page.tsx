@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import InlineShree from "@/components/InlineShree";
 import { chalisa, playlists } from "@/lib/content";
-import { PlayButton } from "@/components/BhajanPlayer";
+import ReadAlongVideo from "@/components/ReadAlongVideo";
 import Link from "next/link";
 import { pt } from "@/lib/i18n-path";
 import { pageMeta } from "@/lib/site";
@@ -11,7 +11,7 @@ import { isLang, num, t, type Lang } from "@/lib/i18n";
 export function generateMetadata({ params }: { params: { lang: string } }): Metadata {
   const lang = (isLang(params.lang) ? params.lang : "en") as Lang;
   const c = SEO["/chalisa"][lang];
-  return pageMeta(lang, "/chalisa", { title: c.title, description: c.desc, image: c.image });
+  return pageMeta(lang, "/chalisa", { title: c.title, description: c.desc, image: "/img/chalisa/hanuman-share.jpg" });
 }
 
 export default function ChalisaPage({ params }: { params: { lang: string } }) {
@@ -19,6 +19,7 @@ export default function ChalisaPage({ params }: { params: { lang: string } }) {
   const d = t(lang);
   const c = chalisa();
   const bn = lang === "bn";
+  const video = playlists().find((p) => p.slug === "chalisa")?.videos?.[0];
   const Block = ({ label, line, id, n }: { label: string; line: { text: string; en: string; hi?: string; bn?: string; textBn?: string }; id?: string; n?: number }) => (
     <li id={id} style={{ borderTop: "1px solid var(--rule)", padding: "20px 0", display: "grid", gridTemplateColumns: "90px minmax(0,1fr)", gap: 16 }}>
       <span className="label">{label}</span>
@@ -42,11 +43,18 @@ export default function ChalisaPage({ params }: { params: { lang: string } }) {
         {bn ? <span className="deva-title" lang="bn">শ্রী হনুমান চালিশা</span> : <span className="deva-title" lang="hi">श्री हनुमान चालीसा</span>}
         <h1>{d.chalisa.title}</h1>
         <p>{d.chalisa.by}</p>
-        {(() => { const h = playlists().find((p) => p.slug === "chalisa"); return h ? <div><PlayButton source={{ id: h.slug, videos: h.videos, list: h.list }} label={h.title[lang]} text={`${t(lang).bhajan.play} · ${h.title[lang]}`} /></div> : null; })()}
         <p><Link href={`/${lang}/path`}>{pt(lang).back} →</Link></p>
         {lang === "en" && <p className="mono muted">{c.note}</p>}
         {bn && c.noteBn && <p className="mono muted">{c.noteBn}</p>}
       </header>
+      {video && (
+        <ReadAlongVideo
+          video={video}
+          img="/img/chalisa/hanuman.webp"
+          title={{ en: "Listen and read along", hi: "सुनें और साथ में पढ़ें", bn: "শুনুন আর সঙ্গে পড়ুন" }[lang]}
+          by={{ en: "Hariharan, T-Series · plays from YouTube", hi: "हरिहरन, T-Series · YouTube से", bn: "হরিহরন, T-Series · YouTube থেকে" }[lang]}
+        />
+      )}
       <ol style={{ listStyle: "none", margin: 0, padding: "12px 0" }}>
         {c.opening.map((x, i) => <Block key={`o${i}`} label={d.chalisa.doha} line={x} />)}
         {c.chaupai.map((x) => <Block key={x.n} id={`c${x.n}`} n={x.n} label={`${d.chalisa.chaupai} ${num(x.n!, lang)}`} line={x} />)}
