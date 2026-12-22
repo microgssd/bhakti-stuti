@@ -19,7 +19,7 @@ export default async function AdminStoriesPage({ params }: { params: { lang: str
   return (
     <div className="wrap" style={{ paddingBottom: 48 }}>
       <header className="page-top">
-        <span className="label">ADMIN · <Link href={`/${lang}/admin`}>Users</Link> · <Link href={`/${lang}/admin/pdfs`}>PDF books</Link> · <Link href={`/${lang}/admin/orders`}>Orders</Link> · <Link href={`/${lang}/admin/app`}>App</Link> · Stories</span>
+        <span className="label">ADMIN · <Link href={`/${lang}/admin`}>Users</Link> · <Link href={`/${lang}/admin/pdfs`}>PDF books</Link> · <Link href={`/${lang}/admin/orders`}>Orders</Link> · <Link href={`/${lang}/admin/app`}>App</Link> · <Link href={`/${lang}/admin/audio`}>Audio</Link> · Stories</span>
         <h1>Stories (Katha)</h1>
         <p>Fix a word, change a picture, reorder pages, add a new story, hide one or delete it — in English, Hindi and Bengali. Saved changes appear on the site within a few seconds.</p>
       </header>
