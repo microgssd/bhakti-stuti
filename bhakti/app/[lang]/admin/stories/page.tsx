@@ -21,7 +21,7 @@ export default async function AdminStoriesPage({ params }: { params: { lang: str
         <h1>Stories (Katha)</h1>
         <p>Fix a word, change a picture, reorder pages, add a new story, hide one or delete it — in English, Hindi and Bengali. Saved changes appear on the site within a few seconds.</p>
       </header>
-      {stories.length === 0 && <p className="notice">No stories in the database yet. Load the 32 ready-made stories with <code>npm run seed:katha</code>, or click “New story”.</p>}
+      {stories.length === 0 && <p className="notice">No stories in the database yet. Load the ready-made stories with <code>npm run seed:katha</code>, or click “New story”.</p>}
       <StoryAdmin stories={stories} groups={KATHA_GROUPS} artBase={artBase} />
     </div>
   );
