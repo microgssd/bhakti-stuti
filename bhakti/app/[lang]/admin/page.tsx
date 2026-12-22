@@ -13,8 +13,8 @@ export const dynamic = "force-dynamic";
 const n = (x: number) => x.toLocaleString("en-IN");
 const ist = (o: Intl.DateTimeFormatOptions, d: Date | string = new Date()) => new Date(d).toLocaleString("en-IN", { timeZone: "Asia/Kolkata", ...o });
 const gb = (b: number) => (b / 1e9).toFixed(b < 1e8 ? 3 : 2);
-/** One recording is about 0.133 MB. Supabase's free plan allows 5 GB cached and 5 GB direct a month. */
-const SHLOKA_BYTES = 140_000, FREE_BYTES = 5e9;
+/** Supabase's free plan allows 5 GB cached and 5 GB direct a month. Recordings are on Cloudflare and have no limit. */
+const FREE_BYTES = 5e9;
 
 export default async function AdminPage({ params, searchParams }: { params: { lang: string }; searchParams: { aitest?: string } }) {
   const lang = (isLang(params.lang) ? params.lang : "en") as Lang;
@@ -75,7 +75,7 @@ export default async function AdminPage({ params, searchParams }: { params: { la
           {a?.top.length ? (
             <ol className="adm-top">
               {a.top.map((t) => (
-                <li key={t.ref}><Link href={`/${lang}/gita/${t.ref.replace(".", "/")}`}>{t.ref}</Link><div><p>{shlokaStart(t.ref)}</p><i style={{ width: `${(t.n / a.top[0].n) * 100}%` }} /></div><b>{n(t.n)}</b></li>
+                <li key={t.ref}><Link href={t.ref[0] === "c" ? `/${lang}/chanakya/${t.ref.slice(1).replace(".", "#v")}` : `/${lang}/gita/${t.ref.replace(".", "/")}`} title={t.ref[0] === "c" ? "Chanakya Niti" : "Bhagavad Gita"}>{t.ref[0] === "c" ? `Ch ${t.ref.slice(1)}` : t.ref}</Link><div><p>{shlokaStart(t.ref)}</p><i style={{ width: `${(t.n / a.top[0].n) * 100}%` }} /></div><b>{n(t.n)}</b></li>
               ))}
             </ol>
           ) : <p className="adm-empty">No plays yet this month. They appear here as people listen.</p>}
@@ -83,7 +83,7 @@ export default async function AdminPage({ params, searchParams }: { params: { la
         <section className="adm-card">
           <div className="adm-row"><h2>Supabase this month</h2><span>Estimate</span></div>
           {meter("App downloads", a?.downloads.monthBytes ?? 0)}
-          {meter("Gita audio", (a?.month.plays ?? 0) * SHLOKA_BYTES)}
+          <span className="adm-empty">Audio: on Cloudflare, no limit. {n(a?.month.plays ?? 0)} plays this month.</span>
           <div className="adm-split">
             <div><span>Members</span><b>{pct(a?.month.member ?? 0)}</b></div><div><span>Free</span><b>{pct((a?.month.plays ?? 0) - (a?.month.member ?? 0))}</b></div>
             <div><span>In the app</span><b>{pct(a?.month.app ?? 0)}</b></div><div><span>Website</span><b>{pct((a?.month.plays ?? 0) - (a?.month.app ?? 0))}</b></div>
