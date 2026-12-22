@@ -1,3 +1,4 @@
+/* Kept for app versions up to 1.17.0; the website and newer apps use /api/audio/books and /api/audio/heard. */
 import { NextRequest, NextResponse } from "next/server";
 import { FREE_LISTENS, MEMBER_LISTENS } from "@/lib/gita-audio";
 import { audioLink, gitaManifest, lockAudio } from "@/lib/gita-audio-server";
