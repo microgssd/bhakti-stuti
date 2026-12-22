@@ -1,8 +1,7 @@
 "use client";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { num, type Lang } from "@/lib/i18n";
-import { abhijit, GREET, KALA, kalas, sceneHour } from "@/lib/kala";
-import { gangaScene } from "@/lib/ganga-scene";
+import { abhijit, GREET, KALA, kalas } from "@/lib/kala";
 
 export type HeroCity = { id: string; name: string; lat: number; lon: number; tz: string };
 const NAMES: Record<string, [string, string]> = {
@@ -28,42 +27,35 @@ function local(at: number, tz: string) {
   return { y: g("year"), m: g("month"), d: g("day"), h: g("hour"), min: g("minute") };
 }
 
-/** Home hero: greeting by the time of day, the Ganga ghat in that light, and the current and next Vedic part of the day. */
+/** The text over the Home hero's painting: greeting by the time of day, the clock, and the current and next Vedic part of the day. */
 export default function TimeHero({ lang, cities }: { lang: Lang; cities: HeroCity[] }) {
   const d = T[lang];
   const sid = useId().replace(/:/g, "");
   const [now, setNow] = useState<number | null>(null);
   const [city, setCity] = useState<HeroCity>(cities[0]);
-  const [wide, setWide] = useState(true);
   const dlg = useRef<HTMLDialogElement>(null);
 
   useEffect(() => {
     setCity(firstCity(cities));
-    const mq = matchMedia("(min-width: 821px)");
-    const size = () => setWide(mq.matches);
     const tick = () => setNow(Date.now());
-    size(); tick();
-    mq.addEventListener("change", size);
+    tick();
     // On the minute, so the clock never lags.
     let t = 0;
     const loop = () => { t = window.setTimeout(() => { tick(); loop(); }, 60000 - (Date.now() % 60000) + 30); };
     loop();
     document.addEventListener("visibilitychange", tick);
-    return () => { clearTimeout(t); mq.removeEventListener("change", size); document.removeEventListener("visibilitychange", tick); };
+    return () => { clearTimeout(t); document.removeEventListener("visibilitychange", tick); };
   }, [cities]);
 
   const day = now === null ? null : local(now, city.tz);
   const list = useMemo(() => (day ? kalas(day.y, day.m, day.d, city.lat, city.lon) : []), [day?.y, day?.m, day?.d, city]); // eslint-disable-line react-hooks/exhaustive-deps
   const i = now === null ? -1 : list.findIndex((k) => now >= k.from && now < k.to);
   const cur = list[i], next = list[i + 1];
-  // Redrawn every five minutes only: a redraw restarts the birds and the boat.
-  const slot = now === null ? 0 : Math.floor(now / 300000);
-  const svg = useMemo(() => (cur && now !== null ? gangaScene(cur.id, wide ? 1216 : 390, wide ? 560 : 590, sceneHour(cur, now), wide, sid, now) : ""), [slot, wide, city, cur?.id]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const clock = (at: number): [string, string] => { const x = local(at + 30000, city.tz); return [`${num(x.h % 12 || 12, lang)}:${num(String(x.min).padStart(2, "0"), lang)}`, x.h < 12 ? "am" : "pm"]; };
   const span = (a: number, b: number) => { const x = clock(a), y = clock(b); return x[1] === y[1] ? `${x[0]} – ${y.join(" ")}` : `${x.join(" ")} – ${y.join(" ")}`; };
   const place = lang === "en" ? city.name : NAMES[city.id]?.[lang === "hi" ? 0 : 1] ?? city.name;
-  if (!cur || !next || now === null || !day) return <section className="th" aria-busy="true"><div className="th-hi"><p className="th-h">{lang === "en" ? "Namaste" : lang === "hi" ? "नमस्ते" : "নমস্কার"}</p></div></section>;
+  if (!cur || !next || now === null || !day) return <div className="th" aria-busy="true"><p className="th-h">{lang === "en" ? "Namaste" : lang === "hi" ? "नमस्ते" : "নমস্কার"}</p></div>;
 
   const left = Math.max(1, Math.ceil((cur.to - now) / 60000));
   const from = clock(cur.from), to = clock(cur.to), tm = clock(now - 30000);
@@ -71,25 +63,19 @@ export default function TimeHero({ lang, cities }: { lang: Lang; cities: HeroCit
   const start = Math.floor(i / 11) * 11;
   const [ab1, ab2] = abhijit(cur);
   return (
-    <section className="th" aria-label={GREET[KALA[cur.id].greet][lang]}>
-      <div className="th-sc" aria-hidden="true" dangerouslySetInnerHTML={{ __html: svg }} />
-      <div className="th-hi">
-        <p className="th-h">{GREET[KALA[cur.id].greet][lang]}</p>
-        <p className="th-d">{new Date(now).toLocaleDateString(LOCALE[lang], { weekday: "long", day: "numeric", month: "long", timeZone: city.tz })} · {place}</p>
-      </div>
-      <div className="th-kp">
-        <div className="th-top">
-          <div className="th-nm"><b>{KALA[cur.id].name[lang]}</b><i lang={lang === "en" ? "hi" : "en"}>{KALA[cur.id].name[lang === "en" ? "hi" : "en"]}</i></div>
-          <time className="th-ck">{tm[0]}<small>{tm[1]}</small></time>
-        </div>
-        <div className="th-br"><i className="th-bk" aria-hidden="true" /><span>{from.join(" ")}</span><em aria-hidden="true" /><span>{to.join(" ")}</span><i className="th-bk r" aria-hidden="true" /></div>
-        <div className="th-ln" aria-hidden="true"><u style={{ width: `${pct}%` }} /><s style={{ left: `${pct}%` }} /></div>
-        <div className="th-do"><span>{KALA[cur.id].note[lang]}</span><b>{left >= 60 ? d.hm(num(Math.floor(left / 60), lang), num(left % 60, lang)) : d.m(num(left, lang))}</b></div>
-        <button type="button" className="th-nx" onClick={() => dlg.current?.showModal()} aria-haspopup="dialog">
-          <span className="l">{d.next}</span><span className="n">{KALA[next.id].name[lang]}</span><span className="r">{span(next.from, next.to)}</span>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E9C98A" strokeWidth="2.4" strokeLinecap="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
-        </button>
-      </div>
+    <div className="th">
+      <p className="th-h">{GREET[KALA[cur.id].greet][lang]}</p>
+      <p className="th-d">{new Date(now).toLocaleDateString(LOCALE[lang], { weekday: "long", day: "numeric", month: "long", timeZone: city.tz })}, {place}</p>
+      <time className="th-ck">{tm[0]}<small>{tm[1]}</small></time>
+      <p className="th-nm"><b>{KALA[cur.id].name[lang]}</b> <i lang={lang === "en" ? "hi" : "en"}>{KALA[cur.id].name[lang === "en" ? "hi" : "en"]}</i></p>
+      <p className="th-no">{KALA[cur.id].note[lang]}</p>
+      <div className="th-br"><i className="th-bk" aria-hidden="true" /><span>{from.join(" ")}</span><em aria-hidden="true" /><span>{to.join(" ")}</span><i className="th-bk r" aria-hidden="true" /></div>
+      <div className="th-ln" aria-hidden="true"><u style={{ width: `${pct}%` }} /></div>
+      <p className="th-lf">{left >= 60 ? d.hm(num(Math.floor(left / 60), lang), num(left % 60, lang)) : d.m(num(left, lang))}</p>
+      <button type="button" className="th-nx" onClick={() => dlg.current?.showModal()} aria-haspopup="dialog">
+        <span>{d.next}</span> <b>{KALA[next.id].name[lang]}</b> <span className="r">{span(next.from, next.to)}</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+      </button>
       <dialog ref={dlg} className="th-day" aria-labelledby={`${sid}d`} onClick={(e) => { if (e.target === dlg.current) dlg.current?.close(); }}>
         <div className="th-day-in">
           <header><h2 id={`${sid}d`}>{d.day}</h2><button type="button" onClick={() => dlg.current?.close()} aria-label={d.close}>×</button></header>
@@ -108,6 +94,6 @@ export default function TimeHero({ lang, cities }: { lang: Lang; cities: HeroCit
           </ol>
         </div>
       </dialog>
-    </section>
+    </div>
   );
 }
