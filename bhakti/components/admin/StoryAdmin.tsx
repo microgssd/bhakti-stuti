@@ -7,9 +7,11 @@ type L3 = { en: string; hi: string; bn: string };
 type Page = L3 & { img?: string };
 export type AdminStory = { slug: string; grp: string; ord: number; age: number; minutes: number; title: L3; summary: L3; lesson: L3; pages: Page[]; published?: boolean };
 
+export type AdminCard = { slug: string; grp: string; ord: number; title: L3; published?: boolean; cover: string };
+
 const LANGS = [["en", "English"], ["hi", "हिंदी"], ["bn", "বাংলা"]] as const;
 type LK = (typeof LANGS)[number][0];
-const GROUP_NAMES: Record<string, string> = { avatars: "Boons and avatars", ramayana: "Ramayana", mahabharata: "Mahabharata heroes", devotees: "Child devotees", "ganesha-krishna": "Ganesha and Krishna" };
+const GROUP_NAMES: Record<string, string> = { avatars: "Boons and avatars", ramayana: "Ramayana", mahabharata: "Mahabharata heroes", devotees: "Child devotees", "ganesha-krishna": "Ganesha and Krishna", "shiva-devi": "Shiva and Devi", saints: "Saints and devotees" };
 const empty3 = (): L3 => ({ en: "", hi: "", bn: "" });
 const pad = (k: number) => String(k + 1).padStart(3, "0");
 /** Same limit as the server (app/api/admin/stories/route.ts). A blank line starts a new paragraph on the site. */
@@ -22,8 +24,15 @@ async function post<T = Record<string, unknown>>(url: string, body: unknown): Pr
   return j as T;
 }
 
+async function getFull(slug: string): Promise<AdminStory | null> {
+  const r = await fetch(`/api/admin/stories?slug=${encodeURIComponent(slug)}`, { cache: "no-store" });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(j.error || `Error ${r.status}`);
+  return j.story ?? null;
+}
+
 /** Admin editor for Katha stories: every field in all three languages, page pictures, order, hide/show, delete. */
-export default function StoryAdmin({ stories, groups, artBase }: { stories: AdminStory[]; groups: string[]; artBase: string }) {
+export default function StoryAdmin({ stories, groups, artBase }: { stories: AdminCard[]; groups: string[]; artBase: string }) {
   const router = useRouter();
   const [edit, setEdit] = useState<{ s: AdminStory; isNew: boolean } | null>(null);
   const [lang, setLang] = useState<LK>("en");
@@ -34,7 +43,15 @@ export default function StoryAdmin({ stories, groups, artBase }: { stories: Admi
   const imgUrl = (slug: string, p: Page, k: number) => (p.img === "" ? "" : `${artBase}/${p.img || `katha/${slug}/${pad(k)}.svg`}`);
   const list = useMemo(() => stories.filter((s) => !filter || (s.title.en + s.title.hi + s.title.bn + s.slug).toLowerCase().includes(filter.toLowerCase())), [stories, filter]);
 
-  const open = (s: AdminStory) => {
+  const open = async (slug: string) => {
+    setBusy(slug); setMsg(null);
+    let s: AdminStory | null = null;
+    try { s = await getFull(slug); if (!s) throw new Error("This story is not in the database any more."); }
+    catch (e) { setMsg({ ok: false, text: (e as Error).message }); setBusy(""); return; }
+    setBusy("");
+    edited(s);
+  };
+  const edited = (s: AdminStory) => {
     // Pin each page's picture to an explicit path so moving pages keeps their pictures.
     const pages = s.pages.map((p, k) => ({ ...p, img: p.img === undefined ? `katha/${s.slug}/${pad(k)}.svg` : p.img }));
     setEdit({ s: { ...structuredClone(s), pages, published: s.published !== false }, isNew: false });
@@ -91,9 +108,75 @@ export default function StoryAdmin({ stories, groups, artBase }: { stories: Admi
     catch (e) { setMsg({ ok: false, text: (e as Error).message }); }
     setBusy("");
   };
-  const quickToggle = async (s: AdminStory) => {
-    setBusy(s.slug);
-    try { await post("/api/admin/stories", { story: { ...s, published: s.published === false } }); router.refresh(); }
+  /** Pictures inside a stories file: { "katha/<slug>/001.svg": "<svg…>", "katha/<slug>/thumb/001.webp": "base64:…" }.
+   *  Each goes straight to the art bucket under that exact name, so the story's pages find them by themselves. */
+  const importPictures = async (pics: Record<string, string>) => {
+    const by = new Map<string, string[]>();
+    for (const p of Object.keys(pics)) { const slug = p.split("/")[1] ?? ""; by.set(slug, [...(by.get(slug) ?? []), p]); }
+    const total = Object.keys(pics).length;
+    const failed = new Map<string, string>();
+    let sent = 0;
+    const blob = (p: string) => {
+      const v = pics[p];
+      if (!v.startsWith("base64:")) return new Blob([v], { type: "image/svg+xml" });
+      const bin = atob(v.slice(7));
+      return new Blob([Uint8Array.from(bin, (c) => c.charCodeAt(0))], { type: "image/webp" });
+    };
+    for (const [slug, paths] of by) {
+      try {
+        const { bucket, links } = await post<{ bucket: string; links: { path: string; token: string; contentType: string }[] }>("/api/admin/stories/upload-url", { slug, paths });
+        const queue = [...links];
+        await Promise.all(Array.from({ length: 4 }, async () => {
+          for (let l = queue.shift(); l; l = queue.shift()) {
+            const send = () => supabaseBrowser().storage.from(bucket).uploadToSignedUrl(l!.path, l!.token, blob(l!.path), { contentType: l!.contentType, upsert: true, cacheControl: "3600" });
+            let { error } = await send();
+            if (error) ({ error } = await send());
+            if (error) failed.set(slug, error.message);
+            sent++;
+            setMsg({ ok: true, text: `Uploading pictures: ${sent} of ${total}. Keep this page open.` });
+          }
+        }));
+      } catch (e) { failed.set(slug, (e as Error).message); sent += paths.length; }
+    }
+    return failed;
+  };
+  /** Stories file (JSON): { stories: [{ slug, pages, … }] }. A story already on the site keeps its title, group,
+   *  order and pictures unless the file gives new ones; a new story needs every field. One save per story. */
+  const importFile = async (file: File) => {
+    setMsg(null); setBusy("import");
+    const bad: string[] = [];
+    let done = 0;
+    try {
+      const j = JSON.parse(await file.text()) as { stories?: Partial<AdminStory>[]; pictures?: Record<string, string> };
+      const items = (j.stories ?? []).filter((x) => x && x.slug && Array.isArray(x.pages) && x.pages.length);
+      if (!items.length) throw new Error("This is not a stories file.");
+      const slugs = new Set(items.map((x) => x.slug!));
+      const pics = Object.fromEntries(Object.entries(j.pictures ?? {}).filter(([p, v]) => typeof v === "string" && slugs.has(p.split("/")[1])));
+      const nPics = Object.keys(pics).length;
+      const have = new Set(stories.map((x) => x.slug));
+      const upd = items.filter((x) => have.has(x.slug!)).length;
+      if (!confirm(`${upd} stories will be updated and ${items.length - upd} added${nPics ? `, with ${nPics} pictures` : ""}. The old text of the updated stories is replaced. Continue?`)) { setBusy(""); return; }
+      const noPics = nPics ? await importPictures(pics) : new Map<string, string>();
+      for (const it of items) {
+        setMsg({ ok: true, text: `Saving ${done + bad.length + 1} of ${items.length}: ${it.title?.en ?? it.slug}` });
+        try {
+          // A story whose pictures did not arrive is not saved, so the site never shows a story with broken pictures.
+          if (noPics.has(it.slug!)) throw new Error(`pictures not uploaded (${noPics.get(it.slug!)})`);
+          const old = have.has(it.slug!) ? await getFull(it.slug!) : null;
+          if (!old && (!it.title || !it.grp)) throw new Error("not on the site yet, and the file has no title or group");
+          const pages = it.pages!.map((p, k) => (p.img === undefined && old?.pages[k]?.img !== undefined ? { ...p, img: old.pages[k].img } : p));
+          await post("/api/admin/stories", { story: { ...(old ?? { published: true }), ...it, pages }, isNew: !old });
+          done++;
+        } catch (e) { bad.push(`${it.slug}: ${(e as Error).message}`); }
+      }
+      setMsg({ ok: !bad.length, text: `${done} of ${items.length} stories saved.${bad.length ? ` Not saved: ${bad.join("; ")}. Import the same file again to retry.` : " The site shows them within a few seconds."}` });
+      router.refresh();
+    } catch (e) { setMsg({ ok: false, text: e instanceof SyntaxError ? "This is not a stories file." : (e as Error).message }); }
+    setBusy("");
+  };
+  const quickToggle = async (c: AdminCard) => {
+    setBusy(c.slug);
+    try { const s = await getFull(c.slug); if (!s) throw new Error("This story is not in the database any more."); await post("/api/admin/stories", { story: { ...s, published: s.published === false } }); router.refresh(); }
     catch (e) { setMsg({ ok: false, text: (e as Error).message }); }
     setBusy("");
   };
@@ -104,24 +187,23 @@ export default function StoryAdmin({ stories, groups, artBase }: { stories: Admi
     <div className="sa">
       <div className="sa-bar">
         <button type="button" className="btn solid" onClick={create}>+ New story</button>
+        <label className={`btn${busy === "import" ? " busy" : ""}`}>{busy === "import" ? "Importing…" : "Import stories file"}<input type="file" accept=".json,application/json" hidden disabled={busy === "import"} onChange={(e) => { const f = e.target.files?.[0]; if (f) importFile(f); e.target.value = ""; }} /></label>
         <input type="search" placeholder="Search stories" value={filter} onChange={(e) => setFilter(e.target.value)} aria-label="Search stories" />
         <span className="muted">{stories.length} stories · {stories.filter((s) => s.published !== false).length} shown on site</span>
       </div>
       {Msg}
       <table className="admin-table sa-table">
-        <thead><tr><th></th><th>Story</th><th>Group</th><th>Order</th><th>Pages</th><th>On site</th><th></th></tr></thead>
+        <thead><tr><th></th><th>Story</th><th>Group</th><th>Order</th><th>On site</th><th></th></tr></thead>
         <tbody>
           {list.map((s) => {
-            const cover = s.pages.findIndex((p) => p.img !== "");
             return (
               <tr key={s.slug} className={s.published === false ? "sa-hidden" : ""}>
-                <td>{cover >= 0 ? <img src={imgUrl(s.slug, s.pages[cover], cover)} alt="" width={84} height={49} /> : null}</td>
+                <td>{s.cover ? <img src={s.cover} alt="" width={84} height={49} /> : null}</td>
                 <td><b>{s.title.en || s.title.hi || s.title.bn}</b><br /><span className="muted">{s.title.hi} · {s.title.bn}</span><br /><code>{s.slug}</code></td>
                 <td>{GROUP_NAMES[s.grp] ?? s.grp}</td>
                 <td>{s.ord}</td>
-                <td>{s.pages.length}</td>
                 <td><button type="button" className="btn small" disabled={busy === s.slug} onClick={() => quickToggle(s)}>{s.published === false ? "Hidden — show" : "Shown — hide"}</button></td>
-                <td><button type="button" className="btn small solid" onClick={() => open(s)}>Edit</button></td>
+                <td><button type="button" className="btn small solid" disabled={busy === s.slug} onClick={() => open(s.slug)}>Edit</button></td>
               </tr>
             );
           })}
