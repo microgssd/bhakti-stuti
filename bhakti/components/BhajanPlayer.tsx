@@ -9,8 +9,8 @@ import { t, type Lang } from "@/lib/i18n";
 /** What to play: exact video IDs (preferred — nothing unexpected plays) or a whole YouTube playlist. */
 export type Source = { id: string; videos?: string[]; list?: string };
 type Current = { id: string; label: string };
-type Ctx = { play: (src: Source, label: string) => void; current: Current | null };
-const PlayerCtx = createContext<Ctx>({ play: () => {}, current: null });
+type Ctx = { play: (src: Source, label: string) => void; stop: () => void; current: Current | null };
+const PlayerCtx = createContext<Ctx>({ play: () => {}, stop: () => {}, current: null });
 export const useBhajanPlayer = () => useContext(PlayerCtx);
 
 declare global {
@@ -73,18 +73,18 @@ export default function BhajanPlayerProvider({ lang, children }: { lang: Lang; c
     });
   }, []);
 
-  const stop = () => {
+  const stop = useCallback(() => {
     player.current?.destroy?.();
     player.current = null;
     setCurrent(null);
     setPlaying(false);
-  };
+  }, []);
 
   useEffect(() => () => player.current?.destroy?.(), []);
   useEffect(() => { document.body.classList.toggle("player-open", !!current); }, [current]);
 
   return (
-    <PlayerCtx.Provider value={{ play, current }}>
+    <PlayerCtx.Provider value={{ play, stop, current }}>
       {children}
       <aside className={`bhajan-player ${current ? "open" : ""}`} aria-label={d.playing} aria-hidden={!current}>
         <div className="bp-video" ref={mount} />
