@@ -24,7 +24,7 @@ export default async function AdminPage({ params, searchParams }: { params: { la
   return (
     <div className="wrap" style={{ paddingBottom: 48 }}>
       <header className="page-top">
-        <span className="label">ADMIN · Users · <Link href={`/${lang}/admin/pdfs`}>PDF books</Link> · <Link href={`/${lang}/admin/orders`}>Orders</Link> · <Link href={`/${lang}/admin/app`}>App</Link> · <Link href={`/${lang}/admin/stories`}>Stories →</Link></span>
+        <span className="label">ADMIN · Users · <Link href={`/${lang}/admin/pdfs`}>PDF books</Link> · <Link href={`/${lang}/admin/orders`}>Orders</Link> · <Link href={`/${lang}/admin/app`}>App</Link> · <Link href={`/${lang}/admin/audio`}>Audio</Link> · <Link href={`/${lang}/admin/stories`}>Stories →</Link></span>
         <h1>Users</h1>
       </header>
 
