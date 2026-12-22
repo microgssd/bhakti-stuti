@@ -14,7 +14,8 @@ import MissionBand from "@/components/home/MissionBand";
 import { listStories, t3 } from "@/lib/katha";
 import { kt, fillK } from "@/lib/i18n-katha";
 import { PlayButton } from "@/components/BhajanPlayer";
-import { gitaBengaliScript, gitaChapters, istWeekday, nameIn, playlistForDay, scriptureLabel, verseOfTheDay, verseMeaning, wordOfTheDay } from "@/lib/content";
+import { darshanOfDay } from "@/lib/darshan";
+import { gitaBengaliScript, gitaChapters, istDayNumber, istWeekday, nameIn, playlistForDay, scriptureLabel, verseOfTheDay, verseMeaning, wordOfTheDay } from "@/lib/content";
 import { isLang, num, t, type Lang } from "@/lib/i18n";
 import { CITIES, cityById, daysBetween, todayIn, upcomingEkadashis, upcomingMoonDays } from "@/lib/panchang";
 import { products, vastu } from "@/lib/content";
@@ -38,8 +39,8 @@ const HOME_SEO = {
   bn: { title: "ভক্তি-স্তুতি — ভগবদ্গীতা, রামায়ণ, মহাভারত, একাদশী ও শ্রী AI", desc: "ভগবদ্গীতার প্রতিটি শ্লোকের অর্থ, রামায়ণ, মহাভারত ও চাণক্য নীতি পড়ুন, আপনার শহরের একাদশী ও পূর্ণিমার তিথি জানুন এবং শ্রী AI-কে জিজ্ঞেস করুন — বাংলা, হিন্দি ও ইংরেজিতে।" },
 } as const;
 
-/** Shows the block for today's date in India; runs inline, before the page is painted. */
-const DAY_PICK = `(function(){try{var d=new Date(Date.now()+19800000).toISOString().slice(0,10);var s=document.currentScript.parentNode;var b=s.querySelectorAll('.hh-day');var m=null;for(var i=0;i<b.length;i++)if(b[i].getAttribute('data-day')===d)m=b[i];if(!m)return;for(var j=0;j<b.length;j++){if(b[j]===m)b[j].removeAttribute('hidden');else b[j].setAttribute('hidden','')}}catch(e){}})();`;
+/** Shows the painting, word and sloka for today's date in India; runs inline, before the page is painted. */
+const DAY_PICK = `(function(){try{var d=new Date(Date.now()+19800000).toISOString().slice(0,10);var s=document.currentScript.parentNode;var b=s.querySelectorAll('[data-day]');var m=false;for(var i=0;i<b.length;i++)if(b[i].getAttribute('data-day')===d)m=true;if(!m)return;for(var j=0;j<b.length;j++){if(b[j].getAttribute('data-day')===d)b[j].removeAttribute('hidden');else b[j].setAttribute('hidden','')}}catch(e){}})();`;
 
 export function generateMetadata({ params }: { params: { lang: string } }): Metadata {
   const lang = (isLang(params.lang) ? params.lang : "en") as Lang;
@@ -61,10 +62,20 @@ const HX = {
 } as const;
 
 const HH = {
-  en: { akshara: "Akshara of the day", puja: "Morning Puja Mode", japa: "Begin 108 Japa", sloka: "Today’s sacred sloka", read: "Read Verse & Meaning", bg: "BG" },
-  hi: { akshara: "आज का अक्षर", puja: "प्रातः पूजा", japa: "108 जप आरम्भ करें", sloka: "आज का पावन श्लोक", read: "श्लोक और अर्थ पढ़ें", bg: "गीता" },
-  bn: { akshara: "আজকের অক্ষর", puja: "প্রভাতী পূজা", japa: "১০৮ জপ শুরু করুন", sloka: "আজকের পবিত্র শ্লোক", read: "শ্লোক ও অর্থ পড়ুন", bg: "গীতা" },
+  en: { word: "Word of the day", puja: "Morning Puja Mode", japa: "Begin 108 Japa", sloka: "Sloka of the day", read: "Read Verse & Meaning", bg: "BG" },
+  hi: { word: "आज का शब्द", puja: "प्रातः पूजा", japa: "108 जप आरम्भ करें", sloka: "आज का श्लोक", read: "श्लोक और अर्थ पढ़ें", bg: "गीता" },
+  bn: { word: "আজকের শব্দ", puja: "প্রভাতী পূজা", japa: "১০৮ জপ শুরু করুন", sloka: "আজকের শ্লোক", read: "শ্লোক ও অর্থ পড়ুন", bg: "গীতা" },
 } as const;
+
+/** Keeps the closing danda on the line of its last word. */
+const glue = <T extends string | undefined>(x: T) => x?.replace(/ +([।॥])/g, "\u00a0$1") as T;
+
+/** The leaf brackets in the four corners of a hero panel. */
+function Corners() {
+  return <>{["tl", "tr", "bl", "br"].map((c) => (
+    <svg key={c} className={`nh-co c-${c}`} viewBox="0 0 70 70" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true"><path d="M2 68V20C2 10 10 2 20 2H68M10 68V28C10 18 18 10 28 10H68" /><path d="M14 14C26 16 32 24 32 34C22 34 14 26 14 14Z" /></svg>
+  ))}</>;
+}
 
 export default async function Home({ params }: { params: { lang: string } }) {
   const lang = (isLang(params.lang) ? params.lang : "en") as Lang;
@@ -77,7 +88,7 @@ export default async function Home({ params }: { params: { lang: string } }) {
     const { verse } = verseOfTheDay(at);
     const word = wordOfTheDay(at);
     return {
-      iso: new Date(at.getTime() + 5.5 * 3600_000).toISOString().slice(0, 10), today: k === 0,
+      iso: new Date(at.getTime() + 5.5 * 3600_000).toISOString().slice(0, 10), today: k === 0, pic: darshanOfDay(istDayNumber(at)),
       verse, word, wordSource: scriptureLabel(word.src, lang), meaning: verseMeaning(verse, lang),
       weekdayLabel: at.toLocaleDateString(LOCALE[lang], { weekday: "long", timeZone: "Asia/Kolkata" }),
     };
@@ -111,46 +122,37 @@ export default async function Home({ params }: { params: { lang: string } }) {
   return (
     <>
       <div className="home-warm"><div className="wrap">
-        <TimeHero lang={lang} cities={CITIES} />
-        <section className="hh" aria-label={d.home.wordLabel}>
-          {days.map(({ iso, today: isToday, verse, word, wordSource, meaning, weekdayLabel }) => (
+        <section className="nh">
+          <div className="nh-tm">
+            {days.map(({ iso, today: isToday, pic }) => (
+              <picture className="nh-pic" data-day={iso} key={iso} hidden={!isToday} suppressHydrationWarning>
+                <source media="(min-width: 600px) and (max-width: 900px)" srcSet={`/img/darshan/${pic.id}-wide.webp`} />
+                <img src={`/img/darshan/${pic.id}.webp`} alt={pic.name[lang]} width={840} height={1024} loading={isToday ? "eager" : "lazy"} decoding="async" fetchPriority={isToday ? "high" : "auto"} />
+              </picture>
+            ))}
+            <TimeHero lang={lang} cities={CITIES} />
+          </div>
+          {days.map(({ iso, today: isToday, verse, word, wordSource, meaning }) => (
           <div className="hh-day" data-day={iso} key={iso} hidden={!isToday} suppressHydrationWarning>
-          <div className="hh-word">
-            <svg className="hh-orn" viewBox="0 0 200 200" aria-hidden="true">
-              <circle cx="100" cy="100" r="96" /><circle cx="100" cy="100" r="70" /><circle cx="100" cy="100" r="40" />
-              <path d="M100 4 L112 88 L196 100 L112 112 L100 196 L88 112 L4 100 L88 88 Z" />
-            </svg>
-            <div className="hh-top">
-              <span className="hh-eyebrow">✦ {HH[lang].akshara} · {weekdayLabel}</span>
-              {wordSource && <span className="hh-pill">{wordSource}</span>}
-            </div>
-            <div className="hh-wordrow">
-              <span className="hh-diya" aria-hidden="true"><HinduIcon name="diya" size={40} /></span>
-              <div className="hh-fit">
-                <FitWord className="hh-big" text={lang === "bn" ? word.bn : word.sa} lang={lang === "bn" ? "bn" : "sa"} max={170} />
+            <div className="nh-w">
+              <Corners />
+              <div className="nh-top"><span>{HH[lang].word}</span>{wordSource && <span className="nh-pill">{wordSource}</span>}</div>
+              <div className="nh-fit"><FitWord className="nh-big" text={lang === "bn" ? word.bn : word.sa} lang={lang === "bn" ? "bn" : "sa"} max={124} min={52} /></div>
+              <p className="nh-tr">{word.tr}, {word.m[lang]}</p>
+              <p className="nh-th" lang={lang}>{word.t[lang]}</p>
+              <div className="nh-bt">
+                <Link href={`/${lang}/vidhi/daily-puja`} className="nh-go gold"><HinduIcon name="diya" size={18} /> {HH[lang].puja}</Link>
+                <Link href={`/${lang}/japa`} className="nh-go line"><HinduIcon name="mala" size={18} /> {HH[lang].japa}</Link>
               </div>
             </div>
-            <span className="hh-meaning">{word.tr} · {lang === "en" ? word.m.en : word.m[lang]}</span>
-            <p className="hh-thought" lang={lang}>“{word.t[lang]}”</p>
-            <div className="hh-actions">
-              <Link href={`/${lang}/vidhi/daily-puja`} className="hh-btn gold"><HinduIcon name="diya" size={18} /> {HH[lang].puja}</Link>
-              <Link href={`/${lang}/japa`} className="hh-btn ghost"><HinduIcon name="mala" size={18} /> {HH[lang].japa}</Link>
+            <div className="nh-s">
+              <Corners />
+              <div className="nh-top"><span>{HH[lang].sloka}</span><Link href={`/${lang}/gita/${verse.chapter}/${verse.verse}`} className="nh-pill">{HH[lang].bg} {num(verse.chapter, lang)}.{num(verse.verse, lang)}</Link></div>
+              <GitaSa className="nh-sa" text={saText(glue(verse.devanagari), glue(gitaBengaliScript(verse.ref)))} />
+              <p className="nh-ia gs-pron" lang="sa-Latn">{toIast(verse.devanagari)}</p>
+              <p className="nh-me" lang={meaning.lang}>{meaning.text}</p>
+              <Link href={`/${lang}/gita/${verse.chapter}/${verse.verse}`} className="nh-go red">{HH[lang].read}</Link>
             </div>
-          </div>
-
-          <div className="hh-sloka" aria-labelledby={`today-sloka-h-${iso}`}>
-            <div className="hh-sloka-in">
-              <div className="hh-top">
-                <span className="hh-eyebrow red" id={`today-sloka-h-${iso}`}>✦ {HH[lang].sloka}</span>
-                <Link href={`/${lang}/gita/${verse.chapter}/${verse.verse}`} className="hh-ref">{HH[lang].bg} {num(verse.chapter, lang)}.{num(verse.verse, lang)} →</Link>
-              </div>
-              <div className="hh-divider" aria-hidden="true"><span /><HinduIcon name="lotus" size={20} /><span /></div>
-              <GitaSa className="hh-deva" text={saText(verse.devanagari, gitaBengaliScript(verse.ref))} />
-              <p className="hh-iast gs-pron" lang="sa-Latn">{toIast(verse.devanagari)}</p>
-              <p className="hh-mean" lang={meaning.lang}>{meaning.text}</p>
-              <Link href={`/${lang}/gita/${verse.chapter}/${verse.verse}`} className="hh-btn red">{HH[lang].read}</Link>
-            </div>
-          </div>
           </div>
           ))}
           <script dangerouslySetInnerHTML={{ __html: DAY_PICK }} />
