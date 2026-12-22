@@ -1,7 +1,7 @@
 -- Katha: children's stories (EN/HI/BN). Read only by the server (service role); RLS on, no client grants.
 create table if not exists public.katha_stories (
   slug text primary key check (slug ~ '^[a-z0-9-]{2,60}$'),
-  grp text not null check (grp in ('avatars','ramayana','mahabharata','devotees','ganesha-krishna')),
+  grp text not null check (grp in ('avatars','ramayana','mahabharata','devotees','ganesha-krishna','shiva-devi','saints')),
   ord smallint not null default 0,
   age smallint not null default 5,
   minutes smallint not null default 6,
