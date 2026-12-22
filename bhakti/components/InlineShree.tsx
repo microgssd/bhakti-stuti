@@ -38,7 +38,7 @@ export default function InlineShree({
             <button type="button" className="mono inline-shree-close" onClick={() => { setOpen(false); reset(); }} aria-label={t(lang).nav.close}>✕</button>
           </div>
           <div className="chat inline">
-            <Turns turns={turns} lang={lang} hideFirstQuestion />
+            <Turns turns={turns} lang={lang} hideFirstQuestion onAsk={ask} />
           </div>
           <form className="inline-shree-form" onSubmit={(e) => { e.preventDefault(); ask(q); setQ(""); }}>
             <input value={q} onChange={(e) => setQ(e.target.value)} placeholder={d.placeholder} autoComplete="off" maxLength={600} aria-label={d.placeholder} />
