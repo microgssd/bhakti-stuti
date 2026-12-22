@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import type { Lang } from "@/lib/i18n";
 import type { ChanakyaVerse } from "@/lib/chanakya";
 import { ct } from "@/lib/i18n-chanakya";
+import { GitaAudioNote, GitaPlay } from "@/components/gita/GitaAudio";
 
 type Script = "deva" | "beng" | "latn";
 const SCRIPTS: { id: Script; label: string }[] = [{ id: "deva", label: "देवनागरी" }, { id: "beng", label: "বাংলা" }, { id: "latn", label: "Roman" }];
@@ -28,6 +29,7 @@ export default function ChanakyaReader({ lang, chapter, verses }: { lang: Lang; 
     try { localStorage.setItem("bhakti-chanakya-size", String(SIZES[i])); } catch {}
   };
 
+  const refs = verses.map((v) => `${chapter}.${v.n}`);
   return (
     <div className="cn-reader" style={{ ["--cn-z" as string]: size }}>
       <div className="cn-tools" role="toolbar">
@@ -41,10 +43,12 @@ export default function ChanakyaReader({ lang, chapter, verses }: { lang: Lang; 
           <button type="button" onClick={() => zoom(1)} disabled={size === SIZES[SIZES.length - 1]} aria-label="+">A+</button>
         </div>
       </div>
+      <GitaAudioNote lang={lang} book="chanakya" />
       <ol className="cn-verses">
         {verses.map((v) => (
           <li key={v.n} id={`v${v.n}`} className={`cn-verse${v.era ? " cn-era" : ""}`}>
             <a href={`#v${v.n}`} className="cn-num" aria-label={`${chapter}.${v.n}`}>{chapter}.{v.n}</a>
+            <GitaPlay lang={lang} vref={`${chapter}.${v.n}`} queue={refs} book="chanakya" />
             <p className={`cn-sa cn-${script}`} lang={script === "latn" ? "sa-Latn" : script === "beng" ? "sa-Beng" : "sa"}>
               {(script === "deva" ? v.sa : v[script]).split("\n").map((l: string, i: number) => <span key={i}>{l}</span>)}
             </p>
