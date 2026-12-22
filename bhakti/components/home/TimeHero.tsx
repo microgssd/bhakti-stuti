@@ -9,9 +9,9 @@ const NAMES: Record<string, [string, string]> = {
   guwahati: ["गुवाहाटी", "গুয়াহাটি"], dhaka: ["ढाका", "ঢাকা"], kathmandu: ["काठमांडू", "কাঠমান্ডু"], london: ["लंदन", "লন্ডন"], toronto: ["टोरंटो", "টরন্টো"], calgary: ["कैलगरी", "ক্যালগেরি"], newyork: ["न्यूयॉर्क", "নিউ ইয়র্ক"],
 };
 const T = {
-  en: { next: "Next", day: "Today’s Vedic hours", sub: "Worked out from sunrise and sunset in", city: "City", close: "Close", abhijit: "Abhijit muhurta", now: "Now", hm: (h: string, m: string) => `${h} h ${m} min left`, m: (m: string) => `${m} min left` },
-  hi: { next: "आगे", day: "आज के वैदिक काल", sub: "सूर्योदय और सूर्यास्त के अनुसार:", city: "शहर", close: "बंद करें", abhijit: "अभिजित मुहूर्त", now: "अभी", hm: (h: string, m: string) => `${h} घं ${m} मि शेष`, m: (m: string) => `${m} मि शेष` },
-  bn: { next: "এরপর", day: "আজকের বৈদিক কাল", sub: "সূর্যোদয় ও সূর্যাস্ত অনুসারে:", city: "শহর", close: "বন্ধ করুন", abhijit: "অভিজিৎ মুহূর্ত", now: "এখন", hm: (h: string, m: string) => `${h} ঘ ${m} মি বাকি`, m: (m: string) => `${m} মি বাকি` },
+  en: { until: (t: string) => `until ${t}`, next: "Next", day: "Today’s Vedic hours", sub: "Worked out from sunrise and sunset in", city: "City", close: "Close", abhijit: "Abhijit muhurta", now: "Now", hm: (h: string, m: string) => `${h} h ${m} min left`, m: (m: string) => `${m} min left` },
+  hi: { until: (t: string) => `${t} तक`, next: "आगे", day: "आज के वैदिक काल", sub: "सूर्योदय और सूर्यास्त के अनुसार:", city: "शहर", close: "बंद करें", abhijit: "अभिजित मुहूर्त", now: "अभी", hm: (h: string, m: string) => `${h} घं ${m} मि शेष`, m: (m: string) => `${m} मि शेष` },
+  bn: { until: (t: string) => `${t} পর্যন্ত`, next: "এরপর", day: "আজকের বৈদিক কাল", sub: "সূর্যোদয় ও সূর্যাস্ত অনুসারে:", city: "শহর", close: "বন্ধ করুন", abhijit: "অভিজিৎ মুহূর্ত", now: "এখন", hm: (h: string, m: string) => `${h} ঘ ${m} মি বাকি`, m: (m: string) => `${m} মি বাকি` },
 } as const;
 const LOCALE = { en: "en-IN", hi: "hi-IN", bn: "bn-IN" } as const;
 const ZONE_ALIAS: Record<string, string> = { "Asia/Calcutta": "Asia/Kolkata", "Asia/Katmandu": "Asia/Kathmandu" };
@@ -65,6 +65,11 @@ export default function TimeHero({ lang, cities }: { lang: Lang; cities: HeroCit
   return (
     <div className="th">
       <p className="th-h">{GREET[KALA[cur.id].greet][lang]}</p>
+      {/* Phones: one line under the greeting; tapping anywhere on the painting opens the day's hours. */}
+      <button type="button" className="th-m" onClick={() => dlg.current?.showModal()} aria-haspopup="dialog">
+        <span>{KALA[cur.id].name[lang]}, {d.until(to.join(" "))}</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+      </button>
       <p className="th-d">{new Date(now).toLocaleDateString(LOCALE[lang], { weekday: "long", day: "numeric", month: "long", timeZone: city.tz })}, {place}</p>
       <time className="th-ck">{tm[0]}<small>{tm[1]}</small></time>
       <p className="th-nm"><b>{KALA[cur.id].name[lang]}</b> <i lang={lang === "en" ? "hi" : "en"}>{KALA[cur.id].name[lang === "en" ? "hi" : "en"]}</i></p>
