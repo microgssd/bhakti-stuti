@@ -20,6 +20,17 @@ const l3 = (v: unknown, max: number, what = "Text") => { const o = (v ?? {}) as 
 const num = (v: unknown, lo: number, hi: number, d: number) => { const n = Math.round(Number(v)); return Number.isFinite(n) ? Math.min(hi, Math.max(lo, n)) : d; };
 const SLUG = /^[a-z0-9-]{2,60}$/;
 
+/** Admin: one full story, for the editor (the list page loads without page text). */
+export async function GET(req: NextRequest) {
+  if (!(await requireAdmin())) return Response.json({ error: "forbidden" }, { status: 403 });
+  const slug = String(req.nextUrl.searchParams.get("slug") ?? "");
+  if (!SLUG.test(slug)) return Response.json({ error: "bad slug" }, { status: 400 });
+  const { data, error } = await supabaseAdmin().from("katha_stories")
+    .select("slug, grp, ord, age, minutes, title, summary, lesson, pages, published").eq("slug", slug).maybeSingle();
+  if (error) return Response.json({ error: error.message }, { status: 400 });
+  return Response.json({ story: data ?? null }, { headers: { "cache-control": "no-store" } });
+}
+
 /** Admin: save (create or update) or delete a Katha story. Changes show on the site within seconds. */
 export async function POST(req: NextRequest) {
   if (!(await requireAdmin())) return Response.json({ error: "forbidden" }, { status: 403 });
