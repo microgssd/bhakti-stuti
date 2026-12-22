@@ -23,7 +23,7 @@ export default function AskBand({ lang }: { lang: Lang }) {
               <span className="label">{d.nav.ask}</span>
               <button type="button" className="mono inline-shree-close" onClick={reset} aria-label={d.nav.close}>✕</button>
             </div>
-            <div className="chat inline"><Turns turns={turns} lang={lang} /></div>
+            <div className="chat inline"><Turns turns={turns} lang={lang} onAsk={ask} /></div>
             <p className="mono muted" style={{ margin: 0, fontSize: 12 }}>{d.ask.disclaimer}</p>
           </div>
         ) : (
