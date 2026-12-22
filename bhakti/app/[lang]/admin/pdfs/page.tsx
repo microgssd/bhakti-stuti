@@ -28,7 +28,7 @@ export default async function AdminPdfsPage({ params }: { params: { lang: string
   return (
     <div className="wrap" style={{ paddingBottom: 48 }}>
       <header className="page-top">
-        <span className="label">ADMIN · <Link href={`/${lang}/admin`}>Users</Link> · PDF books · <Link href={`/${lang}/admin/orders`}>Orders</Link> · <Link href={`/${lang}/admin/app`}>App</Link> · <Link href={`/${lang}/admin/stories`}>Stories →</Link></span>
+        <span className="label">ADMIN · <Link href={`/${lang}/admin`}>Users</Link> · PDF books · <Link href={`/${lang}/admin/orders`}>Orders</Link> · <Link href={`/${lang}/admin/app`}>App</Link> · <Link href={`/${lang}/admin/audio`}>Audio</Link> · <Link href={`/${lang}/admin/stories`}>Stories →</Link></span>
         <h1>PDF books</h1>
         <p>Add a book, set its price, upload a PDF for each language, hide or show it. Changes appear in the shop within seconds.</p>
       </header>
