@@ -34,7 +34,7 @@ export default async function AdminOrdersPage({ params, searchParams }: { params
     <div className="wrap" style={{ paddingBottom: 48 }}>
       <header className="page-top">
         <span className="label">
-          ADMIN · <Link href={`/${lang}/admin`}>Users</Link> · <Link href={`/${lang}/admin/pdfs`}>PDF books</Link> · Orders · <Link href={`/${lang}/admin/app`}>App</Link> · <Link href={`/${lang}/admin/stories`}>Stories</Link>
+          ADMIN · <Link href={`/${lang}/admin`}>Users</Link> · <Link href={`/${lang}/admin/pdfs`}>PDF books</Link> · Orders · <Link href={`/${lang}/admin/app`}>App</Link> · <Link href={`/${lang}/admin/audio`}>Audio</Link> · <Link href={`/${lang}/admin/stories`}>Stories</Link>
         </span>
         <h1>Orders</h1>
         <p>Every PDF sale with its Sale ID and Customer ID. Search by any of them, or by email, phone, name, book or Razorpay ID. Times are India time.</p>
