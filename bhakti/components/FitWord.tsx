@@ -11,6 +11,7 @@ export default function FitWord({ text, lang, max, min = 64, className }: { text
     const el = ref.current;
     if (!el) return;
     const box = el.parentElement!;
+    const floor = Math.min(24, min); // small cards ask for a smaller minimum
     const fit = () => {
       const room = box.clientWidth;
       // 1) One line, as big as fits.
@@ -24,11 +25,11 @@ export default function FitWord({ text, lang, max, min = 64, className }: { text
         el.style.whiteSpace = "normal";
         size = Math.min(max, Math.round(min * 1.9));
         el.style.fontSize = `${size}px`;
-        while (size > 24 && el.scrollWidth > room) { size = Math.floor(size * 0.93); el.style.fontSize = `${size}px`; }
+        while (size > floor && el.scrollWidth > room) { size = Math.floor(size * 0.93); el.style.fontSize = `${size}px`; }
         return;
       }
       // 3) One long single word: keep it on one line and let it shrink further rather than spill out.
-      el.style.fontSize = `${Math.max(Math.min(size, max), 24)}px`;
+      el.style.fontSize = `${Math.max(Math.min(size, max), floor)}px`;
     };
     fit();
     const ro = new ResizeObserver(fit);
