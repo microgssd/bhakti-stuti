@@ -1,3 +1,4 @@
+import GitaAudioProvider from "@/components/gita/GitaAudio";
 import type { Metadata, Viewport } from "next";
 import { notFound } from "next/navigation";
 import "../globals.css";
@@ -80,7 +81,7 @@ export default function LangLayout({ children, params }: { children: React.React
         <LanguageGate lang={lang} />
         <TempleIntro skipLabel={t(lang).misc.skip} />
         <BhajanPlayerProvider lang={lang}>
-          <main>{children}</main>
+          <GitaAudioProvider lang={lang}><main>{children}</main></GitaAudioProvider>
           <MemberPitch lang={lang} />
           <footer className="site-footer">
             <div className="wrap">
