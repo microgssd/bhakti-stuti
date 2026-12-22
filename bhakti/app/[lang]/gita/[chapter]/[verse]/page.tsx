@@ -9,6 +9,7 @@ import { toIast } from "@/lib/iast";
 import { abs, pageMeta } from "@/lib/site";
 import JsonLd, { breadcrumbs } from "@/components/seo/JsonLd";
 import GitaSa, { saText } from "@/components/gita/GitaSa";
+import { GitaPlay } from "@/components/gita/GitaAudio";
 import GitaScriptToggle from "@/components/gita/GitaScriptToggle";
 
 export function generateStaticParams() {
@@ -63,6 +64,7 @@ export default function VersePage({ params }: { params: { lang: string; chapter:
       )}
       <section className="verse-card">
         <GitaSa className="sanskrit gs-main" text={saText(v.devanagari, gitaBengaliScript(v.ref))} />
+        <GitaPlay lang={lang} vref={v.ref} queue={[v.ref]} wide />
         <div className="verse-row gs-pron">
           <span className="label">{d.gita.iast}</span>
           <p className="iast" style={{ margin: 0 }} lang="sa-Latn">{toIast(v.devanagari)}</p>
