@@ -7,26 +7,34 @@ import { artUrl, kathaImage } from "./content";
  * paintings live in the `art` bucket. Cached for an hour; reseed with `npm run seed:katha`. */
 
 export type T3 = Record<Lang, string>;
-export type KathaGroup = "avatars" | "ramayana" | "mahabharata" | "devotees" | "ganesha-krishna";
+export type KathaGroup = "avatars" | "ramayana" | "mahabharata" | "devotees" | "ganesha-krishna" | "shiva-devi" | "saints";
 /** A page: text in 3 languages, and `img` = path in the `art` bucket ("" = no picture; missing = katha/<slug>/NNN.svg). */
 export type StoryPage = T3 & { img?: string };
 export type Story = { slug: string; grp: KathaGroup; ord: number; age: number; minutes: number; title: T3; summary: T3; lesson: T3; pages: StoryPage[]; published?: boolean };
 export type StoryCard = Omit<Story, "pages" | "lesson"> & { cover: { src: string; thumb: string } | null };
 
-export const KATHA_GROUPS: KathaGroup[] = ["avatars", "ramayana", "mahabharata", "devotees", "ganesha-krishna"];
+export const KATHA_GROUPS: KathaGroup[] = ["avatars", "ramayana", "mahabharata", "devotees", "ganesha-krishna", "shiva-devi", "saints"];
 export const KATHA_TAG = "katha";
 
 // Two caches, so long stories never make one huge cache entry (Next.js won't cache an entry over 2 MB):
 // the library list keeps only what the cards need, and each story is cached on its own.
+// Only each page's picture path is read for the list, never the page text: with long stories the full rows are
+// several MB, which would eat the database's monthly download limit (and Vercel's 4.5 MB page limit in the admin).
+const COVER_PAGES = 4;
+const IMG_COLS = Array.from({ length: COVER_PAGES }, (_, k) => `i${k}:pages->${k}->img`).join(", ");
+type ImgCols = Record<`i${number}`, string | null>;
+const imgPages = (row: ImgCols): StoryPage[] =>
+  Array.from({ length: COVER_PAGES }, (_, k) => ({ en: "", hi: "", bn: "", img: row[`i${k}`] ?? undefined }));
+
 const loadCards = unstable_cache(async (): Promise<StoryCard[]> => {
   if (!authEnabled()) return [];
   const { data, error } = await supabaseAdmin().from("katha_stories")
-    .select("slug, grp, ord, age, minutes, title, summary, pages").eq("published", true);
+    .select(`slug, grp, ord, age, minutes, title, summary, ${IMG_COLS}`).eq("published", true);
   if (error) { console.error("katha:", error.message); return []; }
-  return ((data ?? []) as (Omit<StoryCard, "cover"> & { pages: StoryPage[] })[])
-    .map(({ pages, ...card }) => ({ ...card, cover: coverOf(card.slug, pages.map((p) => ({ en: "", hi: "", bn: "", img: p.img })) as StoryPage[]) }))
+  return ((data ?? []) as unknown as (Omit<StoryCard, "cover"> & ImgCols)[])
+    .map((r) => ({ slug: r.slug, grp: r.grp, ord: r.ord, age: r.age, minutes: r.minutes, title: r.title, summary: r.summary, cover: coverOf(r.slug, imgPages(r)) }))
     .sort((a, b) => KATHA_GROUPS.indexOf(a.grp) - KATHA_GROUPS.indexOf(b.grp) || a.ord - b.ord);
-}, ["katha-cards-v3"], { revalidate: 3600, tags: [KATHA_TAG] });
+}, ["katha-cards-v4"], { revalidate: 3600, tags: [KATHA_TAG] });
 
 const loadStory = unstable_cache(async (slug: string): Promise<Story | null> => {
   if (!authEnabled()) return null;
@@ -47,12 +55,16 @@ export async function getStory(slug: string): Promise<Story | null> {
 
 export const t3 = (x: T3 | undefined, lang: Lang) => (x ? x[lang] || x.en : "");
 
-/** Admin: every story, hidden ones too, straight from the database (no cache). */
-export async function adminStories(): Promise<Story[]> {
+export type AdminCard = Pick<Story, "slug" | "grp" | "ord" | "title" | "published"> & { cover: string };
+
+/** Admin list: every story, hidden ones too, straight from the database (no cache), without the page text. */
+export async function adminStories(): Promise<AdminCard[]> {
   const { data, error } = await supabaseAdmin().from("katha_stories")
-    .select("slug, grp, ord, age, minutes, title, summary, lesson, pages, published").order("grp").order("ord");
+    .select(`slug, grp, ord, title, published, ${IMG_COLS}`).order("grp").order("ord");
   if (error) throw new Error(error.message);
-  return ((data ?? []) as Story[]).sort((a, b) => KATHA_GROUPS.indexOf(a.grp) - KATHA_GROUPS.indexOf(b.grp) || a.ord - b.ord);
+  return ((data ?? []) as unknown as (Omit<AdminCard, "cover"> & ImgCols)[])
+    .map((r) => ({ slug: r.slug, grp: r.grp, ord: r.ord, title: r.title, published: r.published, cover: coverOf(r.slug, imgPages(r))?.thumb ?? "" }))
+    .sort((a, b) => KATHA_GROUPS.indexOf(a.grp) - KATHA_GROUPS.indexOf(b.grp) || a.ord - b.ord);
 }
 
 /** Path in the art bucket for page index k (0-based), or null when the page has no picture. */
