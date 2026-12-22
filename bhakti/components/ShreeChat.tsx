@@ -8,7 +8,7 @@ import { MARK, Turns, useShree, type Turn } from "./shree/useShree";
 
 type Saved = { q: string; a: string; c?: { cite: string; label: string; href: string }[] };
 
-export default function ShreeChat({ lang, initialQ, threadId }: { lang: Lang; initialQ?: string; threadId?: string }) {
+export default function ShreeChat({ lang, examples, initialQ, threadId }: { lang: Lang; examples: string[]; initialQ?: string; threadId?: string }) {
   const d = t(lang).ask;
   const p = pt(lang);
   const { turns, busy, ask, left, load } = useShree(lang);
@@ -57,9 +57,9 @@ export default function ShreeChat({ lang, initialQ, threadId }: { lang: Lang; in
     <>
       <div className="chat">
         {turns.length === 0 && (
-          <div className="examples">{d.examples.map((e) => <button key={e} type="button" onClick={() => ask(e)}>{e}</button>)}</div>
+          <div className="examples">{examples.map((e) => <button key={e} type="button" onClick={() => ask(e)}>{e}</button>)}</div>
         )}
-        <Turns turns={turns} lang={lang} />
+        <Turns turns={turns} lang={lang} onAsk={ask} />
         <div ref={bottom} />
       </div>
       <div className="chat-form">
