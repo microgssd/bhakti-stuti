@@ -5,8 +5,8 @@
  * Calculated, for guidance. Surya Siddhanta panjikas can differ by some hours, and now and then by a day.
  */
 import * as A from "astronomy-engine";
-import { addDays, cityById, localYMD, lunarMonth, phaseTime, sunriseOn, sunsetOn, upcomingEkadashis, ymdKey, type City } from "./panchang";
-import type { EkRow, Puja, PujaDay, Rite, Timings, When } from "./utsav-text";
+import { addDays, cityById, localYMD, lunarMonth, phaseTime, sunriseOn, sunsetOn, upcomingEkadashis, upcomingMoonDays, ymdKey, type City } from "./panchang";
+import type { EkRow, MoonRow, Puja, PujaDay, Rite, Timings, When } from "./utsav-text";
 
 type YMD = { y: number; m: number; d: number };
 const DAY = 86400_000;
@@ -190,5 +190,6 @@ export function timingsOf(year: number, cityId: string): Timings {
   const city = cityById(cityId);
   const list = (tr: "smarta" | "vaishnava") => upcomingEkadashis({ y: year, m: 1, d: 1 }, city, tr, 28).filter((e) => e.date.startsWith(String(year)))
     .map((e): EkRow => ({ d: e.date, name: e.name, paksha: e.paksha, tithiStart: e.tithiStart, tithiEnd: e.tithiEnd, ps: e.parana.start, pe: e.parana.end }));
-  return { year, city: city.id, ek: { smarta: list("smarta"), vaishnava: list("vaishnava") }, pujas: pujasOf(year, city) };
+  const moon = upcomingMoonDays({ y: year, m: 1, d: 1 }, city, 26).filter((m) => m.date.startsWith(String(year))).map((m): MoonRow => ({ k: m.kind, d: m.date, ts: m.tithiStart, te: m.tithiEnd }));
+  return { year, city: city.id, ek: { smarta: list("smarta"), vaishnava: list("vaishnava") }, pujas: pujasOf(year, city), moon };
 }
