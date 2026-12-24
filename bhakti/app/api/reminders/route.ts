@@ -1,5 +1,6 @@
 import { NextRequest } from "next/server";
 import { cityById, todayIn, upcomingEkadashis, upcomingMoonDays, type Tradition } from "@/lib/panchang";
+import { cityName } from "@/lib/city-names";
 import { pujasOf } from "@/lib/utsav";
 import { alsoText, pujaName, RITE, stampText, tithiName, TX } from "@/lib/utsav-text";
 import { isLang, t, type Lang } from "@/lib/i18n";
@@ -35,14 +36,14 @@ export async function GET(req: NextRequest) {
   const only = /^\d{4}-\d{2}-\d{2}$/.test(p.get("only") ?? "") ? p.get("only") : null; // a single fast or puja, from its first day
   const today = todayIn(city);
   const stamp = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d+/, "");
-  const fmt = (iso: string) => new Date(iso).toLocaleString(lang === "en" ? "en-IN" : lang === "hi" ? "hi-IN" : "bn-IN", { timeZone: city.tz, day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
+  const fmt = (iso: string) => stampText(iso, city.tz, lang), place = cityName(city, lang);
 
   const events: { uid: string; date: string; title: string; desc: string; group?: string }[] = [];
   if (types.has("ekadashi")) {
     for (const e of upcomingEkadashis(today, city, tradition, only ? 75 : 26)) {
       const name = `${lang === "en" ? e.name.en : e.name[lang]} ${d.calendar.ekadashi}`;
       const parana = `${d.calendar.parana}: ${fmt(e.parana.start)}${e.parana.end ? ` – ${fmt(e.parana.end)}` : ""}`;
-      events.push({ uid: `ek-${e.date}-${city.id}`, date: e.date, title: name, desc: `${parana}\n${city.name} · ${tradition === "smarta" ? d.calendar.smarta : d.calendar.vaishnava}\n${d.calendar.disclaimer}` });
+      events.push({ uid: `ek-${e.date}-${city.id}`, date: e.date, title: name, desc: `${parana}\n${place} · ${tradition === "smarta" ? d.calendar.smarta : d.calendar.vaishnava}\n${d.calendar.disclaimer}` });
     }
   }
   if (types.has("puja")) {
@@ -55,13 +56,13 @@ export async function GET(req: NextRequest) {
           ...x.w.map(([r, a, b]) => `${RITE[r][lang]}: ${stampText(a, city.tz, lang)}${b ? ` – ${stampText(b, city.tz, lang)}` : ""}`),
           ...(x === p && p.also ? [alsoText(p, lang)] : []),
         ];
-        events.push({ uid: `puja-${x.id}-${x.d}-${city.id}`, date: x.d, group: p.d, title: pujaName(x.id, lang), desc: `${lines.join("\n")}\n${city.name}\n${d.calendar.disclaimer}` });
+        events.push({ uid: `puja-${x.id}-${x.d}-${city.id}`, date: x.d, group: p.d, title: pujaName(x.id, lang), desc: `${lines.join("\n")}\n${place}\n${d.calendar.disclaimer}` });
       }
     }
   }
-  for (const m of upcomingMoonDays(today, city, 26)) {
+  for (const m of upcomingMoonDays(today, city, only ? 75 : 26)) {
     if (!types.has(m.kind)) continue;
-    events.push({ uid: `${m.kind}-${m.date}-${city.id}`, date: m.date, title: m.kind === "purnima" ? d.calendar.purnima : d.calendar.amavasya, desc: `${fmt(m.tithiStart)} – ${fmt(m.tithiEnd)}\n${city.name}\n${d.calendar.disclaimer}` });
+    events.push({ uid: `${m.kind}-${m.date}-${city.id}`, date: m.date, title: m.kind === "purnima" ? d.calendar.purnima : d.calendar.amavasya, desc: `${fmt(m.tithiStart)} – ${fmt(m.tithiEnd)}\n${place}\n${d.calendar.disclaimer}` });
   }
   if (only) events.splice(0, events.length, ...events.filter((e) => (e.group ?? e.date) === only));
   events.sort((a, b) => a.date.localeCompare(b.date));
