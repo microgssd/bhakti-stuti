@@ -246,7 +246,7 @@ export function upcomingMoonDays(from: { y: number; m: number; d: number }, city
   const out: MoonDay[] = [];
   let day = from;
   let prevT = tithiAt(sunriseOn(addDays(day, -1), city));
-  for (let guard = 0; out.length < count && guard < 400; guard++) {
+  for (let guard = 0; out.length < count && guard < Math.max(400, count * 16); guard++) {
     const t = tithiAt(sunriseOn(day, city));
     const nextT = tithiAt(sunriseOn(addDays(day, 1), city));
     for (const target of [15, 30]) {
