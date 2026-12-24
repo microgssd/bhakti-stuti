@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useId, useState } from "react";
 import type { Lang } from "@/lib/i18n";
 import { num } from "@/lib/i18n";
-import { alsoText, clockOf, dayText, ekName, inDays, PUJA, pujaLink, pujaName, RITE, stampText, timeText, tithiName, TX, type EkRow, type Puja, type PujaDay, type When } from "@/lib/utsav-text";
+import { alsoText, clockOf, dayText, ekName, inDays, MOON, PUJA, pujaLink, pujaName, RITE, stampText, timeText, tithiName, TX, type EkRow, type MoonRow, type Puja, type PujaDay, type When } from "@/lib/utsav-text";
 
 type Ctx = { lang: Lang; tz: string; city: string; trad: "smarta" | "vaishnava" };
 
@@ -16,7 +16,7 @@ function span([, a, b]: When, day: string, tz: string, lang: Lang) {
   return `${s} – ${clockOf(b, tz).day === clockOf(a, tz).day ? timeText(b, tz, lang) : stampText(b, tz, lang)}`;
 }
 
-export const remindHref = (c: Ctx, type: "ekadashi" | "puja", d: string) => `/api/reminders?${new URLSearchParams({ city: c.city, tradition: c.trad, lang: c.lang, types: type, only: d })}`;
+export const remindHref = (c: Ctx, type: "ekadashi" | "puja" | "purnima" | "amavasya", d: string) => `/api/reminders?${new URLSearchParams({ city: c.city, tradition: c.trad, lang: c.lang, types: type, only: d })}`;
 
 export function EkDetails({ e, other, c, actions = true }: { e: EkRow; other?: EkRow; c: Ctx; actions?: boolean }) {
   const t = TX[c.lang];
@@ -59,10 +59,22 @@ export function PujaDetails({ p, c, about = true, actions = true }: { p: Puja; c
   );
 }
 
+export function MoonDetails({ m, pujas, c }: { m: MoonRow; pujas: string[]; c: Ctx }) {
+  const t = TX[c.lang], full = m.k === "purnima";
+  return (
+    <div className="tm-det">
+      <p className="tm-about">{(full ? MOON.aboutPurnima : MOON.aboutAmavasya)[c.lang]}</p>
+      <div><h4>{MOON[m.k][c.lang]} {t.tithi}</h4><Line k={t.begins} v={stampText(m.ts, c.tz, c.lang)} /><Line k={t.ends} v={stampText(m.te, c.tz, c.lang)} /></div>
+      {pujas.length > 0 && <div className="tm-note">{MOON.also[c.lang]}: {pujas.join(", ")}</div>}
+      <div className="tm-act"><a href={remindHref(c, m.k, m.d)} download>{t.remind}</a>{full ? <Link href={`/${c.lang}/vrat/purnima-vrat`}>{t.katha}</Link> : <Link href={`/${c.lang}/vidhi/amavasya-tarpan`}>{t.vidhi}</Link>}</div>
+    </div>
+  );
+}
+
 const Chevron = () => <svg className="tm-cv" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>;
 
 /** A day that opens to its timings. */
-export function DayRow({ d, title, sub, lang, id, defaultOpen = false, past = false, children }: { d: string; title: string; sub: string; lang: Lang; id?: string; defaultOpen?: boolean; past?: boolean; children: React.ReactNode }) {
+export function DayRow({ d, title, sub, lang, id, defaultOpen = false, past = false, children }: { d: string; title: string; sub: React.ReactNode; lang: Lang; id?: string; defaultOpen?: boolean; past?: boolean; children: React.ReactNode }) {
   const [open, setOpen] = useState(defaultOpen);
   const uid = useId();
   return (
@@ -89,4 +101,9 @@ export function PujaRow({ p, c, today, id, defaultOpen }: { p: Puja; c: Ctx; tod
   const main = p.w[0];
   const sub = p.e ? `${dayText(p.d, c.lang)} – ${dayText(p.e, c.lang)}` : main ? `${RITE[main[0]][c.lang]}: ${span(main, p.d, c.tz, c.lang)}` : near || dayText(p.d, c.lang, { weekday: "long" });
   return <DayRow d={p.d} title={pujaName(p.id, c.lang)} sub={sub} lang={c.lang} id={id} defaultOpen={defaultOpen} past={last < today}><PujaDetails p={p} c={c} /></DayRow>;
+}
+
+export function MoonDayRow({ m, pujas, c, today }: { m: MoonRow; pujas: string[]; c: Ctx; today: string }) {
+  const sub = <>{stampText(m.ts, c.tz, c.lang)} – {stampText(m.te, c.tz, c.lang)}{pujas.length > 0 && <><br />{pujas.join(", ")}</>}</>;
+  return <DayRow d={m.d} title={MOON[m.k][c.lang]} sub={sub} lang={c.lang} id={`m-${m.d}`} past={m.d < today}><MoonDetails m={m} pujas={pujas} c={c} /></DayRow>;
 }
