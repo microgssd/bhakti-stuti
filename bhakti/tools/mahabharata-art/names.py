@@ -1,0 +1,36 @@
+import re, unicodedata
+# lowercase ascii pattern -> cast name
+NAMES = [
+ (r"\b(krishna|kesava|vasudeva|janardana|madhava|govinda|hrishikesa|vrishni|achyuta|dasarha|vasudeva's)\b(?!-dwaipayana| dwaipayana)", "krishna"),
+ (r"\b(arjuna|partha|dhananjaya|phalguna|jishnu|kiritin|savyasachin|vibhatsu)\b", "arjuna"),
+ (r"\b(bhima|bhimasena|vrikodara)\b", "bhima"),
+ (r"\b(yudhishthira|dharmaraja|ajatasatru)\b", "yudhishthira"),
+ (r"\bnakula\b", "nakula"), (r"\bsahadeva\b", "sahadeva"),
+ (r"\b(draupadi|krishnaa|panchali|yajnaseni)\b", "draupadi"),
+ (r"\b(kunti|pritha)\b", "kunti"), (r"\bgandhari\b", "gandhari"),
+ (r"\bdhritarashtra\b", "dhritarashtra"),
+ (r"\b(duryodhana|suyodhana)\b", "duryodhana"), (r"\b(dussasana|duhsasana|duhshasana|dushasana)\b", "dushasana"),
+ (r"\b(karna|radheya|vaikartana|vrisha)\b", "karna"),
+ (r"\b(bhishma|devavrata|gangeya)\b", "bhishma"),
+ (r"\bdrona\b", "drona"), (r"\bkripa\b", "kripa"),
+ (r"\b(aswatthaman|aswatthama|drauni)\b", "ashwatthama"),
+ (r"\b(vidura|kshattri|kshatta)\b", "vidura"), (r"\b(sakuni|saubala)\b", "shakuni"),
+ (r"\bsanjaya\b", "sanjaya"),
+ (r"\b(vyasa|dwaipayana|krishna-dwaipayana)\b", "vyasa"),
+ (r"\b(santanu|shantanu)\b", "shantanu"), (r"\bganga\b", "ganga"), (r"\bsatyavati\b", "satyavati"),
+ (r"\bpandu\b", "pandu"), (r"\bmadri\b", "madri"),
+ (r"\babhimanyu\b", "abhimanyu"), (r"\bghatotkacha\b", "ghatotkacha"),
+ (r"\b(hidimva|hidimba)\b", "hidimbi"),
+ (r"\bdrupada\b", "drupada"), (r"\bdhrishtadyumna\b", "dhrishtadyumna"), (r"\b(sikhandin|sikhandi)\b", "shikhandi"),
+ (r"\bvirata\b", "virata"), (r"\bkichaka\b", "kichaka"), (r"\bjayadratha\b", "jayadratha"),
+ (r"\bsalya\b", "shalya"), (r"\b(baladeva|balarama|halayudha)\b", "balarama"),
+ (r"\bsubhadra\b", "subhadra"), (r"\buttara\b", "uttara"), (r"\bekalavya\b", "ekalavya"),
+ (r"\byaksha\b", "yaksha"), (r"\byama\b", "yama"), (r"\bsavitri\b", "savitri"), (r"\bnala\b", "nala"), (r"\bdamayanti\b", "damayanti"),
+ (r"\b(indra|sakra|vasava|purandara|maghavat)\b", "indra"), (r"\b(siva|mahadeva|sankara|isana|rudra|tryambaka)\b", "shiva"),
+ (r"\b(brahman|brahma|grandsire|pitamaha)\b", "brahma"), (r"\bnarada\b", "narada"),
+ (r"\b(rama|parasurama|jamadagnya|bhargava)\b", "parashurama"),
+ (r"\bhanuman\b", "hanuman"), (r"\bravana\b", "ravana"), (r"\b(sita|vaidehi|janaki)\b", "sita_exile"), (r"\blakshmana\b", "lakshmana_exile"), (r"\bsugriva\b", "sugriva"), (r"\bmarkandeya\b", "sage"), (r"\blomasa\b", "sage"), (r"\b(vaisampayana|sauti|saunaka|ugrasravas)\b", "narrator"),
+ (r"\bjanamejaya\b", "king"), (r"\bagni\b", "agni"), (r"\bgaruda\b", "garuda"), (r"\b(takshaka|naga|nagas|snake)\b", "naga"),
+]
+CRE = [(re.compile(p), n) for p, n in NAMES]
+def norm(s): return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
