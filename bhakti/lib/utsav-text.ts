@@ -84,7 +84,22 @@ export const PUJA: Record<string, { name: T3; about: T3; kit?: string }> = {
 };
 
 export type EkRow = Pick<Ekadashi, "name" | "paksha" | "tithiStart" | "tithiEnd"> & { d: string; ps: string; pe: string | null };
-export type Timings = { year: number; city: string; ek: { smarta: EkRow[]; vaishnava: EkRow[] }; pujas: Puja[] };
+export type Timings = { year: number; city: string; ek: { smarta: EkRow[]; vaishnava: EkRow[] }; pujas: Puja[]; moon: MoonRow[] };
+/** A full or new moon day, and when its tithi begins and ends. */
+export type MoonRow = { k: "purnima" | "amavasya"; d: string; ts: string; te: string };
+
+/** Words of the Purnima and Amavasya tab: the same as in the app. */
+export const MOON = {
+  tab: t3("Purnima, Amavasya", "पूर्णिमा, अमावस्या", "পূর্ণিমা, অমাবস্যা"),
+  purnima: t3("Purnima", "पूर्णिमा", "পূর্ণিমা"),
+  amavasya: t3("Amavasya", "अमावस्या", "অমাবস্যা"),
+  aboutPurnima: t3("The full moon. A day for Satyanarayan puja, vrat, a holy bath and charity.", "पूर्ण चंद्र। सत्यनारायण पूजा, व्रत, पवित्र स्नान और दान का दिन।", "পূর্ণ চাঁদ। সত্যনারায়ণ পূজা, ব্রত, পুণ্যস্নান ও দানের দিন।"),
+  aboutAmavasya: t3("The new moon. A day to remember the ancestors with tarpan, and for charity.", "नया चंद्र। तर्पण से पितरों का स्मरण और दान का दिन।", "নতুন চাঁদ। তর্পণে পিতৃপুরুষকে স্মরণ ও দানের দিন।"),
+  next: t3("Next {m}", "अगली {m}", "পরের {m}"),
+  all: t3("Purnima and Amavasya, {y}", "{y} की पूर्णिमा और अमावस्या", "{y} সালের পূর্ণিমা ও অমাবস্যা"),
+  sub: t3("Begin and end times for {c}. Tap a day to open it.", "{c} के लिए शुरू और समाप्त होने का समय। खोलने के लिए टैप करें।", "{c}-র জন্য শুরু ও শেষের সময়। খুলতে ট্যাপ করুন।"),
+  also: t3("Also on this tithi", "इसी तिथि पर", "এই তিথিতে"),
+} as const;
 
 
 const LOC: Record<Lang, string> = { en: "en-IN", hi: "hi-IN", bn: "bn-IN" };
