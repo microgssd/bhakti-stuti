@@ -3,7 +3,7 @@ import Timings from "@/components/timings/Timings";
 import JsonLd from "@/components/seo/JsonLd";
 import { CITIES, cityById, todayIn, upcomingEkadashis, ymdKey } from "@/lib/panchang";
 import { timingsOf } from "@/lib/utsav";
-import { dayText, ekName, pujaDays, pujaName, TX } from "@/lib/utsav-text";
+import { dayText, ekName, MOON, pujaDays, pujaName, TX } from "@/lib/utsav-text";
 import { isLang, num, type Lang } from "@/lib/i18n";
 import { abs, pageMeta } from "@/lib/site";
 
@@ -20,9 +20,9 @@ export async function generateMetadata(props: { params: Promise<{ lang: string }
   const lang = (isLang(params.lang) ? params.lang : "en") as Lang;
   const y = num(yearNow().year, lang);
   const c = {
-    en: { title: `Ekadashi ${y} dates and puja timings: Durga Puja, Lakshmi, Kali, Chhath`, description: `All Ekadashis of ${y} with tithi start, end and parana time. Mahalaya, Durga Puja, Sandhi Puja, Lakshmi Puja, Kali Puja and Chhath timings for your city.` },
-    hi: { title: `एकादशी ${y} की तिथि और पूजा का समय: दुर्गा, लक्ष्मी, काली, छठ`, description: `${y} की सभी एकादशी की तिथि, आरंभ, समाप्ति और पारण का समय। महालया, दुर्गा पूजा, लक्ष्मी पूजा, काली पूजा और छठ का समय, आपके शहर के लिए।` },
-    bn: { title: `একাদশী ${y} ও পূজার সময়সূচি: দুর্গা, লক্ষ্মী, কালী, ছট`, description: `${y} সালের সব একাদশীর তিথি শুরু, শেষ ও পারণের সময়। মহালয়া, দুর্গাপূজা, সন্ধিপূজা, লক্ষ্মীপূজা, কালীপূজা ও ছট পূজার সময়, আপনার শহরের জন্য।` },
+    en: { title: `Ekadashi ${y} dates and puja timings: Durga Puja, Lakshmi, Kali, Chhath`, description: `All Ekadashis of ${y} with tithi start, end and parana time, and every Purnima and Amavasya. Mahalaya, Durga Puja, Sandhi Puja, Lakshmi Puja, Kali Puja and Chhath timings for your city.` },
+    hi: { title: `एकादशी ${y} की तिथि और पूजा का समय: दुर्गा, लक्ष्मी, काली, छठ`, description: `${y} की सभी एकादशी की तिथि, आरंभ, समाप्ति और पारण का समय, और हर पूर्णिमा व अमावस्या। महालया, दुर्गा पूजा, लक्ष्मी पूजा, काली पूजा और छठ का समय, आपके शहर के लिए।` },
+    bn: { title: `একাদশী ${y} ও পূজার সময়সূচি: দুর্গা, লক্ষ্মী, কালী, ছট`, description: `${y} সালের সব একাদশীর তিথি শুরু, শেষ ও পারণের সময়, আর প্রতি পূর্ণিমা ও অমাবস্যা। মহালয়া, দুর্গাপূজা, সন্ধিপূজা, লক্ষ্মীপূজা, কালীপূজা ও ছট পূজার সময়, আপনার শহরের জন্য।` },
   }[lang];
   return pageMeta(lang, "/timings", c);
 }
@@ -36,6 +36,7 @@ export default async function TimingsPage(props: { params: Promise<{ lang: strin
   const items = [
     ...first.ek.smarta.map((e) => ({ d: e.d, n: ekName(e, lang) })),
     ...first.pujas.flatMap((p) => pujaDays(p).map((x) => ({ d: x.d, n: pujaName(x.id, lang) }))),
+    ...first.moon.map((m) => ({ d: m.d, n: MOON[m.k][lang] })),
   ].sort((a, b) => a.d.localeCompare(b.d));
   return (
     <div className="wrap">
