@@ -35,6 +35,7 @@ function fixedEntries(): Entry[] {
     ...VIDHIS.map((v) => ({ href: `/vidhi/${v.slug}`, icon: "bell" as const, names: K(...v.name), kind: KIND.vidhi })),
     ...ALL_VRATS.map((v) => ({ href: `/vrat/${v.slug}`, icon: "moon" as const, names: all(v.name), kind: KIND.vrat })),
     ...Object.entries(PUJA).filter(([, p]) => p.about.en).map(([id, p]) => ({ href: `/timings#p-${id}`, icon: "lamp" as const, names: p.name, kind: KIND.fest, more: id === "durga" ? "sandhi puja maha ashtami navami saptami shashthi সন্ধিপূজা মহাষ্টমী महाअष्टमी संधि पूजा" : `${id} timing` })),
+    { href: "/timings?show=moon", icon: "moon" as const, names: K("Purnima and Amavasya timings", "पूर्णिमा और अमावस्या का समय", "পূর্ণিমা ও অমাবস্যার সময়"), kind: KIND.fest, more: "full moon new moon poornima amavas purnima amavasya" },
     ...KITS.filter((k) => !k.hasVidhi).map((k) => ({ href: "/festivals", icon: "lamp" as const, names: K(...k.v.name), kind: KIND.fest })),
     ...playlists().map((p) => ({ href: "/bhajan", icon: "music" as const, names: all(p.title), kind: KIND.bhajan })),
   ]);
