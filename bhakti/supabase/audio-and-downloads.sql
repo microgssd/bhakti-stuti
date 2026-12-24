@@ -1,0 +1,4 @@
+-- Already applied to the live project on 22 Dec 2026 (migration audio_listens_and_app_downloads).
+-- Tables: audio_listens (one row per person, shloka and India day), audio_links, app_downloads.
+-- Functions: audio_listen(...) counts a play against the daily limit; admin_activity(day) feeds Admin → Overview.
+-- All are server-only: no access for anon or signed-in users.
