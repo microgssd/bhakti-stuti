@@ -1854,7 +1854,9 @@ html[lang="hi"] .gb-foot small, html[lang="bn"] .gb-foot small { font-size: 13px
 .mc-card:hover { transform: translateY(-3px); box-shadow: 0 20px 40px rgba(46,15,11,.18); }
 .mc-card:focus-visible { outline: 3px solid #b8862f; outline-offset: 3px; }
 html[data-theme="night"] .mc-card { background: #1d110d; border-color: #4a2e1a; color: #f6ead6; }
-.mc-art { display: block; position: relative; aspect-ratio: 200 / 150; max-height: 190px; overflow: hidden; border-bottom: 3px solid #b8862f; }
+.mc-art { display: block; position: relative; width: 100%; height: 200px; overflow: hidden; border-bottom: 3px solid #b8862f; }
+/* The whole scene, in the middle; its sky and ground run on to both edges of a wide card. */
+.mc-art .mc-svg { position: absolute; top: 0; left: 50%; height: 100%; width: auto; aspect-ratio: 200 / 150; transform: translateX(-50%); overflow: visible; }
 .mc-svg { display: block; width: 100%; height: 100%; object-fit: cover; }
 .mc-stars circle { fill: #fff7e0; animation: mc-twinkle 3.4s ease-in-out infinite; }
 .mc-halo { animation: sv-breathe 4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
@@ -1882,12 +1884,14 @@ html[data-theme="night"] .mc-row em { color: #e9c46a; }
 @media (max-width: 900px) {
   .mc { grid-template-columns: 1fr; gap: 12px; }
   .mc-card { flex-direction: row; }
-  .mc-art { width: 34%; flex: 0 0 34%; aspect-ratio: auto; max-height: none; border-bottom: 0; border-right: 3px solid #b8862f; }
-  .mc-art .mc-svg { height: 100%; width: 100%; }
-  .mc-body { padding: 12px 14px 14px; } .mc-title { font-size: 23px; } .mc-date b { font-size: 18px; } .mc-date { margin: 6px 0; padding: 7px 0; }
+  .mc-art { width: 34%; flex: 0 0 34%; height: auto; border-bottom: 0; border-right: 3px solid #b8862f; }
+  .mc-art .mc-svg { position: static; height: 100%; width: 100%; aspect-ratio: auto; transform: none; overflow: hidden; }
+  .mc-body { flex: 1; min-width: 0; padding: 12px 14px 14px; } .mc-title { font-size: 23px; } .mc-date b { font-size: 18px; } .mc-date { margin: 6px 0; padding: 7px 0; }
   .mc-row { display: block; font-size: 12.5px; line-height: 1.5; }
   .mc-row em { margin-right: 6px; }
 }
+/* A phone shows a tall, narrow part of the scene: the tulsi moves in under the moon. */
+@media (max-width: 640px) { .mc-art .mc-tulsi { transform: translate(120px, 99px) rotate(-8deg); } }
 @media (prefers-reduced-motion: reduce) { .gb-chakra, .mc-stars circle, .mc-halo, .mc-shimmer, .mc-flame { animation: none; } }
 
 /* ---------- home: mission band (v29) ---------- */
