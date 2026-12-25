@@ -1,0 +1,295 @@
+[
+ {
+  "id": "japa",
+  "grp": "how",
+  "title": {
+   "en": "I want to do my japa",
+   "hi": "मुझे जप करना है",
+   "bn": "আমি জপ করতে চাই"
+  },
+  "about": {
+   "en": "Tap for each bead and hear the bell at 108.",
+   "hi": "हर मनके पर छुएँ और 108 पर घंटी सुनें।",
+   "bn": "প্রতি পুঁতিতে ছুঁন, ১০৮-এ ঘণ্টা শুনুন।"
+  },
+  "steps": [
+   {
+    "en": "Tap Japa at the bottom",
+    "hi": "नीचे ‘जप’ छुएँ",
+    "bn": "নিচে ‘জপ’ ছুঁন"
+   },
+   {
+    "en": "Choose your mantra",
+    "hi": "अपना मंत्र चुनें",
+    "bn": "নিজের মন্ত্র বেছে নিন"
+   },
+   {
+    "en": "Tap anywhere for each bead",
+    "hi": "हर मनके के लिए कहीं भी छुएँ",
+    "bn": "প্রতি পুঁতির জন্য যেখানে খুশি ছুঁন"
+   }
+  ]
+ },
+ {
+  "id": "gita",
+  "grp": "how",
+  "title": {
+   "en": "I want to read the Gita",
+   "hi": "मुझे गीता पढ़नी है",
+   "bn": "আমি গীতা পড়তে চাই"
+  },
+  "about": {
+   "en": "Read verse by verse, listen, and save your place.",
+   "hi": "एक-एक श्लोक पढ़ें, सुनें और अपनी जगह सहेजें।",
+   "bn": "একটি একটি শ্লোক পড়ুন, শুনুন আর নিজের জায়গা রেখে দিন।"
+  },
+  "steps": [
+   {
+    "en": "Open Bhagavad Gita in the side menu",
+    "hi": "साइड मेनू में ‘भगवद्गीता’ खोलें",
+    "bn": "পাশের মেনুতে ‘ভগবদ্গীতা’ খুলুন"
+   },
+   {
+    "en": "Choose a chapter",
+    "hi": "अध्याय चुनें",
+    "bn": "একটি অধ্যায় বেছে নিন"
+   },
+   {
+    "en": "Swipe for the next verse",
+    "hi": "अगले श्लोक के लिए पन्ना सरकाएँ",
+    "bn": "পরের শ্লোকের জন্য পাতা সরান"
+   }
+  ]
+ },
+ {
+  "id": "chanakya",
+  "grp": "how",
+  "title": {
+   "en": "I want Chanakya’s advice",
+   "hi": "मुझे चाणक्य की सीख चाहिए",
+   "bn": "আমি চাণক্যের পরামর্শ চাই"
+  },
+  "about": {
+   "en": "Read the wise lines and hear them aloud.",
+   "hi": "नीति की बातें पढ़ें और सुनें।",
+   "bn": "নীতির কথা পড়ুন আর শুনুন।"
+  },
+  "steps": [
+   {
+    "en": "Open Read, then Chanakya Niti",
+    "hi": "‘पढ़ें’ में ‘चाणक्य नीति’ खोलें",
+    "bn": "‘পড়ুন’-এ গিয়ে ‘চাণক্য নীতি’ খুলুন"
+   },
+   {
+    "en": "Choose a chapter",
+    "hi": "अध्याय चुनें",
+    "bn": "একটি অধ্যায় বেছে নিন"
+   },
+   {
+    "en": "Tap play to listen",
+    "hi": "सुनने के लिए ‘चलाएँ’ छुएँ",
+    "bn": "শুনতে ‘চালান’ ছুঁন"
+   }
+  ]
+ },
+ {
+  "id": "mahabharata",
+  "grp": "how",
+  "title": {
+   "en": "I want to read the Mahabharata",
+   "hi": "मुझे महाभारत पढ़नी है",
+   "bn": "আমি মহাভারত পড়তে চাই"
+  },
+  "about": {
+   "en": "All 18 parvas, and its people in pictures.",
+   "hi": "सभी १८ पर्व, और इसके वीर चित्रों में।",
+   "bn": "১৮টি পর্বই আছে, আর এর বীরেরা ছবিতে।"
+  },
+  "steps": [
+   {
+    "en": "Open Read, then Mahabharata",
+    "hi": "‘पढ़ें’ में ‘महाभारत’ खोलें",
+    "bn": "‘পড়ুন’-এ গিয়ে ‘মহাভারত’ খুলুন"
+   },
+   {
+    "en": "Choose one of the 18 parvas",
+    "hi": "१८ पर्वों में से एक चुनें",
+    "bn": "১৮টি পর্বের একটি বেছে নিন"
+   },
+   {
+    "en": "Open History for the Mahabharata in pictures",
+    "hi": "चित्रों में महाभारत के लिए ‘इतिहास’ खोलें",
+    "bn": "ছবিতে মহাভারতের জন্য ‘ইতিহাস’ খুলুন"
+   }
+  ]
+ },
+ {
+  "id": "stories",
+  "grp": "how",
+  "title": {
+   "en": "I want to know our history",
+   "hi": "मुझे हमारा इतिहास जानना है",
+   "bn": "আমি আমাদের ইতিহাস জানতে চাই"
+  },
+  "about": {
+   "en": "Ramayana, Mahabharata and the saints, in pictures.",
+   "hi": "रामायण, महाभारत और संत, चित्रों में।",
+   "bn": "রামায়ণ, মহাভারত আর সাধুরা, ছবিতে।"
+  },
+  "steps": [
+   {
+    "en": "Open Read, then History",
+    "hi": "‘पढ़ें’ में ‘इतिहास’ खोलें",
+    "bn": "‘পড়ুন’-এ গিয়ে ‘ইতিহাস’ খুলুন"
+   },
+   {
+    "en": "Choose what you want to read",
+    "hi": "जो पढ़ना हो, उसे चुनें",
+    "bn": "যা পড়তে চান, বেছে নিন"
+   },
+   {
+    "en": "Swipe the pages and read together",
+    "hi": "पन्ने सरकाते हुए साथ पढ़ें",
+    "bn": "পাতা সরিয়ে একসঙ্গে পড়ুন"
+   }
+  ]
+ },
+ {
+  "id": "mood",
+  "grp": "how",
+  "title": {
+   "en": "I want to feel lighter",
+   "hi": "मुझे मन हल्का करना है",
+   "bn": "আমি মন হালকা করতে চাই"
+  },
+  "about": {
+   "en": "Verses, small steps and a story for your mood.",
+   "hi": "आपके भाव के लिए श्लोक, छोटे सुझाव और एक कथा।",
+   "bn": "আপনার মনের জন্য শ্লোক, ছোট পরামর্শ আর একটি গল্প।"
+  },
+  "steps": [
+   {
+    "en": "Find “How do you feel today?” on Home",
+    "hi": "होम पर ‘आज आप कैसा महसूस कर रहे हैं?’ देखें",
+    "bn": "হোমে ‘আজ আপনার মন কেমন?’ দেখুন"
+   },
+   {
+    "en": "Tap your feeling",
+    "hi": "अपना भाव चुनें",
+    "bn": "নিজের মনের ভাব বেছে নিন"
+   },
+   {
+    "en": "Swipe the cards, or ask Shree AI",
+    "hi": "कार्ड सरकाएँ, या श्री AI से पूछें",
+    "bn": "কার্ড সরান, বা শ্রী AI-কে জিজ্ঞাসা করুন"
+   }
+  ]
+ },
+ {
+  "id": "panjika",
+  "grp": "how",
+  "title": {
+   "en": "I want to understand the panjika",
+   "hi": "मुझे पंचांग समझना है",
+   "bn": "আমি পঞ্জিকা বুঝতে চাই"
+  },
+  "about": {
+   "en": "Why it matters, and how to read it.",
+   "hi": "यह क्यों ज़रूरी है और इसे कैसे देखें।",
+   "bn": "কেন এটি জরুরি, আর কীভাবে দেখবেন।"
+  },
+  "steps": [
+   {
+    "en": "Tap Calendar at the bottom",
+    "hi": "नीचे ‘पंचांग’ छुएँ",
+    "bn": "নিচে ‘পঞ্জিকা’ ছুঁন"
+   },
+   {
+    "en": "Tap any day to see its tithi and timings",
+    "hi": "तिथि और समय देखने के लिए किसी भी दिन को छुएँ",
+    "bn": "তিথি ও সময় দেখতে যে কোনো দিনে ছুঁন"
+   },
+   {
+    "en": "Choose your own city",
+    "hi": "अपना शहर चुनें",
+    "bn": "নিজের শহর বেছে নিন"
+   }
+  ]
+ },
+ {
+  "id": "reminder",
+  "grp": "how",
+  "title": {
+   "en": "I want to remember Ekadashi",
+   "hi": "मुझे एकादशी याद रखनी है",
+   "bn": "আমি একাদশী মনে রাখতে চাই"
+  },
+  "about": {
+   "en": "An alarm that rings on the day.",
+   "hi": "उसी दिन बजने वाला अलार्म।",
+   "bn": "সেই দিনে বেজে ওঠা অ্যালার্ম।"
+  },
+  "steps": [
+   {
+    "en": "Open Sadhana reminders in the side menu",
+    "hi": "साइड मेनू में ‘साधना स्मरण’ खोलें",
+    "bn": "পাশের মেনুতে ‘সাধনা স্মরণ’ খুলুন"
+   },
+   {
+    "en": "Tap New reminder",
+    "hi": "‘नया स्मरण’ छुएँ",
+    "bn": "‘নতুন স্মরণ’ ছুঁন"
+   },
+   {
+    "en": "Choose Ekadashi, its date and time, then Alarm",
+    "hi": "एकादशी, उसकी तारीख़ और समय चुनें, फिर ‘अलार्म’",
+    "bn": "একাদশী, তার তারিখ ও সময় বেছে ‘অ্যালার্ম’ দিন"
+   }
+  ]
+ },
+ {
+  "id": "app",
+  "grp": "why",
+  "title": {
+   "en": "The whole app in a minute",
+   "hi": "एक मिनट में पूरा ऐप",
+   "bn": "এক মিনিটে পুরো অ্যাপ"
+  },
+  "about": {
+   "en": "Darshan, japa, the calendar and your daily verse in one place.",
+   "hi": "दर्शन, जप, पंचांग और आज का श्लोक, सब एक जगह।",
+   "bn": "দর্শন, জপ, পঞ্জিকা আর আজকের শ্লোক, সব এক জায়গায়।"
+  },
+  "steps": []
+ },
+ {
+  "id": "offline",
+  "grp": "why",
+  "title": {
+   "en": "Read without internet",
+   "hi": "बिना इंटरनेट पढ़िए",
+   "bn": "ইন্টারনেট ছাড়াই পড়ুন"
+  },
+  "about": {
+   "en": "Save the scriptures once and read them anywhere.",
+   "hi": "ग्रंथ एक बार सहेज लीजिए, फिर कहीं भी पढ़िए।",
+   "bn": "গ্রন্থ একবার ফোনে রাখুন, তারপর যেখানে খুশি পড়ুন।"
+  },
+  "steps": []
+ },
+ {
+  "id": "new",
+  "grp": "new",
+  "title": {
+   "en": "How do you feel today?",
+   "hi": "आज आप कैसा महसूस कर रहे हैं?",
+   "bn": "আজ আপনার মন কেমন?"
+  },
+  "about": {
+   "en": "Our newest feature, shown from start to finish.",
+   "hi": "हमारी सबसे नई सुविधा, शुरू से अंत तक।",
+   "bn": "আমাদের সবচেয়ে নতুন সুবিধা, শুরু থেকে শেষ পর্যন্ত।"
+  },
+  "steps": []
+ }
+]

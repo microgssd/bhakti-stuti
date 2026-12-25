@@ -1,0 +1,17 @@
+node_modules
+.next
+.env
+.env.local
+*.tsbuildinfo
+
+# paintings live in Supabase Storage (bucket "art"); upload with: npm run upload:art -- <folder>
+public/img/ramayana/
+public/img/mahabharata/
+public/img/katha
+
+# Generated at build time (npm run build → prebuild) — never upload
+data/search-index.json
+# Kept in Supabase Storage (bucket "content"); downloaded at build/dev by scripts/fetch-data.mjs.
+# Upload once with: npm run upload:data
+data/ramayana/
+data/mahabharata/
