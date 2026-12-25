@@ -1,4 +1,5 @@
-/** Night skies for the moon cards: Ekadashi, Purnima and Amavasya. */
+/** Night skies for the moon cards: Ekadashi, Purnima and Amavasya. The scene is 200 × 150; sky, stars and ground go on past
+ *  both sides, so a wide card can show more of them (overflow: visible) and never has to cut the moon or the lamp. */
 /** A deterministic star field (same on server and client). */
 function Stars({ n, seed, h = 120 }: { n: number; seed: number; h?: number }) {
   let x = seed;
@@ -39,17 +40,19 @@ export function MoonArt({ kind, paksha = "shukla" }: { kind: "ekadashi" | "purni
           <radialGradient id={`${id}-moon`} cx="40%" cy="38%" r="65%"><stop offset="0" stopColor="#fffbea" /><stop offset=".7" stopColor="#f6e6b8" /><stop offset="1" stopColor="#dcc48c" /></radialGradient>
           <linearGradient id={`${id}-sea`} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#1b1638" /><stop offset="1" stopColor="#0b0a18" /></linearGradient>
         </defs>
-        <rect width="200" height="150" fill={`url(#${id}-sky)`} />
+        <rect x="-200" width="600" height="150" fill={`url(#${id}-sky)`} />
         <Stars n={34} seed={11} h={100} />
+        <g transform="translate(-200 0)"><Stars n={34} seed={111} h={100} /></g>
+        <g transform="translate(200 0)"><Stars n={34} seed={211} h={100} /></g>
         <circle className="mc-halo" cx="100" cy="58" r="56" fill={`url(#${id}-glow)`} />
         <circle cx="100" cy="58" r="44" fill="none" stroke="#f3d27a" strokeOpacity=".18" />
         <circle cx="100" cy="58" r="30" fill={`url(#${id}-moon)`} />
         <Craters cx={100} cy={58} r={30} />
-        <rect y="108" width="200" height="42" fill={`url(#${id}-sea)`} />
+        <rect x="-200" y="108" width="600" height="42" fill={`url(#${id}-sea)`} />
         {[0, 1, 2, 3, 4, 5].map((i) => (
           <rect key={i} className="mc-shimmer" x={100 - (18 - i * 2.4)} y={112 + i * 6} width={(18 - i * 2.4) * 2} height="1.6" rx=".8" fill="#f6e6b8" opacity={0.75 - i * 0.1} style={{ animationDelay: `${i * 0.3}s` }} />
         ))}
-        <path d="M0 108 Q50 104 100 108 T200 108" stroke="#e9c46a" strokeOpacity=".35" fill="none" />
+        <path d="M-200 108 Q-150 104 -100 108 T0 108 T100 108 T200 108 T300 108 T400 108" stroke="#e9c46a" strokeOpacity=".35" fill="none" />
       </svg>
     );
   }
@@ -62,9 +65,11 @@ export function MoonArt({ kind, paksha = "shukla" }: { kind: "ekadashi" | "purni
           <radialGradient id={`${id}-flame`} cx="50%" cy="70%" r="60%"><stop offset="0" stopColor="#fff3c4" /><stop offset=".5" stopColor="#f6a623" /><stop offset="1" stopColor="#d8431b" /></radialGradient>
           <radialGradient id={`${id}-lamp`}><stop offset="0" stopColor="#f6a623" stopOpacity=".45" /><stop offset="1" stopColor="#f6a623" stopOpacity="0" /></radialGradient>
         </defs>
-        <rect width="200" height="150" fill={`url(#${id}-sky)`} />
+        <rect x="-200" width="600" height="150" fill={`url(#${id}-sky)`} />
         <Stars n={70} seed={37} h={150} />
-        <path d="M-10 40 Q60 10 120 30 T210 20" stroke="#c9b6ff" strokeOpacity=".08" strokeWidth="22" fill="none" />
+        <g transform="translate(-200 0)"><Stars n={70} seed={137} h={150} /></g>
+        <g transform="translate(200 0)"><Stars n={70} seed={237} h={150} /></g>
+        <path d="M-200 34 Q-120 60 -10 40 Q60 10 120 30 T210 20 T400 26" stroke="#c9b6ff" strokeOpacity=".08" strokeWidth="22" fill="none" />
         <circle cx="100" cy="58" r="30" fill={`url(#${id}-disc)`} />
         <circle cx="100" cy="58" r="30" fill="none" stroke="#b8a6e8" strokeOpacity=".35" strokeWidth="1.2" />
         <path d="M118 34 A30 30 0 0 1 118 82" stroke="#e9dcff" strokeOpacity=".55" strokeWidth="1.4" fill="none" />
@@ -85,8 +90,10 @@ export function MoonArt({ kind, paksha = "shukla" }: { kind: "ekadashi" | "purni
         <radialGradient id={`${id}-glow`}><stop offset="0" stopColor="#ffe6a6" stopOpacity=".4" /><stop offset="1" stopColor="#ffe6a6" stopOpacity="0" /></radialGradient>
         <clipPath id={`${id}-clip`}><circle cx="100" cy="62" r="32" /></clipPath>
       </defs>
-      <rect width="200" height="150" fill={`url(#${id}-sky)`} />
+      <rect x="-200" width="600" height="150" fill={`url(#${id}-sky)`} />
       <Stars n={30} seed={5} h={120} />
+        <g transform="translate(-200 0)"><Stars n={30} seed={105} h={120} /></g>
+        <g transform="translate(200 0)"><Stars n={30} seed={205} h={120} /></g>
       <circle className="mc-halo" cx="100" cy="62" r="54" fill={`url(#${id}-glow)`} />
       <circle cx="100" cy="62" r="32" fill="#2a1410" />
       <g clipPath={`url(#${id}-clip)`}>
@@ -96,7 +103,7 @@ export function MoonArt({ kind, paksha = "shukla" }: { kind: "ekadashi" | "purni
         <ellipse cx={waxing ? 76 : 124} cy="62" rx="12" ry="32" fill="#2a1410" />
       </g>
       <circle cx="100" cy="62" r="32" fill="none" stroke="#e9c46a" strokeOpacity=".3" />
-      <g transform="translate(140 96) rotate(-18)">
+      <g className="mc-tulsi" transform="translate(140 96) rotate(-18)">
         <path d="M0 40 C2 24 2 10 0 0" stroke="#4f8a3a" strokeWidth="2" fill="none" />
         {[6, 14, 22, 30].map((y, i) => (
           <g key={i}>
@@ -106,7 +113,7 @@ export function MoonArt({ kind, paksha = "shukla" }: { kind: "ekadashi" | "purni
         ))}
         <circle cx="0" cy="-2" r="3" fill="#8b4a8f" />
       </g>
-      <path d="M0 138 Q50 128 100 134 T200 130 V150 H0z" fill="#1a0805" />
+      <path d="M-200 134 Q-100 142 0 138 Q50 128 100 134 T200 130 Q300 124 400 132 V150 H-200z" fill="#1a0805" />
     </svg>
   );
 }
