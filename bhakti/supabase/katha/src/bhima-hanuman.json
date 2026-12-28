@@ -1,0 +1,54 @@
+{
+ "slug": "bhima-hanuman",
+ "group": "mahabharata",
+ "order": 6,
+ "age": 4,
+ "minutes": 6,
+ "title": {
+  "en": "Bhima Meets Hanuman",
+  "hi": "भीम और हनुमान",
+  "bn": "ভীম আর হনুমান"
+ },
+ "summary": {
+  "en": "The mighty Bhima was rushing to find a magical flower when an old monkey's tail blocked his path. He could not lift it at all!",
+  "hi": "बलशाली भीम एक जादुई फूल लाने दौड़े जा रहे थे, तभी एक बूढ़े वानर की पूँछ ने उनका रास्ता रोक लिया। वे उसे ज़रा भी उठा नहीं पाए!",
+  "bn": "মহাবলী ভীম এক জাদুকরী ফুল আনতে ছুটছিলেন, তখন এক বুড়ো বানরের লেজ তাঁর পথ আটকাল। তিনি সেটা একটুও তুলতে পারলেন না!"
+ },
+ "lesson": {
+  "en": "True strength is gentle and humble; pride makes even the strong weak.",
+  "hi": "सच्ची शक्ति कोमल और विनम्र होती है; घमंड बलवान को भी कमज़ोर बना देता है।",
+  "bn": "সত্যিকারের শক্তি কোমল আর বিনয়ী; অহংকার বলবানকেও দুর্বল করে দেয়।"
+ },
+ "pages": [
+  {
+   "en": "While the Pandavas lived in the forest, a strong wind once blew a beautiful golden flower to Draupadi's feet. It was a Saugandhika lotus, and it smelled sweeter than anything in the world. \"Oh, Bhima,\" Draupadi said, \"I wish I had more of these flowers!\" Bhima, the strongest of the five brothers, grinned. \"I will bring you as many as you want!\"",
+   "hi": "जब पांडव वन में रहते थे, तब एक बार तेज़ हवा एक सुंदर सुनहरा फूल उड़ाकर द्रौपदी के पैरों के पास ले आई। वह सौगंधिक कमल था, और उसकी सुगंध संसार की हर चीज़ से मीठी थी। \"अरे भीम,\" द्रौपदी बोलीं, \"काश मेरे पास ऐसे और फूल होते!\" पाँचों भाइयों में सबसे बलवान भीम मुस्कुराए। \"तुम जितने चाहो, मैं ले आऊँगा!\"",
+   "bn": "পাণ্ডবেরা যখন বনে থাকতেন, তখন একবার জোরালো হাওয়া একটা সুন্দর সোনালি ফুল উড়িয়ে আনল দ্রৌপদীর পায়ের কাছে। সেটা ছিল সৌগন্ধিক পদ্ম, তার সুবাস পৃথিবীর সবকিছুর চেয়ে মিষ্টি। \"ওগো ভীম,\" দ্রৌপদী বললেন, \"যদি এমন আরও ফুল পেতাম!\" পাঁচ ভাইয়ের মধ্যে সবচেয়ে বলবান ভীম হাসলেন। \"তুমি যত চাও, আমি এনে দেব!\""
+  },
+  {
+   "en": "Bhima set off up the mountains, following the sweet smell. He walked fast and proud, swinging his huge mace. He pushed down trees that stood in his way and roared so loudly that the animals ran away. \"Nobody in the world is as strong as I am!\" he thought. Soon he came to a narrow path between the rocks.",
+   "hi": "भीम मीठी सुगंध के पीछे-पीछे पहाड़ों पर चल पड़े। वे अपनी विशाल गदा घुमाते हुए तेज़ी से और अकड़कर चल रहे थे। रास्ते में आने वाले पेड़ों को वे गिरा देते और इतनी ज़ोर से गरजते कि जानवर भाग जाते। \"संसार में मेरे जितना बलवान कोई नहीं!\" उन्होंने सोचा। जल्दी ही वे चट्टानों के बीच एक संकरे रास्ते पर पहुँचे।",
+   "bn": "মিষ্টি গন্ধ অনুসরণ করে ভীম পাহাড়ে রওনা দিলেন। বিশাল গদা দোলাতে দোলাতে তিনি জোর কদমে, দর্পভরে হাঁটছিলেন। পথে যে গাছ পড়ত, ঠেলে ফেলে দিতেন, আর এত জোরে গর্জন করতেন যে প্রাণীরা পালিয়ে যেত। \"পৃথিবীতে আমার মতো বলবান কেউ নেই!\" তিনি ভাবলেন। শিগগিরই তিনি পৌঁছালেন পাথরের মাঝে এক সরু পথে।"
+  },
+  {
+   "en": "Right across the path lay an old monkey, resting with his eyes half closed. His long tail stretched from one side of the path to the other. \"Move, monkey!\" Bhima shouted. \"I am in a hurry!\" The old monkey opened one eye slowly. \"I am very old and tired, my son,\" he said. \"If you want to pass, just lift my tail and move it aside.\"",
+   "hi": "रास्ते के ठीक बीच में एक बूढ़ा वानर आधी आँखें बंद किए आराम कर रहा था। उसकी लंबी पूँछ रास्ते के एक छोर से दूसरे छोर तक फैली थी। \"हटो, वानर!\" भीम चिल्लाए। \"मुझे जल्दी है!\" बूढ़े वानर ने धीरे से एक आँख खोली। \"मैं बहुत बूढ़ा और थका हुआ हूँ, बेटा,\" उसने कहा। \"अगर तुम्हें आगे जाना है, तो बस मेरी पूँछ उठाकर एक ओर कर दो।\"",
+   "bn": "পথের ঠিক মাঝখানে আধবোজা চোখে বিশ্রাম নিচ্ছিল এক বুড়ো বানর। তার লম্বা লেজ পথের এক পাশ থেকে অন্য পাশ পর্যন্ত বিছানো। \"সরো, বানর!\" ভীম চিৎকার করলেন। \"আমার তাড়া আছে!\" বুড়ো বানর ধীরে ধীরে এক চোখ খুলল। \"আমি খুব বুড়ো আর ক্লান্ত, বাছা,\" সে বলল। \"এগোতে চাইলে আমার লেজটা তুলে একপাশে সরিয়ে দাও।\""
+  },
+  {
+   "en": "\"Easy!\" laughed Bhima. He bent down and tried to push the tail with his foot. It did not move. He tried with one hand. It did not move. He put down his mace and pulled with both hands, puffing and straining until his face turned red and sweat poured down. The tail did not move even a tiny bit! Bhima stood up, amazed and ashamed.",
+   "hi": "\"यह तो आसान है!\" भीम हँसे। उन्होंने झुककर पैर से पूँछ खिसकानी चाही। वह नहीं हिली। उन्होंने एक हाथ से कोशिश की। वह नहीं हिली। उन्होंने गदा नीचे रखी और दोनों हाथों से खींचा, हाँफते और ज़ोर लगाते हुए, जब तक उनका चेहरा लाल न हो गया और पसीना न बहने लगा। पूँछ ज़रा-सी भी नहीं हिली! भीम हैरान और लज्जित होकर खड़े हो गए।",
+   "bn": "\"এ তো সহজ!\" ভীম হাসলেন। তিনি ঝুঁকে পা দিয়ে লেজটা ঠেলতে চাইলেন। নড়ল না। এক হাতে চেষ্টা করলেন। নড়ল না। গদা নামিয়ে দু-হাতে টানলেন, হাঁপাতে হাঁপাতে, জোর লাগাতে লাগাতে, যতক্ষণ না মুখ লাল হল আর ঘাম ঝরতে লাগল। লেজ এতটুকুও নড়ল না! ভীম অবাক আর লজ্জিত হয়ে উঠে দাঁড়ালেন।"
+  },
+  {
+   "en": "Bhima folded his hands. \"Forgive me,\" he said humbly. \"You are no ordinary monkey. Who are you?\" The old monkey smiled, and suddenly he grew huge and shining. \"I am Hanuman, son of Vayu the wind,\" he said. \"You are Vayu's son too — so I am your elder brother!\" Bhima's eyes filled with happy tears, and Hanuman hugged him tight.",
+   "hi": "भीम ने हाथ जोड़ लिए। \"मुझे क्षमा कीजिए,\" उन्होंने विनम्रता से कहा। \"आप कोई साधारण वानर नहीं हैं। आप कौन हैं?\" बूढ़ा वानर मुस्कुराया, और अचानक विशाल और तेजस्वी हो गया। \"मैं हनुमान हूँ, पवनदेव वायु का पुत्र,\" उसने कहा। \"तुम भी वायु के पुत्र हो — तो मैं तुम्हारा बड़ा भाई हूँ!\" भीम की आँखें ख़ुशी के आँसुओं से भर गईं, और हनुमान ने उन्हें कसकर गले लगा लिया।",
+   "bn": "ভীম হাত জোড় করলেন। \"আমাকে ক্ষমা করুন,\" তিনি বিনীতভাবে বললেন। \"আপনি সাধারণ বানর নন। আপনি কে?\" বুড়ো বানর হাসল, আর হঠাৎ হয়ে উঠল বিশাল আর তেজোময়। \"আমি হনুমান, বায়ুদেব পবনের পুত্র,\" সে বলল। \"তুমিও বায়ুর পুত্র — তাই আমি তোমার বড় ভাই!\" ভীমের চোখ আনন্দাশ্রুতে ভরে গেল, আর হনুমান তাঁকে শক্ত করে জড়িয়ে ধরলেন।"
+  },
+  {
+   "en": "Hanuman told Bhima stories of Lord Rama and blessed him. \"A strong person should be gentle and help others,\" he said. \"Never be proud of your strength.\" Then he showed Bhima the way to the lake of golden lotuses. Bhima carried the flowers back to Draupadi — and from that day he walked a little more softly, with a kinder and humbler heart.",
+   "hi": "हनुमान ने भीम को भगवान राम की कथाएँ सुनाईं और आशीर्वाद दिया। \"बलवान को कोमल होना चाहिए और दूसरों की मदद करनी चाहिए,\" उन्होंने कहा। \"अपनी शक्ति पर कभी घमंड मत करना।\" फिर उन्होंने भीम को सुनहरे कमलों वाली झील का रास्ता दिखाया। भीम फूल लेकर द्रौपदी के पास लौटे — और उस दिन से वे थोड़ा और धीरे चलने लगे, अधिक दयालु और विनम्र मन के साथ।",
+   "bn": "হনুমান ভীমকে ভগবান রামের কাহিনি শোনালেন আর আশীর্বাদ করলেন। \"বলবান মানুষকে কোমল হতে হয় আর অন্যদের সাহায্য করতে হয়,\" তিনি বললেন। \"নিজের শক্তি নিয়ে কখনও অহংকার কোরো না।\" তারপর তিনি ভীমকে দেখিয়ে দিলেন সোনালি পদ্মের হ্রদের পথ। ভীম ফুল নিয়ে দ্রৌপদীর কাছে ফিরলেন — আর সেদিন থেকে তিনি একটু আস্তে হাঁটতেন, আরও দয়ালু আর বিনয়ী মন নিয়ে।"
+  }
+ ]
+}

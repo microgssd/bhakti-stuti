@@ -1,0 +1,15 @@
+import type { Lang } from "./i18n";
+import { SHOW } from "./switches";
+const T = {
+  en: { h: "What would you like to do?", s: "Watch a short video, or follow the three steps beside it.", more: "More from the app", watch: "Watch", dl: "Download for Android", fq: "Didn’t find your answer?", fa: "Ask Shree AI", pc: "Watch and learn", pcs: "Choose a title to change the video.", how: "How to use it", why: "Why get the app", new: "What’s new", keep: "Keep it on your phone", keeps: "Read without internet, and never miss an Ekadashi.", next: "Next video", close: "Close", play: "Play", yt: "This video plays from YouTube.", desc: "Short videos and simple steps for japa, the Gita, Chanakya Niti, history, your mood and Ekadashi reminders in the Bhakti-Stuti app." },
+  hi: { h: "आप क्या करना चाहेंगे?", s: "छोटा वीडियो देखिए, या साथ में दिए तीन चरण अपनाइए।", more: "ऐप में और भी", watch: "देखें", dl: "Android के लिए डाउनलोड करें", fq: "उत्तर नहीं मिला?", fa: "श्री AI से पूछिए", pc: "देखिए और सीखिए", pcs: "वीडियो बदलने के लिए कोई शीर्षक चुनिए।", how: "कैसे इस्तेमाल करें", why: "ऐप क्यों लें", new: "नया क्या है", keep: "इसे अपने फ़ोन में रखिए", keeps: "बिना इंटरनेट पढ़िए, और कोई एकादशी न छूटे।", next: "अगला वीडियो", close: "बंद करें", play: "चलाएँ", yt: "यह वीडियो YouTube से चलता है।", desc: "भक्ति-स्तुति ऐप में जप, गीता, चाणक्य नीति, इतिहास, मन का भाव और एकादशी स्मरण के छोटे वीडियो और आसान चरण।" },
+  bn: { h: "আপনি কী করতে চান?", s: "ছোট ভিডিও দেখুন, বা পাশের তিনটি ধাপ মেনে চলুন।", more: "অ্যাপে আরও যা আছে", watch: "দেখুন", dl: "Android-এর জন্য ডাউনলোড করুন", fq: "উত্তর পেলেন না?", fa: "শ্রী AI-কে জিজ্ঞাসা করুন", pc: "দেখুন আর শিখুন", pcs: "ভিডিও বদলাতে একটি শিরোনাম বেছে নিন।", how: "কীভাবে ব্যবহার করবেন", why: "অ্যাপ কেন নেবেন", new: "নতুন কী আছে", keep: "নিজের ফোনে রাখুন", keeps: "ইন্টারনেট ছাড়াই পড়ুন, কোনো একাদশী বাদ যাবে না।", next: "পরের ভিডিও", close: "বন্ধ করুন", play: "চালান", yt: "এই ভিডিও YouTube থেকে চলে।", desc: "ভক্তি-স্তুতি অ্যাপে জপ, গীতা, চাণক্য নীতি, ইতিহাস, মনের ভাব আর একাদশী স্মরণের ছোট ভিডিও ও সহজ ধাপ।" },
+} as const;
+export type TutText = Record<keyof (typeof T)["en"], string>;
+/** While the how-to videos are off (lib/switches.ts), the page speaks of steps, not videos. */
+const STEPS: Record<Lang, Partial<TutText>> = {
+  en: { s: "Follow the simple steps beside each picture.", pc: "How to use the app", pcs: "Choose a title to see its steps.", desc: "Simple steps with pictures for japa, the Gita, Chanakya Niti, history, your mood and Ekadashi reminders in the Bhakti-Stuti app." },
+  hi: { s: "हर चित्र के साथ दिए आसान चरण अपनाइए।", pc: "ऐप कैसे चलाएँ", pcs: "चरण देखने के लिए कोई शीर्षक चुनिए।", desc: "भक्ति-स्तुति ऐप में जप, गीता, चाणक्य नीति, इतिहास, मन का भाव और एकादशी स्मरण के आसान चरण, चित्रों के साथ।" },
+  bn: { s: "প্রতিটি ছবির পাশের সহজ ধাপগুলি মেনে চলুন।", pc: "অ্যাপ কীভাবে চালাবেন", pcs: "ধাপ দেখতে একটি শিরোনাম বেছে নিন।", desc: "ভক্তি-স্তুতি অ্যাপে জপ, গীতা, চাণক্য নীতি, ইতিহাস, মনের ভাব আর একাদশী স্মরণের সহজ ধাপ, ছবিসহ।" },
+};
+export const tutT = (lang: Lang): TutText => (SHOW.youtube ? T[lang] : { ...T[lang], ...STEPS[lang] });

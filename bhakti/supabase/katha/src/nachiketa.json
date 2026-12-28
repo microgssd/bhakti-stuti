@@ -1,0 +1,50 @@
+{
+  "slug": "nachiketa",
+  "group": "devotees",
+  "order": 2,
+  "age": 7,
+  "minutes": 7,
+  "title": { "en": "Nachiketa and Yama", "hi": "नचिकेता और यमराज", "bn": "নচিকেতা ও যমরাজ" },
+  "summary": {
+    "en": "A brave boy went to the home of Yama, the Lord of Death, and asked him the biggest question in the world.",
+    "hi": "एक साहसी बालक मृत्यु के देवता यमराज के घर गया और उनसे संसार का सबसे बड़ा प्रश्न पूछा।",
+    "bn": "এক সাহসী ছেলে গেল মৃত্যুর দেবতা যমরাজের বাড়িতে, আর তাঁকে জিজ্ঞেস করল পৃথিবীর সবচেয়ে বড় প্রশ্ন।"
+  },
+  "lesson": {
+    "en": "Never be afraid to ask deep questions. True knowledge is worth more than all the gold in the world.",
+    "hi": "गहरे प्रश्न पूछने से कभी मत डरो। सच्चा ज्ञान संसार के सारे सोने से भी अधिक मूल्यवान है।",
+    "bn": "গভীর প্রশ্ন করতে কখনও ভয় পেও না। সত্যিকারের জ্ঞান পৃথিবীর সব সোনার চেয়েও দামি।"
+  },
+  "pages": [
+    {
+      "en": "Long ago there lived a sage named Vajashravas and his son Nachiketa, a thoughtful boy with bright, curious eyes. One day Vajashravas held a great yajna and promised to give away all his wealth to the priests. But Nachiketa noticed something strange: his father was giving away only old, thin cows that could no longer give milk. \"That is not a real gift,\" Nachiketa thought, troubled.",
+      "hi": "बहुत पहले वाजश्रवा नाम के एक ऋषि और उनका पुत्र नचिकेता रहते थे — चमकती, जिज्ञासु आँखों वाला एक विचारशील बालक। एक दिन वाजश्रवा ने एक बड़ा यज्ञ किया और अपना सारा धन पुरोहितों को दान करने का वचन दिया। पर नचिकेता ने कुछ अजीब देखा: पिता केवल बूढ़ी, दुबली गायें दान कर रहे थे जो अब दूध नहीं देती थीं। \"यह सच्चा दान नहीं है,\" नचिकेता ने चिंतित होकर सोचा।",
+      "bn": "বহুকাল আগে বাজশ্রবা নামে এক ঋষি আর তাঁর ছেলে নচিকেতা থাকতেন — উজ্জ্বল, কৌতূহলী চোখের এক চিন্তাশীল ছেলে। একদিন বাজশ্রবা এক বিরাট যজ্ঞ করলেন, কথা দিলেন সব সম্পদ পুরোহিতদের দান করবেন। কিন্তু নচিকেতা একটা অদ্ভুত জিনিস লক্ষ করল: বাবা দান করছেন শুধু বুড়ো, রোগা গরু, যারা আর দুধ দেয় না। \"এ তো সত্যিকারের দান নয়,\" মনে মনে ভাবল নচিকেতা, চিন্তিত হয়ে।"
+    },
+    {
+      "en": "Nachiketa went to his father. \"Father, you have promised to give away everything. To whom will you give me?\" His father did not answer. Nachiketa asked again, and then a third time. At last Vajashravas, busy and annoyed, snapped, \"I give you to Yama, the Lord of Death!\" He did not really mean it. But Nachiketa believed a promise must be kept, so he set off for the home of Yama.",
+      "hi": "नचिकेता अपने पिता के पास गया। \"पिताजी, आपने सब कुछ दान करने का वचन दिया है। मुझे किसे देंगे?\" पिता ने उत्तर नहीं दिया। नचिकेता ने फिर पूछा, और फिर तीसरी बार। आख़िर व्यस्त और खीझे हुए वाजश्रवा ने झल्लाकर कहा, \"मैं तुम्हें यमराज को देता हूँ!\" उनका सच में ऐसा मतलब नहीं था। पर नचिकेता मानता था कि वचन निभाना चाहिए, इसलिए वह यमराज के घर की ओर चल पड़ा।",
+      "bn": "নচিকেতা বাবার কাছে গেল। \"বাবা, তুমি সবকিছু দান করার কথা দিয়েছ। আমাকে কাকে দেবে?\" বাবা উত্তর দিলেন না। নচিকেতা আবার জিজ্ঞেস করল, তারপর তৃতীয়বার। শেষে ব্যস্ত, বিরক্ত বাজশ্রবা ঝাঁঝিয়ে বললেন, \"তোমাকে যমকে দিলাম!\" আসলে তিনি তা বোঝাতে চাননি। কিন্তু নচিকেতা বিশ্বাস করত প্রতিজ্ঞা রাখতে হয়, তাই সে রওনা দিল যমরাজের বাড়ির দিকে।"
+    },
+    {
+      "en": "When Nachiketa reached Yama's palace, Yama was away. The boy sat patiently at the door. One day passed, then two, then three — and Nachiketa waited without food or water, without complaining. When Yama returned and saw him, he was upset. \"A guest has waited at my door for three days without being looked after! That is not right. Child, I will give you three boons — one for each night.\"",
+      "hi": "जब नचिकेता यमराज के महल पहुँचा, तब यमराज बाहर गए हुए थे। बालक धैर्य से द्वार पर बैठ गया। एक दिन बीता, फिर दो, फिर तीन — और नचिकेता बिना भोजन-पानी, बिना शिकायत किए प्रतीक्षा करता रहा। यमराज लौटे और उसे देखा तो दुखी हुए। \"एक अतिथि तीन दिन तक मेरे द्वार पर बिना सत्कार के बैठा रहा! यह उचित नहीं। बालक, मैं तुम्हें तीन वर दूँगा — हर रात के लिए एक।\"",
+      "bn": "নচিকেতা যখন যমরাজের প্রাসাদে পৌঁছল, যমরাজ তখন বাইরে। ছেলেটি ধৈর্য ধরে দরজায় বসে রইল। একদিন গেল, তারপর দুদিন, তারপর তিনদিন — না খেয়ে, না জল পান করে, কোনো অভিযোগ না করে নচিকেতা অপেক্ষা করল। যমরাজ ফিরে তাকে দেখে দুঃখ পেলেন। \"এক অতিথি তিনদিন আমার দরজায় যত্ন না পেয়ে বসে আছে! এটা ঠিক নয়। বাছা, আমি তোমাকে তিনটি বর দেব — প্রতি রাতের জন্য একটি।\""
+    },
+    {
+      "en": "For his first boon, Nachiketa said, \"Please let my father be calm and happy, and let him welcome me home with love.\" Yama granted it. For his second boon, Nachiketa asked to learn the sacred fire ritual that leads to heaven. Yama taught it so well that he named the fire after the boy — the Nachiketa fire. Then came the third boon. \"Tell me,\" said Nachiketa, \"what happens to us after we die? Is there something in us that never dies?\"",
+      "hi": "पहले वर में नचिकेता ने कहा, \"कृपया मेरे पिता शांत और प्रसन्न हो जाएँ, और प्रेम से घर पर मेरा स्वागत करें।\" यमराज ने यह वर दिया। दूसरे वर में नचिकेता ने स्वर्ग की ओर ले जाने वाली पवित्र अग्नि-विद्या सीखनी चाही। यमराज ने उसे इतनी अच्छी तरह सिखाया कि उस अग्नि का नाम बालक के नाम पर रख दिया — नाचिकेत अग्नि। फिर आया तीसरा वर। \"मुझे बताइए,\" नचिकेता ने कहा, \"मृत्यु के बाद हमारा क्या होता है? क्या हमारे भीतर कुछ ऐसा है जो कभी नहीं मरता?\"",
+      "bn": "প্রথম বরে নচিকেতা বলল, \"দয়া করে আমার বাবা যেন শান্ত আর খুশি থাকেন, আর ভালোবেসে বাড়িতে আমাকে ফিরিয়ে নেন।\" যমরাজ সেই বর দিলেন। দ্বিতীয় বরে নচিকেতা চাইল স্বর্গে নিয়ে যাওয়া পবিত্র অগ্নিবিদ্যা শিখতে। যমরাজ এত ভালো করে শেখালেন যে সেই অগ্নির নামই রাখলেন ছেলেটির নামে — নাচিকেত অগ্নি। তারপর এল তৃতীয় বর। নচিকেতা বলল, \"আমাকে বলুন, মৃত্যুর পর আমাদের কী হয়? আমাদের ভিতরে কি এমন কিছু আছে যা কখনও মরে না?\""
+    },
+    {
+      "en": "Yama was surprised. \"Even the gods are puzzled by that question! Ask for something else. Take gold, horses, elephants, a great kingdom, a long life full of music and fun!\" But Nachiketa shook his head politely. \"All these things fade away one day, Lord. Keep your horses and your gold. I want only the answer to my question.\"",
+      "hi": "यमराज चकित हुए। \"इस प्रश्न पर तो देवता भी उलझ जाते हैं! कुछ और माँग लो। सोना, घोड़े, हाथी, एक बड़ा राज्य, संगीत और आनंद से भरा लंबा जीवन ले लो!\" पर नचिकेता ने विनम्रता से सिर हिलाया। \"प्रभु, ये सब चीज़ें एक दिन मिट जाती हैं। अपने घोड़े और सोना अपने पास रखिए। मुझे बस अपने प्रश्न का उत्तर चाहिए।\"",
+      "bn": "যমরাজ অবাক হলেন। \"এই প্রশ্নে দেবতারাও ধাঁধায় পড়েন! অন্য কিছু চাও। সোনা নাও, ঘোড়া, হাতি, এক বিশাল রাজ্য, গানে আর আনন্দে ভরা দীর্ঘ জীবন নাও!\" কিন্তু নচিকেতা বিনয়ের সঙ্গে মাথা নাড়ল। \"প্রভু, এসব একদিন মিলিয়ে যায়। আপনার ঘোড়া আর সোনা আপনার কাছেই থাক। আমি শুধু আমার প্রশ্নের উত্তর চাই।\""
+    },
+    {
+      "en": "Yama smiled with deep respect. \"You have chosen the best gift of all.\" And he taught Nachiketa the greatest secret: inside every living being is the Atman, the true Self. It is never born and it never dies. Fire cannot burn it, water cannot wet it, and no sword can hurt it. Nachiketa returned home shining with wisdom, and his father welcomed him with joy. Their conversation is written in the Katha Upanishad, which people still read today.",
+      "hi": "यमराज गहरे आदर से मुस्कुराए। \"तुमने सबसे श्रेष्ठ उपहार चुना है।\" और उन्होंने नचिकेता को सबसे बड़ा रहस्य बताया: हर जीव के भीतर आत्मा है, सच्चा स्वरूप। वह न कभी जन्म लेती है, न कभी मरती है। उसे आग जला नहीं सकती, पानी भिगो नहीं सकता, और कोई तलवार उसे चोट नहीं पहुँचा सकती। नचिकेता ज्ञान से दमकता हुआ घर लौटा, और पिता ने आनंद से उसका स्वागत किया। उनका यह संवाद कठ उपनिषद् में लिखा है, जिसे लोग आज भी पढ़ते हैं।",
+      "bn": "যমরাজ গভীর শ্রদ্ধায় হাসলেন। \"তুমি সবচেয়ে শ্রেষ্ঠ উপহারটি বেছে নিয়েছ।\" আর তিনি নচিকেতাকে শেখালেন সবচেয়ে বড় রহস্য: প্রতিটি প্রাণীর ভিতরে আছে আত্মা, সত্যিকারের আমি। তার জন্ম নেই, মৃত্যুও নেই। আগুন তাকে পোড়াতে পারে না, জল ভেজাতে পারে না, কোনো তরবারি তাকে আঘাত করতে পারে না। জ্ঞানে উজ্জ্বল হয়ে নচিকেতা বাড়ি ফিরল, আর বাবা আনন্দে তাকে বরণ করলেন। তাঁদের এই কথোপকথন লেখা আছে কঠ উপনিষদে, যা মানুষ আজও পড়ে।"
+    }
+  ]
+}

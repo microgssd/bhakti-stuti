@@ -1,0 +1,50 @@
+{
+  "slug": "ganesha-race",
+  "group": "ganesha-krishna",
+  "order": 1,
+  "age": 4,
+  "minutes": 5,
+  "title": { "en": "Ganesha's Race Around the World", "hi": "गणेश जी की संसार-परिक्रमा", "bn": "গণেশের পৃথিবী-প্রদক্ষিণ" },
+  "summary": {
+    "en": "Narada brought a magical golden mango, and Shiva and Parvati set a race: whoever goes round the world three times first will win it.",
+    "hi": "नारद एक जादुई सुनहरा आम लाए, और शिव-पार्वती ने एक दौड़ रखी: जो सबसे पहले तीन बार संसार की परिक्रमा करेगा, आम उसका।",
+    "bn": "নারদ নিয়ে এলেন এক জাদুর সোনালি আম, আর শিব-পার্বতী ঠিক করলেন এক দৌড়: যে আগে তিনবার পৃথিবী ঘুরে আসবে, আমটা তার।"
+  },
+  "lesson": {
+    "en": "Our parents are our whole world. And sometimes thinking cleverly is even better than running fast.",
+    "hi": "माता-पिता ही हमारा पूरा संसार हैं। और कभी-कभी चतुराई से सोचना तेज़ दौड़ने से भी अच्छा होता है।",
+    "bn": "মা-বাবাই আমাদের গোটা পৃথিবী। আর কখনও কখনও বুদ্ধি খাটিয়ে ভাবা জোরে দৌড়ানোর চেয়েও ভালো।"
+  },
+  "pages": [
+    {
+      "en": "One sunny day on Mount Kailash, the sage Narada arrived, playing his veena and carrying something that glowed. \"Look!\" he said, holding it up. \"A golden mango of wisdom, a gift from the gods for Lord Shiva and Mother Parvati!\" Their two sons came running — Ganesha with his round tummy and big ears, and Kartikeya, the swift young warrior. \"May I have it?\" they both asked at once.",
+      "hi": "कैलाश पर्वत पर एक धूप भरे दिन नारद मुनि वीणा बजाते हुए आए, हाथ में कुछ चमकता हुआ लिए। \"देखिए!\" उन्होंने उसे ऊँचा उठाकर कहा। \"ज्ञान का सुनहरा आम, भगवान शिव और माँ पार्वती के लिए देवताओं का उपहार!\" उनके दोनों पुत्र दौड़ते आए — गोल पेट और बड़े कानों वाले गणेश, और तेज़ युवा योद्धा कार्तिकेय। \"क्या यह मुझे मिल सकता है?\" दोनों ने एक साथ पूछा।",
+      "bn": "কৈলাস পর্বতে এক রোদেলা দিনে বীণা বাজাতে বাজাতে এলেন নারদ মুনি, হাতে একটা ঝলমলে কিছু। \"দেখুন!\" তুলে ধরে বললেন তিনি। \"জ্ঞানের সোনালি আম, শিব আর মা পার্বতীর জন্য দেবতাদের উপহার!\" ছুটে এল তাঁদের দুই ছেলে — গোলগাল পেট আর বড় বড় কানের গণেশ, আর চটপটে তরুণ যোদ্ধা কার্তিক। \"আমি পেতে পারি?\" দুজনে একসঙ্গে জিজ্ঞেস করল।"
+    },
+    {
+      "en": "There was only one mango. Mother Parvati smiled. \"Let us have a race,\" she said. \"Whoever goes around the whole world three times and comes back first will get the mango.\" Kartikeya's eyes lit up. He had a beautiful, fast peacock to ride. Ganesha looked at his little mouse, Mooshak, who was sitting on his foot nibbling a sweet. Hmm.",
+      "hi": "आम तो एक ही था। माँ पार्वती मुस्कुराईं। \"चलो, एक दौड़ हो जाए,\" उन्होंने कहा। \"जो पूरे संसार की तीन बार परिक्रमा करके सबसे पहले लौटेगा, आम उसी को मिलेगा।\" कार्तिकेय की आँखें चमक उठीं। उनके पास सवारी के लिए एक सुंदर, तेज़ मोर था। गणेश ने अपने नन्हे मूषक की ओर देखा, जो उनके पैर पर बैठा मिठाई कुतर रहा था। हम्म।",
+      "bn": "আম তো একটাই। মা পার্বতী হাসলেন। বললেন, \"চলো, একটা দৌড় হোক। যে গোটা পৃথিবী তিনবার ঘুরে সবার আগে ফিরবে, আমটা সে-ই পাবে।\" কার্তিকের চোখ চকচক করে উঠল। তার চড়ার জন্য আছে এক সুন্দর, দ্রুতগামী ময়ূর। গণেশ তাকালেন নিজের ছোট্ট ইঁদুর মূষিকের দিকে, যে তাঁর পায়ের উপর বসে মিষ্টি খুঁটে খাচ্ছে। হুম।"
+    },
+    {
+      "en": "\"Ready, steady, go!\" Whoosh! Kartikeya leapt onto his peacock and flew off into the sky, over mountains and oceans, forests and deserts. \"I will win for sure!\" he called down, his voice getting smaller and smaller as he disappeared over the clouds.",
+      "hi": "\"एक, दो, तीन — चलो!\" सर्र! कार्तिकेय अपने मोर पर उछलकर बैठे और आकाश में उड़ चले — पहाड़ों और समुद्रों, जंगलों और रेगिस्तानों के ऊपर से। \"मैं तो ज़रूर जीतूँगा!\" उन्होंने नीचे पुकारा, और बादलों के पार ओझल होते-होते उनकी आवाज़ छोटी होती गई।",
+      "bn": "\"এক, দুই, তিন — চলো!\" সাঁই! কার্তিক লাফিয়ে ময়ূরের পিঠে উঠে আকাশে উড়ে গেলেন — পাহাড়-সমুদ্র, বন-মরুভূমির উপর দিয়ে। \"আমিই জিতব!\" নিচে চেঁচিয়ে বললেন তিনি, আর মেঘের ওপারে মিলিয়ে যেতে যেতে তাঁর গলা ক্রমশ ছোট হয়ে এল।"
+    },
+    {
+      "en": "Ganesha did not run anywhere. He sat down, closed his eyes and thought. \"The world is so big, and my mouse is so small,\" he said to himself. \"But what is the world, really? Where did everything come from? Who is the whole universe to me?\" Then he opened his eyes and smiled a big, happy smile. He knew exactly what to do.",
+      "hi": "गणेश कहीं नहीं दौड़े। वे बैठ गए, आँखें बंद कीं और सोचने लगे। \"संसार इतना बड़ा है, और मेरा मूषक इतना छोटा,\" उन्होंने मन में कहा। \"पर असल में संसार है क्या? सब कुछ आया कहाँ से? मेरे लिए पूरा ब्रह्मांड कौन है?\" फिर उन्होंने आँखें खोलीं और बड़ी, प्रसन्न मुस्कान मुस्कुराए। उन्हें ठीक पता था कि क्या करना है।",
+      "bn": "গণেশ কোথাও দৌড়লেন না। তিনি বসে পড়ে চোখ বুজে ভাবতে লাগলেন। মনে মনে বললেন, \"পৃথিবী এত বড়, আর আমার ইঁদুর এত ছোট। কিন্তু আসলে পৃথিবী কী? সবকিছু এল কোথা থেকে? আমার কাছে গোটা ব্রহ্মাণ্ড কে?\" তারপর চোখ খুলে তিনি এক গাল খুশির হাসি হাসলেন। কী করতে হবে, তিনি ঠিক বুঝে গেছেন।"
+    },
+    {
+      "en": "Ganesha asked his parents to sit together. Then, with his little mouse trotting beside him, he walked slowly around Shiva and Parvati — once, twice, three times — and bowed down at their feet. \"Mother, Father,\" he said, \"you are my whole world. Going around you is going around everything.\" Shiva and Parvati looked at each other and laughed with joy.",
+      "hi": "गणेश ने माता-पिता से साथ बैठने को कहा। फिर अपने नन्हे मूषक को साथ लिए वे धीरे-धीरे शिव और पार्वती की परिक्रमा करने लगे — एक बार, दो बार, तीन बार — और उनके चरणों में प्रणाम किया। \"माँ, पिताजी,\" उन्होंने कहा, \"आप ही मेरा पूरा संसार हैं। आपकी परिक्रमा करना ही सब कुछ की परिक्रमा करना है।\" शिव और पार्वती ने एक-दूसरे को देखा और आनंद से हँस पड़े।",
+      "bn": "গণেশ মা-বাবাকে একসঙ্গে বসতে বললেন। তারপর ছোট্ট ইঁদুরকে পাশে নিয়ে ধীরে ধীরে শিব আর পার্বতীকে প্রদক্ষিণ করলেন — একবার, দুবার, তিনবার — আর তাঁদের পায়ে প্রণাম করলেন। বললেন, \"মা, বাবা, তোমরাই আমার গোটা পৃথিবী। তোমাদের প্রদক্ষিণ করা মানেই সবকিছু প্রদক্ষিণ করা।\" শিব আর পার্বতী একে অপরের দিকে তাকিয়ে আনন্দে হেসে উঠলেন।"
+    },
+    {
+      "en": "Ganesha got the golden mango. When Kartikeya came back, tired and dusty, he was a little upset and went away to the Palani hills in the south. But Shiva and Parvati went to him there and hugged him. \"You are our fruit of wisdom yourself, dear child!\" they said. That is why the hill is called Palani — 'pazham nee', you are the fruit. And both brothers learned that love and wisdom matter more than winning.",
+      "hi": "सुनहरा आम गणेश को मिला। जब कार्तिकेय थके और धूल से भरे लौटे, तो वे थोड़े रूठ गए और दक्षिण की पलनी पहाड़ियों पर चले गए। पर शिव और पार्वती वहाँ जाकर उनसे गले मिले। \"प्यारे बच्चे, तुम तो स्वयं हमारा ज्ञान-फल हो!\" उन्होंने कहा। इसीलिए उस पहाड़ी का नाम पलनी है — 'पऴम् नी', तुम ही फल हो। और दोनों भाइयों ने सीखा कि जीतने से अधिक महत्त्व प्रेम और ज्ञान का है।",
+      "bn": "সোনালি আম পেলেন গণেশ। কার্তিক যখন ক্লান্ত, ধুলোমাখা হয়ে ফিরলেন, একটু অভিমান করে চলে গেলেন দক্ষিণের পালানি পাহাড়ে। কিন্তু শিব আর পার্বতী সেখানে গিয়ে তাঁকে জড়িয়ে ধরলেন। বললেন, \"সোনা, তুমি নিজেই তো আমাদের জ্ঞানের ফল!\" সেই জন্যই পাহাড়টির নাম পালানি — 'পঝম্ নী', তুমিই ফল। আর দুই ভাই শিখল, জেতার চেয়ে ভালোবাসা আর জ্ঞানের দাম অনেক বেশি।"
+    }
+  ]
+}

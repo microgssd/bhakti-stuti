@@ -1,0 +1,2590 @@
+{
+ "puranas": [
+  {
+   "id": "brahma",
+   "n": 1,
+   "tags": [
+    "vishnu",
+    "sun"
+   ],
+   "verses": 10000,
+   "stories": [
+    "kapota"
+   ],
+   "older": [
+    "jagannath"
+   ],
+   "events": [
+    {
+     "at": {
+      "en": "First part",
+      "hi": "पूर्व भाग",
+      "bn": "প্রথম ভাগ"
+     },
+     "t": {
+      "en": "How the world begins, and the first king Prithu",
+      "hi": "सृष्टि का आरंभ और पहले राजा पृथु",
+      "bn": "সৃষ্টির শুরু আর প্রথম রাজা পৃথু"
+     }
+    },
+    {
+     "at": {
+      "en": "Konark",
+      "hi": "कोणार्क",
+      "bn": "কোণার্ক"
+     },
+     "t": {
+      "en": "Why the Sun is worshipped, and his many names",
+      "hi": "सूर्य की पूजा क्यों होती है, और उनके अनेक नाम",
+      "bn": "সূর্যের পুজো কেন হয়, আর তাঁর নানা নাম"
+     }
+    },
+    {
+     "at": {
+      "en": "Puri",
+      "hi": "पुरी",
+      "bn": "পুরী"
+     },
+     "t": {
+      "en": "King Indradyumna and the image of Jagannath",
+      "hi": "राजा इंद्रद्युम्न और जगन्नाथ की मूर्ति",
+      "bn": "রাজা ইন্দ্রদ্যুম্ন আর জগন্নাথের মূর্তি"
+     }
+    },
+    {
+     "at": {
+      "en": "Gautami Mahatmya",
+      "hi": "गौतमी माहात्म्य",
+      "bn": "গৌতমী মাহাত্ম্য"
+     },
+     "t": {
+      "en": "The holy places of the Godavari, one story for each",
+      "hi": "गोदावरी के तीर्थ, हर एक की एक कथा",
+      "bn": "গোদাবরীর তীর্থগুলি, প্রত্যেকটির একটি কাহিনি"
+     }
+    },
+    {
+     "at": {
+      "en": "Krishna",
+      "hi": "कृष्ण कथा",
+      "bn": "কৃষ্ণকথা"
+     },
+     "t": {
+      "en": "The childhood and deeds of Krishna",
+      "hi": "कृष्ण का बचपन और उनकी लीलाएँ",
+      "bn": "কৃষ্ণের ছেলেবেলা আর লীলা"
+     }
+    },
+    {
+     "at": {
+      "en": "Last part",
+      "hi": "अंतिम भाग",
+      "bn": "শেষ ভাগ"
+     },
+     "t": {
+      "en": "Time, right living and yoga",
+      "hi": "काल, सदाचार और योग",
+      "bn": "কাল, সদাচার আর যোগ"
+     }
+    }
+   ],
+   "name": {
+    "en": "Brahma Purana",
+    "hi": "ब्रह्म पुराण",
+    "bn": "ব্রহ্ম পুরাণ"
+   },
+   "short": {
+    "en": "Rivers and holy places, and how to welcome a guest",
+    "hi": "नदियाँ और तीर्थ, और अतिथि का स्वागत",
+    "bn": "নদী আর তীর্থ, আর অতিথিকে বরণ করা"
+   },
+   "intro": {
+    "en": "It is often named first in the list, so people call it the Adi Purana, the first one. Brahma himself tells it. It begins with creation and the first kings, and then it travels: to Puri, where Jagannath lives, to the Sun temple of Konark, and along the Godavari, where almost every bend of the river has a story of its own.",
+    "hi": "सूची में यह अक्सर पहले आता है, इसलिए इसे आदि पुराण भी कहते हैं। इसे स्वयं ब्रह्मा सुनाते हैं। यह सृष्टि और पहले राजाओं से शुरू होता है, और फिर यात्रा पर निकलता है: पुरी, जहाँ जगन्नाथ रहते हैं, कोणार्क का सूर्य मंदिर, और गोदावरी के किनारे, जहाँ नदी के लगभग हर मोड़ की अपनी एक कथा है।",
+    "bn": "তালিকায় প্রায়ই এর নাম প্রথমে আসে, তাই একে আদি পুরাণও বলে। স্বয়ং ব্রহ্মা এটি শোনান। শুরু সৃষ্টি আর প্রথম রাজাদের দিয়ে, তারপর এ বেরিয়ে পড়ে ভ্রমণে: পুরী, যেখানে জগন্নাথ থাকেন, কোণার্কের সূর্যমন্দির, আর গোদাবরীর তীর, যেখানে নদীর প্রায় প্রতিটি বাঁকের নিজের একটা গল্প আছে।"
+   }
+  },
+  {
+   "id": "padma",
+   "n": 2,
+   "tags": [
+    "vishnu"
+   ],
+   "verses": 55000,
+   "stories": [
+    "narottama"
+   ],
+   "older": [
+    "jaya-vijaya",
+    "shakuntala"
+   ],
+   "events": [
+    {
+     "at": {
+      "en": "Srishti Khanda",
+      "hi": "सृष्टि खंड",
+      "bn": "সৃষ্টি খণ্ড"
+     },
+     "t": {
+      "en": "Creation, and Brahma's sacrifice at Pushkar",
+      "hi": "सृष्टि, और पुष्कर में ब्रह्मा का यज्ञ",
+      "bn": "সৃষ্টি, আর পুষ্করে ব্রহ্মার যজ্ঞ"
+     }
+    },
+    {
+     "at": {
+      "en": "Srishti Khanda",
+      "hi": "सृष्टि खंड",
+      "bn": "সৃষ্টি খণ্ড"
+     },
+     "t": {
+      "en": "Narottama, Muka and the honest merchant Tuladhara",
+      "hi": "नरोत्तम, मूक और सच्चा व्यापारी तुलाधार",
+      "bn": "নরোত্তম, মূক আর সৎ ব্যবসায়ী তুলাধার"
+     }
+    },
+    {
+     "at": {
+      "en": "Bhumi Khanda",
+      "hi": "भूमि खंड",
+      "bn": "ভূমি খণ্ড"
+     },
+     "t": {
+      "en": "King Prithu, and parents and teachers as holy places",
+      "hi": "राजा पृथु, और माता-पिता व गुरु तीर्थ के रूप में",
+      "bn": "রাজা পৃথু, আর তীর্থরূপে মা-বাবা ও গুরু"
+     }
+    },
+    {
+     "at": {
+      "en": "Svarga Khanda",
+      "hi": "स्वर्ग खंड",
+      "bn": "স্বর্গ খণ্ড"
+     },
+     "t": {
+      "en": "Shakuntala, and journeys to the holy rivers",
+      "hi": "शकुंतला, और पवित्र नदियों की यात्राएँ",
+      "bn": "শকুন্তলা, আর পবিত্র নদীতে যাত্রা"
+     }
+    },
+    {
+     "at": {
+      "en": "Patala Khanda",
+      "hi": "पाताल खंड",
+      "bn": "পাতাল খণ্ড"
+     },
+     "t": {
+      "en": "Rama's horse sacrifice, and Krishna in Vrindavan",
+      "hi": "राम का अश्वमेध यज्ञ, और वृंदावन में कृष्ण",
+      "bn": "রামের অশ্বমেধ যজ্ঞ, আর বৃন্দাবনে কৃষ্ণ"
+     }
+    },
+    {
+     "at": {
+      "en": "Uttara Khanda",
+      "hi": "उत्तर खंड",
+      "bn": "উত্তর খণ্ড"
+     },
+     "t": {
+      "en": "The Ekadashis, Tulsi, and the glory of the Gita",
+      "hi": "एकादशियाँ, तुलसी, और गीता का माहात्म्य",
+      "bn": "একাদশীগুলি, তুলসী, আর গীতার মাহাত্ম্য"
+     }
+    }
+   ],
+   "name": {
+    "en": "Padma Purana",
+    "hi": "पद्म पुराण",
+    "bn": "পদ্ম পুরাণ"
+   },
+   "short": {
+    "en": "Serving your parents is a holy place too",
+    "hi": "माता-पिता की सेवा भी तीर्थ है",
+    "bn": "মা-বাবার সেবাও এক তীর্থ"
+   },
+   "intro": {
+    "en": "It is named after the lotus from which the world unfolds. It is one of the longest Puranas, and it feels like a big family book: how to visit holy places, why Tulsi is loved, what each Ekadashi means, and again and again, how to treat the people at home.",
+    "hi": "इसका नाम उस कमल पर है जिससे सृष्टि खिलती है। यह सबसे बड़े पुराणों में है, और परिवार की किसी बड़ी पोथी जैसा लगता है: तीर्थ कैसे करें, तुलसी इतनी प्रिय क्यों हैं, हर एकादशी का क्या अर्थ है, और बार-बार यह कि घर के लोगों से कैसा व्यवहार करें।",
+    "bn": "এর নাম সেই পদ্মের নামে, যা থেকে সৃষ্টি ফুটে ওঠে। সবচেয়ে বড় পুরাণগুলির একটি, আর পড়তে লাগে বড় একটা পারিবারিক পুঁথির মতো: তীর্থে কেমন করে যেতে হয়, তুলসী এত প্রিয় কেন, প্রতিটি একাদশীর অর্থ কী, আর বারবার এই কথা, ঘরের মানুষদের সঙ্গে কেমন ব্যবহার করতে হয়।"
+   }
+  },
+  {
+   "id": "vishnu",
+   "n": 3,
+   "tags": [
+    "vishnu"
+   ],
+   "verses": 23000,
+   "stories": [
+    "saubhari",
+    "khandikya"
+   ],
+   "older": [
+    "dhruva",
+    "prithu",
+    "samudra-manthan",
+    "jada-bharata"
+   ],
+   "events": [
+    {
+     "at": {
+      "en": "Book 1",
+      "hi": "अंश 1",
+      "bn": "অংশ ১"
+     },
+     "t": {
+      "en": "Creation, the churning of the ocean, Dhruva, Prithu and Prahlada",
+      "hi": "सृष्टि, समुद्र मंथन, ध्रुव, पृथु और प्रह्लाद",
+      "bn": "সৃষ্টি, সমুদ্রমন্থন, ধ্রুব, পৃথু আর প্রহ্লাদ"
+     }
+    },
+    {
+     "at": {
+      "en": "Book 2",
+      "hi": "अंश 2",
+      "bn": "অংশ ২"
+     },
+     "t": {
+      "en": "The map of the worlds, and Jada Bharata's talk with the king",
+      "hi": "लोकों का वर्णन, और जड़ भरत का राजा से संवाद",
+      "bn": "লোকগুলির বর্ণনা, আর রাজার সঙ্গে জড় ভরতের কথা"
+     }
+    },
+    {
+     "at": {
+      "en": "Book 3",
+      "hi": "अंश 3",
+      "bn": "অংশ ৩"
+     },
+     "t": {
+      "en": "How Vyasa divided the Veda, and duties at each stage of life",
+      "hi": "व्यास ने वेद का विभाग कैसे किया, और जीवन के हर चरण के कर्तव्य",
+      "bn": "ব্যাস কেমন করে বেদ ভাগ করলেন, আর জীবনের প্রতিটি পর্বের কর্তব্য"
+     }
+    },
+    {
+     "at": {
+      "en": "Book 4",
+      "hi": "अंश 4",
+      "bn": "অংশ ৪"
+     },
+     "t": {
+      "en": "The royal families of the Sun and the Moon, and Saubhari",
+      "hi": "सूर्यवंश और चंद्रवंश, और सौभरि",
+      "bn": "সূর্যবংশ ও চন্দ্রবংশ, আর সৌভরি"
+     }
+    },
+    {
+     "at": {
+      "en": "Book 5",
+      "hi": "अंश 5",
+      "bn": "অংশ ৫"
+     },
+     "t": {
+      "en": "The whole life of Krishna",
+      "hi": "कृष्ण का पूरा जीवन",
+      "bn": "কৃষ্ণের সমগ্র জীবন"
+     }
+    },
+    {
+     "at": {
+      "en": "Book 6",
+      "hi": "अंश 6",
+      "bn": "অংশ ৬"
+     },
+     "t": {
+      "en": "The Kali age, Khandikya and Keshidhvaja, and the end of a world",
+      "hi": "कलियुग, खांडिक्य और केशिध्वज, और प्रलय",
+      "bn": "কলিযুগ, খাণ্ডিক্য আর কেশিধ্বজ, আর প্রলয়"
+     }
+    }
+   ],
+   "name": {
+    "en": "Vishnu Purana",
+    "hi": "विष्णु पुराण",
+    "bn": "বিষ্ণু পুরাণ"
+   },
+   "short": {
+    "en": "Steady devotion, and wisdom above a throne",
+    "hi": "अटल भक्ति, और सिंहासन से बड़ा ज्ञान",
+    "bn": "অটল ভক্তি, আর সিংহাসনের চেয়ে বড় জ্ঞান"
+   },
+   "intro": {
+    "en": "The sage Parashara tells it to his pupil Maitreya, one clear question after another. It is one of the best ordered Puranas, in six books. It goes from the first moment of creation through the great royal families to Krishna, and ends with what every person can do in a difficult age: remember, be kind, and look within.",
+    "hi": "इसे पराशर मुनि अपने शिष्य मैत्रेय को सुनाते हैं, एक के बाद एक साफ़ प्रश्न पर। छह अंशों वाला यह सबसे सुव्यवस्थित पुराणों में है। सृष्टि के पहले पल से बड़े राजवंशों से होता हुआ यह कृष्ण तक जाता है, और अंत में बताता है कि कठिन युग में हर आदमी क्या कर सकता है: स्मरण, दया, और भीतर देखना।",
+    "bn": "পরাশর মুনি এটি শোনান তাঁর শিষ্য মৈত্রেয়কে, একের পর এক পরিষ্কার প্রশ্নের উত্তরে। ছয় অংশের এই পুরাণ সবচেয়ে গোছানোগুলির একটি। সৃষ্টির প্রথম মুহূর্ত থেকে বড় বড় রাজবংশ পেরিয়ে এ পৌঁছয় কৃষ্ণে, আর শেষে বলে, কঠিন যুগে প্রত্যেক মানুষ কী করতে পারে: স্মরণ, দয়া, আর নিজের ভেতরে তাকানো।"
+   }
+  },
+  {
+   "id": "shiva",
+   "n": 4,
+   "tags": [
+    "shiva",
+    "devi"
+   ],
+   "verses": 24000,
+   "stories": [
+    "daksha-yajna",
+    "shivaratri-hunter"
+   ],
+   "older": [
+    "pillar-of-light",
+    "parvati-tapasya",
+    "kartikeya",
+    "ganesha-head",
+    "ardhanarishvara",
+    "nandi",
+    "arjuna-kirata"
+   ],
+   "events": [
+    {
+     "at": {
+      "en": "Vidyeshvara Samhita",
+      "hi": "विद्येश्वर संहिता",
+      "bn": "বিদ্যেশ্বর সংহিতা"
+     },
+     "t": {
+      "en": "The pillar of light, and how to worship simply",
+      "hi": "प्रकाश-स्तंभ, और पूजा की सरल विधि",
+      "bn": "আলোর স্তম্ভ, আর পুজোর সহজ রীতি"
+     }
+    },
+    {
+     "at": {
+      "en": "Rudra Samhita",
+      "hi": "रुद्र संहिता",
+      "bn": "রুদ্র সংহিতা"
+     },
+     "t": {
+      "en": "Sati and Daksha's sacrifice",
+      "hi": "सती और दक्ष का यज्ञ",
+      "bn": "সতী আর দক্ষের যজ্ঞ"
+     }
+    },
+    {
+     "at": {
+      "en": "Rudra Samhita",
+      "hi": "रुद्र संहिता",
+      "bn": "রুদ্র সংহিতা"
+     },
+     "t": {
+      "en": "Parvati's long prayer and the wedding; Kartikeya and Ganesha",
+      "hi": "पार्वती का तप और विवाह; कार्तिकेय और गणेश",
+      "bn": "পার্বতীর তপস্যা আর বিয়ে; কার্তিক আর গণেশ"
+     }
+    },
+    {
+     "at": {
+      "en": "Shatarudra Samhita",
+      "hi": "शतरुद्र संहिता",
+      "bn": "শতরুদ্র সংহিতা"
+     },
+     "t": {
+      "en": "The many forms of Shiva, from Ardhanarishvara to the hunter who met Arjuna",
+      "hi": "शिव के अनेक रूप, अर्धनारीश्वर से उस किरात तक जो अर्जुन से मिले",
+      "bn": "শিবের নানা রূপ, অর্ধনারীশ্বর থেকে সেই কিরাত পর্যন্ত, যিনি অর্জুনের সামনে এলেন"
+     }
+    },
+    {
+     "at": {
+      "en": "Kotirudra Samhita",
+      "hi": "कोटिरुद्र संहिता",
+      "bn": "কোটিরুদ্র সংহিতা"
+     },
+     "t": {
+      "en": "The twelve Jyotirlingas, and the hunter on Shivaratri",
+      "hi": "बारह ज्योतिर्लिंग, और शिवरात्रि का शिकारी",
+      "bn": "বারো জ্যোতির্লিঙ্গ, আর শিবরাত্রির শিকারি"
+     }
+    },
+    {
+     "at": {
+      "en": "Later books",
+      "hi": "बाद की संहिताएँ",
+      "bn": "পরের সংহিতাগুলি"
+     },
+     "t": {
+      "en": "The Goddess Uma, the meaning of Om, and the way of yoga",
+      "hi": "देवी उमा, ॐ का अर्थ, और योग का मार्ग",
+      "bn": "দেবী উমা, ওঁ-এর অর্থ, আর যোগের পথ"
+     }
+    }
+   ],
+   "name": {
+    "en": "Shiva Purana",
+    "hi": "शिव पुराण",
+    "bn": "শিব পুরাণ"
+   },
+   "short": {
+    "en": "Pride falls, and mercy answers",
+    "hi": "घमंड गिरता है, और करुणा उत्तर देती है",
+    "bn": "অহংকার ভাঙে, আর করুণা উত্তর দেয়"
+   },
+   "intro": {
+    "en": "Here Shiva is the great yogi and also a husband and father. The Purana tells of Sati and Parvati, of their sons Kartikeya and Ganesha, and of the twelve Jyotirlingas. Its Shiva is easily pleased. A little water, a leaf and an honest heart are enough for him.",
+    "hi": "यहाँ शिव महायोगी हैं, और पति और पिता भी। यह पुराण सती और पार्वती की कथा कहता है, उनके पुत्र कार्तिकेय और गणेश की, और बारह ज्योतिर्लिंगों की। इसके शिव जल्दी प्रसन्न हो जाते हैं। थोड़ा जल, एक पत्ता और सच्चा मन उनके लिए काफ़ी है।",
+    "bn": "এখানে শিব মহাযোগী, আবার স্বামী আর বাবাও। এই পুরাণে আছে সতী আর পার্বতীর কথা, তাঁদের ছেলে কার্তিক আর গণেশের কথা, আর বারোটি জ্যোতির্লিঙ্গের কথা। এর শিব সহজেই খুশি হন। একটু জল, একটা পাতা আর সৎ মনই তাঁর পক্ষে যথেষ্ট।"
+   }
+  },
+  {
+   "id": "bhagavata",
+   "n": 5,
+   "tags": [
+    "vishnu"
+   ],
+   "verses": 18000,
+   "stories": [
+    "chitraketu",
+    "ajamila",
+    "jada-bharata",
+    "rantideva"
+   ],
+   "older": [
+    "prahlad-narasimha",
+    "dhruva",
+    "gajendra",
+    "bali-vamana",
+    "matsya",
+    "krishna-birth",
+    "govardhan",
+    "krishna-kaliya",
+    "sudama",
+    "ambarisha"
+   ],
+   "events": [
+    {
+     "at": {
+      "en": "Books 1 and 2",
+      "hi": "स्कंध 1 और 2",
+      "bn": "স্কন্ধ ১ ও ২"
+     },
+     "t": {
+      "en": "Parikshit's question, and Shukadeva's answer begins",
+      "hi": "परीक्षित का प्रश्न, और शुकदेव का उत्तर आरंभ",
+      "bn": "পরীক্ষিতের প্রশ্ন, আর শুকদেবের উত্তরের শুরু"
+     }
+    },
+    {
+     "at": {
+      "en": "Books 3 to 5",
+      "hi": "स्कंध 3 से 5",
+      "bn": "স্কন্ধ ৩ থেকে ৫"
+     },
+     "t": {
+      "en": "Varaha, Kapila's teaching to his mother, Dhruva, Prithu and Jada Bharata",
+      "hi": "वराह, माता को कपिल का उपदेश, ध्रुव, पृथु और जड़ भरत",
+      "bn": "বরাহ, মাকে কপিলের উপদেশ, ধ্রুব, পৃথু আর জড় ভরত"
+     }
+    },
+    {
+     "at": {
+      "en": "Book 6",
+      "hi": "स्कंध 6",
+      "bn": "স্কন্ধ ৬"
+     },
+     "t": {
+      "en": "Ajamila, Dadhichi and King Chitraketu",
+      "hi": "अजामिल, दधीचि और राजा चित्रकेतु",
+      "bn": "অজামিল, দধীচি আর রাজা চিত্রকেতু"
+     }
+    },
+    {
+     "at": {
+      "en": "Books 7 and 8",
+      "hi": "स्कंध 7 और 8",
+      "bn": "স্কন্ধ ৭ ও ৮"
+     },
+     "t": {
+      "en": "Prahlada and Narasimha, Gajendra, the churning, Vamana and Matsya",
+      "hi": "प्रह्लाद और नृसिंह, गजेंद्र, समुद्र मंथन, वामन और मत्स्य",
+      "bn": "প্রহ্লাদ আর নৃসিংহ, গজেন্দ্র, সমুদ্রমন্থন, বামন আর মৎস্য"
+     }
+    },
+    {
+     "at": {
+      "en": "Book 9",
+      "hi": "स्कंध 9",
+      "bn": "স্কন্ধ ৯"
+     },
+     "t": {
+      "en": "Ambarisha, Rama and Rantideva",
+      "hi": "अंबरीष, राम और रंतिदेव",
+      "bn": "অম্বরীষ, রাম আর রন্তিদেব"
+     }
+    },
+    {
+     "at": {
+      "en": "Book 10",
+      "hi": "स्कंध 10",
+      "bn": "স্কন্ধ ১০"
+     },
+     "t": {
+      "en": "The life of Krishna, from the prison in Mathura to Dwaraka",
+      "hi": "कृष्ण का जीवन, मथुरा के कारागार से द्वारका तक",
+      "bn": "কৃষ্ণের জীবন, মথুরার কারাগার থেকে দ্বারকা পর্যন্ত"
+     }
+    },
+    {
+     "at": {
+      "en": "Books 11 and 12",
+      "hi": "स्कंध 11 और 12",
+      "bn": "স্কন্ধ ১১ ও ১২"
+     },
+     "t": {
+      "en": "Krishna's last teaching to Uddhava, and Parikshit's peaceful end",
+      "hi": "उद्धव को कृष्ण का अंतिम उपदेश, और परीक्षित की शांत विदाई",
+      "bn": "উদ্ধবকে কৃষ্ণের শেষ উপদেশ, আর পরীক্ষিতের শান্ত বিদায়"
+     }
+    }
+   ],
+   "name": {
+    "en": "Bhagavata Purana",
+    "hi": "श्रीमद्भागवत पुराण",
+    "bn": "শ্রীমদ্ভাগবত পুরাণ"
+   },
+   "short": {
+    "en": "Love for God, and letting go",
+    "hi": "भगवान से प्रेम, और छोड़ना सीखना",
+    "bn": "ভগবানকে ভালোবাসা, আর ছাড়তে শেখা"
+   },
+   "intro": {
+    "en": "King Parikshit learns that he has only seven days to live. He does not run away. He sits down by the Ganga and asks what a person should do who is going to die, and that is every one of us. Shukadeva answers him for seven days. The answer is the Bhagavata, and at its heart is Krishna.",
+    "hi": "राजा परीक्षित को पता चलता है कि उनके जीवन के केवल सात दिन बचे हैं। वे भागते नहीं। वे गंगा के किनारे बैठकर पूछते हैं कि जिसे मरना है, उसे क्या करना चाहिए, और मरना तो हम सबको है। शुकदेव सात दिन तक उत्तर देते हैं। वह उत्तर ही भागवत है, और उसके हृदय में कृष्ण हैं।",
+    "bn": "রাজা পরীক্ষিৎ জানতে পারেন, তাঁর আয়ু আর মাত্র সাত দিন। তিনি পালান না। গঙ্গার ধারে বসে জিজ্ঞেস করেন, যাকে মরতে হবে, তার কী করা উচিত, আর মরতে তো আমাদের সবাইকেই হবে। শুকদেব সাত দিন ধরে উত্তর দেন। সেই উত্তরই ভাগবত, আর তার হৃদয়ে আছেন কৃষ্ণ।"
+   }
+  },
+  {
+   "id": "narada",
+   "n": 6,
+   "tags": [
+    "vishnu"
+   ],
+   "verses": 25000,
+   "stories": [
+    "uttanka-robber"
+   ],
+   "older": [
+    "ganga-descends"
+   ],
+   "events": [
+    {
+     "at": {
+      "en": "First part",
+      "hi": "पूर्व भाग",
+      "bn": "পূর্ব ভাগ"
+     },
+     "t": {
+      "en": "Markandeya's vision, and how the Ganga came down",
+      "hi": "मार्कंडेय का दर्शन, और गंगा का अवतरण",
+      "bn": "মার্কণ্ডেয়ের দর্শন, আর গঙ্গার অবতরণ"
+     }
+    },
+    {
+     "at": {
+      "en": "First part",
+      "hi": "पूर्व भाग",
+      "bn": "পূর্ব ভাগ"
+     },
+     "t": {
+      "en": "Uttanka and the robber Gulika",
+      "hi": "उत्तंक और लुटेरा गुलिक",
+      "bn": "উত্তঙ্ক আর ডাকাত গুলিক"
+     }
+    },
+    {
+     "at": {
+      "en": "First part",
+      "hi": "पूर्व भाग",
+      "bn": "পূর্ব ভাগ"
+     },
+     "t": {
+      "en": "The Vedangas: sounds, grammar, metre and the stars",
+      "hi": "वेदांग: ध्वनि, व्याकरण, छंद और ज्योतिष",
+      "bn": "বেদাঙ্গ: ধ্বনি, ব্যাকরণ, ছন্দ আর জ্যোতিষ"
+     }
+    },
+    {
+     "at": {
+      "en": "First part",
+      "hi": "पूर्व भाग",
+      "bn": "পূর্ব ভাগ"
+     },
+     "t": {
+      "en": "A summary of all eighteen Puranas",
+      "hi": "अठारहों पुराणों की विषय-सूची",
+      "bn": "আঠারোটি পুরাণের সূচি"
+     }
+    },
+    {
+     "at": {
+      "en": "Second part",
+      "hi": "उत्तर भाग",
+      "bn": "উত্তর ভাগ"
+     },
+     "t": {
+      "en": "King Rukmangada, who kept his Ekadashi vow",
+      "hi": "राजा रुक्मांगद, जिन्होंने एकादशी का व्रत निभाया",
+      "bn": "রাজা রুক্মাঙ্গদ, যিনি একাদশীর ব্রত রক্ষা করেছিলেন"
+     }
+    },
+    {
+     "at": {
+      "en": "Second part",
+      "hi": "उत्तर भाग",
+      "bn": "উত্তর ভাগ"
+     },
+     "t": {
+      "en": "Holy places: the Ganga, Gaya, Kashi and Puri",
+      "hi": "तीर्थ: गंगा, गया, काशी और पुरी",
+      "bn": "তীর্থ: গঙ্গা, গয়া, কাশী আর পুরী"
+     }
+    }
+   ],
+   "name": {
+    "en": "Narada Purana",
+    "hi": "नारद पुराण",
+    "bn": "নারদ পুরাণ"
+   },
+   "short": {
+    "en": "An hour with good people can turn a life",
+    "hi": "भले लोगों के साथ एक घड़ी जीवन बदल सकती है",
+    "bn": "ভালো মানুষের সঙ্গে একটু সময় জীবন বদলে দিতে পারে"
+   },
+   "intro": {
+    "en": "Narada, who is at home in all the worlds, asks, and Sanaka and his brothers answer. This Purana is warm and practical. It praises singing, fasting on Ekadashi and good company, explains the sciences that help to read the Veda, and even gives a short table of contents of all the other Puranas.",
+    "hi": "सब लोकों में घर जैसे रहने वाले नारद पूछते हैं, और सनक तथा उनके भाई उत्तर देते हैं। यह पुराण अपनेपन से भरा और व्यावहारिक है। यह कीर्तन, एकादशी के व्रत और सत्संग की महिमा बताता है, वेद समझने वाली विद्याएँ समझाता है, और बाक़ी सब पुराणों की एक छोटी विषय-सूची भी देता है।",
+    "bn": "সব লোকেই যাঁর ঘর, সেই নারদ প্রশ্ন করেন, আর সনক ও তাঁর ভাইয়েরা উত্তর দেন। এই পুরাণ মমতায় ভরা, আবার কাজেরও। কীর্তন, একাদশীর উপোস আর সৎসঙ্গের মহিমা বলে, বেদ বোঝার বিদ্যাগুলি বোঝায়, এমনকি বাকি সব পুরাণের ছোট্ট একটা সূচিও দেয়।"
+   }
+  },
+  {
+   "id": "markandeya",
+   "n": 7,
+   "tags": [
+    "devi"
+   ],
+   "verses": 9000,
+   "stories": [
+    "madalasa",
+    "vipashchit"
+   ],
+   "older": [
+    "durga-mahishasura",
+    "kali-raktabija",
+    "harishchandra",
+    "dattatreya"
+   ],
+   "events": [
+    {
+     "at": {
+      "en": "Chapters 1 to 9",
+      "hi": "अध्याय 1 से 9",
+      "bn": "অধ্যায় ১ থেকে ৯"
+     },
+     "t": {
+      "en": "The wise birds, and King Harishchandra's truth",
+      "hi": "ज्ञानी पक्षी, और राजा हरिश्चंद्र का सत्य",
+      "bn": "জ্ঞানী পাখিরা, আর রাজা হরিশ্চন্দ্রের সত্য"
+     }
+    },
+    {
+     "at": {
+      "en": "Chapters 10 to 15",
+      "hi": "अध्याय 10 से 15",
+      "bn": "অধ্যায় ১০ থেকে ১৫"
+     },
+     "t": {
+      "en": "What follows from our deeds, and King Vipashchit",
+      "hi": "कर्मों का फल, और राजा विपश्चित्",
+      "bn": "কর্মের ফল, আর রাজা বিপশ্চিৎ"
+     }
+    },
+    {
+     "at": {
+      "en": "Chapters 16 onward",
+      "hi": "अध्याय 16 से आगे",
+      "bn": "অধ্যায় ১৬ থেকে"
+     },
+     "t": {
+      "en": "Anasuya and the birth of Dattatreya",
+      "hi": "अनसूया और दत्तात्रेय का जन्म",
+      "bn": "অনসূয়া আর দত্তাত্রেয়ের জন্ম"
+     }
+    },
+    {
+     "at": {
+      "en": "Madalasa's story",
+      "hi": "मदालसा की कथा",
+      "bn": "মদালসার কাহিনি"
+     },
+     "t": {
+      "en": "A queen's lullaby, and her advice to King Alarka",
+      "hi": "एक रानी की लोरी, और राजा अलर्क को उनका उपदेश",
+      "bn": "এক রানির ঘুমপাড়ানি গান, আর রাজা অলর্ককে তাঁর উপদেশ"
+     }
+    },
+    {
+     "at": {
+      "en": "The ages of the Manus",
+      "hi": "मन्वंतर",
+      "bn": "মন্বন্তর"
+     },
+     "t": {
+      "en": "How one age of the world follows another",
+      "hi": "सृष्टि का एक युग दूसरे के बाद कैसे आता है",
+      "bn": "সৃষ্টির এক যুগের পর আর এক যুগ কেমন করে আসে"
+     }
+    },
+    {
+     "at": {
+      "en": "Chapters 81 to 93",
+      "hi": "अध्याय 81 से 93",
+      "bn": "অধ্যায় ৮১ থেকে ৯৩"
+     },
+     "t": {
+      "en": "The Devi Mahatmya: Durga and Mahishasura, Kali, Shumbha and Nishumbha",
+      "hi": "देवी माहात्म्य: दुर्गा और महिषासुर, काली, शुंभ और निशुंभ",
+      "bn": "দেবীমাহাত্ম্য: দুর্গা আর মহিষাসুর, কালী, শুম্ভ আর নিশুম্ভ"
+     }
+    }
+   ],
+   "name": {
+    "en": "Markandeya Purana",
+    "hi": "मार्कंडेय पुराण",
+    "bn": "মার্কণ্ডেয় পুরাণ"
+   },
+   "short": {
+    "en": "Courage, compassion, and the strength of the Goddess",
+    "hi": "साहस, करुणा, और देवी की शक्ति",
+    "bn": "সাহস, করুণা, আর দেবীর শক্তি"
+   },
+   "intro": {
+    "en": "Four wise birds tell most of it, because the question was too hard for people. It is one of the oldest and shortest Puranas. In the middle stands the Devi Mahatmya, the Durga Saptashati, which is read in homes and temples at every Navaratri.",
+    "hi": "इसका बड़ा भाग चार ज्ञानी पक्षी सुनाते हैं, क्योंकि प्रश्न मनुष्यों के लिए बहुत कठिन था। यह सबसे पुराने और छोटे पुराणों में है। इसके बीच में देवी माहात्म्य है, यानी दुर्गा सप्तशती, जो हर नवरात्रि में घरों और मंदिरों में पढ़ी जाती है।",
+    "bn": "এর অনেকখানি শোনায় চারটি জ্ঞানী পাখি, কারণ প্রশ্নটা মানুষের পক্ষে বড় কঠিন ছিল। সবচেয়ে পুরনো আর ছোট পুরাণগুলির একটি। এর মাঝখানে আছে দেবীমাহাত্ম্য, যাকে আমরা চণ্ডী বলি, আর যা প্রতি নবরাত্রি ও দুর্গাপুজোয় ঘরে আর মন্দিরে পড়া হয়।"
+   }
+  },
+  {
+   "id": "agni",
+   "n": 8,
+   "tags": [
+    "vishnu",
+    "shiva"
+   ],
+   "verses": 15400,
+   "stories": [],
+   "older": [
+    "matsya",
+    "varaha",
+    "parashurama",
+    "rama-birth"
+   ],
+   "events": [
+    {
+     "at": {
+      "en": "Opening",
+      "hi": "आरंभ",
+      "bn": "শুরু"
+     },
+     "t": {
+      "en": "The avatars of Vishnu, one after another",
+      "hi": "विष्णु के अवतार, एक के बाद एक",
+      "bn": "বিষ্ণুর অবতার, একের পর এক"
+     }
+    },
+    {
+     "at": {
+      "en": "Early chapters",
+      "hi": "प्रारंभिक अध्याय",
+      "bn": "গোড়ার অধ্যায়"
+     },
+     "t": {
+      "en": "The Ramayana and the Mahabharata in short form",
+      "hi": "संक्षेप में रामायण और महाभारत",
+      "bn": "সংক্ষেপে রামায়ণ আর মহাভারত"
+     }
+    },
+    {
+     "at": {
+      "en": "On temples",
+      "hi": "मंदिर और मूर्ति",
+      "bn": "মন্দির ও মূর্তি"
+     },
+     "t": {
+      "en": "How temples and images are made",
+      "hi": "मंदिर और मूर्तियाँ कैसे बनती हैं",
+      "bn": "মন্দির আর মূর্তি কেমন করে গড়া হয়"
+     }
+    },
+    {
+     "at": {
+      "en": "On kings",
+      "hi": "राजधर्म",
+      "bn": "রাজধর্ম"
+     },
+     "t": {
+      "en": "Rama's advice on ruling, and the art of the bow",
+      "hi": "राजकाज पर राम की सीख, और धनुर्विद्या",
+      "bn": "রাজ্য চালানো নিয়ে রামের উপদেশ, আর ধনুর্বিদ্যা"
+     }
+    },
+    {
+     "at": {
+      "en": "On healing",
+      "hi": "आयुर्वेद",
+      "bn": "আয়ুর্বেদ"
+     },
+     "t": {
+      "en": "Plants and medicine, for people and for animals",
+      "hi": "जड़ी-बूटियाँ और चिकित्सा, मनुष्यों की भी, पशुओं की भी",
+      "bn": "গাছগাছড়া আর চিকিৎসা, মানুষের জন্য, পশুদের জন্যও"
+     }
+    },
+    {
+     "at": {
+      "en": "Closing chapters",
+      "hi": "अंतिम अध्याय",
+      "bn": "শেষ অধ্যায়"
+     },
+     "t": {
+      "en": "Poetry, yoga, and the essence of the Gita",
+      "hi": "काव्य, योग, और गीता का सार",
+      "bn": "কাব্য, যোগ, আর গীতার সার"
+     }
+    }
+   ],
+   "name": {
+    "en": "Agni Purana",
+    "hi": "अग्नि पुराण",
+    "bn": "অগ্নি পুরাণ"
+   },
+   "short": {
+    "en": "A whole library in one book",
+    "hi": "एक ही ग्रंथ में पूरा पुस्तकालय",
+    "bn": "একটি বইয়ে গোটা একটা পাঠাগার"
+   },
+   "intro": {
+    "en": "Agni, the fire, tells this one to the sage Vasishtha. It wants to know everything. After the avatars and a short Ramayana and Mahabharata, it turns to building temples, healing the sick, ruling well, archery, grammar and poetry. It teaches that all useful knowledge is holy.",
+    "hi": "इसे अग्निदेव वसिष्ठ मुनि को सुनाते हैं। यह सब कुछ जानना चाहता है। अवतारों और संक्षिप्त रामायण व महाभारत के बाद यह मंदिर बनाने, रोग ठीक करने, अच्छा राज करने, धनुर्विद्या, व्याकरण और काव्य की बात करता है। यह सिखाता है कि हर उपयोगी ज्ञान पवित्र है।",
+    "bn": "অগ্নিদেব এটি শোনান বশিষ্ঠ মুনিকে। এ সব কিছু জানতে চায়। অবতারদের কথা আর সংক্ষিপ্ত রামায়ণ-মহাভারতের পর এ বলে মন্দির গড়া, রোগ সারানো, ভালো করে রাজ্য চালানো, ধনুর্বিদ্যা, ব্যাকরণ আর কাব্যের কথা। শেখায়, কাজের সব জ্ঞানই পবিত্র।"
+   }
+  },
+  {
+   "id": "bhavishya",
+   "n": 9,
+   "tags": [
+    "sun"
+   ],
+   "verses": 14500,
+   "stories": [
+    "samba"
+   ],
+   "older": [],
+   "events": [
+    {
+     "at": {
+      "en": "Brahma Parva",
+      "hi": "ब्राह्म पर्व",
+      "bn": "ব্রাহ্ম পর্ব"
+     },
+     "t": {
+      "en": "The Sun, his chariot and his names",
+      "hi": "सूर्य, उनका रथ और उनके नाम",
+      "bn": "সূর্য, তাঁর রথ আর তাঁর নানা নাম"
+     }
+    },
+    {
+     "at": {
+      "en": "Brahma Parva",
+      "hi": "ब्राह्म पर्व",
+      "bn": "ব্রাহ্ম পর্ব"
+     },
+     "t": {
+      "en": "Samba's illness, and the Sun temple by the Chandrabhaga",
+      "hi": "सांब का रोग, और चंद्रभागा के किनारे सूर्य मंदिर",
+      "bn": "সাম্বের অসুখ, আর চন্দ্রভাগার তীরে সূর্যমন্দির"
+     }
+    },
+    {
+     "at": {
+      "en": "Madhyama Parva",
+      "hi": "मध्यम पर्व",
+      "bn": "মধ্যম পর্ব"
+     },
+     "t": {
+      "en": "Gardens, trees, wells and other gifts to everyone",
+      "hi": "बाग़, वृक्ष, कुएँ और सबके लिए दान",
+      "bn": "বাগান, গাছ, কুয়ো আর সবার জন্য দান"
+     }
+    },
+    {
+     "at": {
+      "en": "Pratisarga Parva",
+      "hi": "प्रतिसर्ग पर्व",
+      "bn": "প্রতিসর্গ পর্ব"
+     },
+     "t": {
+      "en": "Lines of kings and talk of later times",
+      "hi": "राजाओं के वंश और बाद के समय की बातें",
+      "bn": "রাজবংশ আর পরের কালের কথা"
+     }
+    },
+    {
+     "at": {
+      "en": "Uttara Parva",
+      "hi": "उत्तर पर्व",
+      "bn": "উত্তর পর্ব"
+     },
+     "t": {
+      "en": "Vows and festivals, told by Krishna to Yudhishthira",
+      "hi": "व्रत और त्योहार, जो कृष्ण युधिष्ठिर को बताते हैं",
+      "bn": "ব্রত আর উৎসব, কৃষ্ণ যা যুধিষ্ঠিরকে বলেন"
+     }
+    }
+   ],
+   "name": {
+    "en": "Bhavishya Purana",
+    "hi": "भविष्य पुराण",
+    "bn": "ভবিষ্য পুরাণ"
+   },
+   "short": {
+    "en": "Greet the sun, and don't mock anyone",
+    "hi": "सूर्य को प्रणाम करो, किसी की हँसी न उड़ाओ",
+    "bn": "সূর্যকে প্রণাম করো, কাউকে নিয়ে ঠাট্টা কোরো না"
+   },
+   "intro": {
+    "en": "Its name means the future, but its heart belongs to the Sun, who shines on everyone alike. It tells how Samba was healed and built a temple of the Sun, and it describes many vows and festivals through the year. The parts about the future were added to for a very long time, so readers take them with care.",
+    "hi": "इसके नाम का अर्थ है भविष्य, पर इसका मन सूर्य में है, जो सब पर एक-सा चमकता है। यह बताता है कि सांब कैसे स्वस्थ हुए और उन्होंने सूर्य का मंदिर बनाया, और साल भर के अनेक व्रत और त्योहारों का वर्णन करता है। भविष्य वाले भागों में बहुत बाद तक जोड़ होता रहा, इसलिए उन्हें सावधानी से पढ़ा जाता है।",
+    "bn": "নামের মানে ভবিষ্যৎ, কিন্তু এর মন পড়ে আছে সূর্যে, যিনি সবার ওপর সমান আলো দেন। এ বলে সাম্ব কেমন করে সেরে উঠলেন আর সূর্যের মন্দির গড়লেন, আর বলে সারা বছরের নানা ব্রত আর উৎসবের কথা। ভবিষ্যতের কথার অংশে বহু পরেও যোগ হয়েছে, তাই সেগুলি সাবধানে পড়া হয়।"
+   }
+  },
+  {
+   "id": "brahmavaivarta",
+   "n": 10,
+   "tags": [
+    "vishnu",
+    "devi"
+   ],
+   "verses": 18000,
+   "stories": [
+    "indra-ants"
+   ],
+   "older": [
+    "savitri-satyavan"
+   ],
+   "events": [
+    {
+     "at": {
+      "en": "Brahma Khanda",
+      "hi": "ब्रह्म खंड",
+      "bn": "ব্রহ্ম খণ্ড"
+     },
+     "t": {
+      "en": "Creation out of Krishna's light",
+      "hi": "कृष्ण के प्रकाश से सृष्टि",
+      "bn": "কৃষ্ণের আলো থেকে সৃষ্টি"
+     }
+    },
+    {
+     "at": {
+      "en": "Prakriti Khanda",
+      "hi": "प्रकृति खंड",
+      "bn": "প্রকৃতি খণ্ড"
+     },
+     "t": {
+      "en": "The forms of the Goddess, Tulsi, and Savitri's talk with Yama",
+      "hi": "देवी के रूप, तुलसी, और यम से सावित्री का संवाद",
+      "bn": "দেবীর নানা রূপ, তুলসী, আর যমের সঙ্গে সাবিত্রীর কথা"
+     }
+    },
+    {
+     "at": {
+      "en": "Ganapati Khanda",
+      "hi": "गणपति खंड",
+      "bn": "গণপতি খণ্ড"
+     },
+     "t": {
+      "en": "The birth of Ganesha, and his broken tusk",
+      "hi": "गणेश का जन्म, और उनका टूटा दाँत",
+      "bn": "গণেশের জন্ম, আর তাঁর ভাঙা দাঁত"
+     }
+    },
+    {
+     "at": {
+      "en": "Krishna Janma Khanda",
+      "hi": "श्रीकृष्ण जन्म खंड",
+      "bn": "শ্রীকৃষ্ণ জন্ম খণ্ড"
+     },
+     "t": {
+      "en": "Radha and Krishna in Vrindavan",
+      "hi": "वृंदावन में राधा और कृष्ण",
+      "bn": "বৃন্দাবনে রাধা আর কৃষ্ণ"
+     }
+    },
+    {
+     "at": {
+      "en": "Krishna Janma Khanda",
+      "hi": "श्रीकृष्ण जन्म खंड",
+      "bn": "শ্রীকৃষ্ণ জন্ম খণ্ড"
+     },
+     "t": {
+      "en": "Indra, the boy and the parade of ants",
+      "hi": "इंद्र, बालक और चींटियों की क़तार",
+      "bn": "ইন্দ্র, ছেলেটি আর পিঁপড়ের সারি"
+     }
+    }
+   ],
+   "name": {
+    "en": "Brahmavaivarta Purana",
+    "hi": "ब्रह्मवैवर्त पुराण",
+    "bn": "ব্রহ্মবৈবর্ত পুরাণ"
+   },
+   "short": {
+    "en": "How small we are, and how loved",
+    "hi": "हम कितने छोटे हैं, और कितने प्रिय",
+    "bn": "আমরা কত ছোট, আর কত আদরের"
+   },
+   "intro": {
+    "en": "In this Purana, Krishna and Radha are at the centre of everything, and the Goddess has many faces: Durga, Lakshmi, Saraswati, Savitri and Radha. One book belongs to Ganesha. It is full of tenderness, and also of wise humour, as Indra finds out when he builds his palace too high.",
+    "hi": "इस पुराण में सब कुछ के केंद्र में कृष्ण और राधा हैं, और देवी के अनेक रूप हैं: दुर्गा, लक्ष्मी, सरस्वती, सावित्री और राधा। एक पूरा खंड गणेश का है। यह कोमलता से भरा है, और समझदार हँसी से भी, जैसा इंद्र को तब पता चलता है जब वे अपना महल बहुत ऊँचा बनवाने लगते हैं।",
+    "bn": "এই পুরাণে সব কিছুর কেন্দ্রে কৃষ্ণ আর রাধা, আর দেবীর নানা রূপ: দুর্গা, লক্ষ্মী, সরস্বতী, সাবিত্রী আর রাধা। গোটা একটা খণ্ড গণেশের। কোমলতায় ভরা, আবার বুদ্ধিমান রসিকতাতেও, ইন্দ্র যা টের পান প্রাসাদটা বড্ড উঁচু করতে গিয়ে।"
+   }
+  },
+  {
+   "id": "linga",
+   "n": 11,
+   "tags": [
+    "shiva"
+   ],
+   "verses": 11000,
+   "stories": [
+    "upamanyu"
+   ],
+   "older": [
+    "pillar-of-light",
+    "ardhanarishvara",
+    "nandi"
+   ],
+   "events": [
+    {
+     "at": {
+      "en": "First part",
+      "hi": "पूर्व भाग",
+      "bn": "পূর্ব ভাগ"
+     },
+     "t": {
+      "en": "The endless pillar of light before Brahma and Vishnu",
+      "hi": "ब्रह्मा और विष्णु के सामने अनंत प्रकाश-स्तंभ",
+      "bn": "ব্রহ্মা আর বিষ্ণুর সামনে অনন্ত আলোর স্তম্ভ"
+     }
+    },
+    {
+     "at": {
+      "en": "First part",
+      "hi": "पूर्व भाग",
+      "bn": "পূর্ব ভাগ"
+     },
+     "t": {
+      "en": "Shiva's forms and teachers in every age",
+      "hi": "हर युग में शिव के रूप और योगाचार्य",
+      "bn": "প্রতি যুগে শিবের রূপ আর যোগাচার্যেরা"
+     }
+    },
+    {
+     "at": {
+      "en": "First part",
+      "hi": "पूर्व भाग",
+      "bn": "পূর্ব ভাগ"
+     },
+     "t": {
+      "en": "Nandi, the boy who was given to Shiva",
+      "hi": "नंदी, वह बालक जो शिव को मिला",
+      "bn": "নন্দী, যে বালক শিবের কাছে এল"
+     }
+    },
+    {
+     "at": {
+      "en": "First part",
+      "hi": "पूर्व भाग",
+      "bn": "পূর্ব ভাগ"
+     },
+     "t": {
+      "en": "Little Upamanyu and the sea of milk",
+      "hi": "नन्हा उपमन्यु और दूध का समुद्र",
+      "bn": "ছোট্ট উপমন্যু আর দুধের সমুদ্র"
+     }
+    },
+    {
+     "at": {
+      "en": "Second part",
+      "hi": "उत्तर भाग",
+      "bn": "উত্তর ভাগ"
+     },
+     "t": {
+      "en": "The power of devotional singing",
+      "hi": "भक्ति-गीतों की महिमा",
+      "bn": "ভক্তিগানের মহিমা"
+     }
+    },
+    {
+     "at": {
+      "en": "Second part",
+      "hi": "उत्तर भाग",
+      "bn": "উত্তর ভাগ"
+     },
+     "t": {
+      "en": "Shiva's eight forms: earth, water, fire, air, sky, sun, moon and the soul",
+      "hi": "शिव की आठ मूर्तियाँ: पृथ्वी, जल, अग्नि, वायु, आकाश, सूर्य, चंद्र और आत्मा",
+      "bn": "শিবের আট মূর্তি: মাটি, জল, আগুন, বায়ু, আকাশ, সূর্য, চন্দ্র আর আত্মা"
+     }
+    }
+   ],
+   "name": {
+    "en": "Linga Purana",
+    "hi": "लिंग पुराण",
+    "bn": "লিঙ্গ পুরাণ"
+   },
+   "short": {
+    "en": "Look past the sign, to the one it stands for",
+    "hi": "चिह्न के पार उसे देखो, जिसका वह चिह्न है",
+    "bn": "চিহ্ন পেরিয়ে তাঁকে দেখো, যাঁর সে চিহ্ন"
+   },
+   "intro": {
+    "en": "The word linga means a sign. Shiva has no shape, and the linga is the sign that he is there. The Purana begins with a pillar of light that has no beginning and no end, and it returns again and again to children and simple people who find Shiva sooner than the clever ones.",
+    "hi": "लिंग शब्द का अर्थ है चिह्न। शिव का कोई आकार नहीं, और लिंग इस बात का चिह्न है कि वे हैं। यह पुराण प्रकाश के उस स्तंभ से शुरू होता है जिसका न आदि है, न अंत, और बार-बार उन बच्चों और सीधे लोगों की ओर लौटता है जो शिव को बड़े-बड़े ज्ञानियों से पहले पा लेते हैं।",
+    "bn": "লিঙ্গ কথাটার মানে চিহ্ন। শিবের কোনো আকার নেই, লিঙ্গ হল সেই চিহ্ন যে তিনি আছেন। এই পুরাণ শুরু হয় আলোর এক স্তম্ভ দিয়ে, যার আদি নেই, অন্ত নেই, আর বারবার ফিরে আসে সেই শিশু আর সরল মানুষদের কাছে, যারা চালাকদের আগেই শিবকে পেয়ে যায়।"
+   }
+  },
+  {
+   "id": "varaha",
+   "n": 12,
+   "tags": [
+    "vishnu"
+   ],
+   "verses": 24000,
+   "stories": [
+    "nambaduvan"
+   ],
+   "older": [
+    "varaha",
+    "nachiketa"
+   ],
+   "events": [
+    {
+     "at": {
+      "en": "Opening",
+      "hi": "आरंभ",
+      "bn": "শুরু"
+     },
+     "t": {
+      "en": "Varaha lifts the Earth, and she begins to ask",
+      "hi": "वराह पृथ्वी को उठाते हैं, और वह पूछने लगती है",
+      "bn": "বরাহ পৃথিবীকে তোলেন, আর সে প্রশ্ন করতে শুরু করে"
+     }
+    },
+    {
+     "at": {
+      "en": "On vows",
+      "hi": "व्रत",
+      "bn": "ব্রত"
+     },
+     "t": {
+      "en": "The Dvadashi vows, one for each month",
+      "hi": "द्वादशी के व्रत, हर महीने का एक",
+      "bn": "দ্বাদশীর ব্রত, প্রতি মাসের একটি"
+     }
+    },
+    {
+     "at": {
+      "en": "On worship",
+      "hi": "पूजा",
+      "bn": "পুজো"
+     },
+     "t": {
+      "en": "What one offers, and with what mind",
+      "hi": "क्या चढ़ाएँ, और किस मन से",
+      "bn": "কী নিবেদন করা হয়, আর কোন মনে"
+     }
+    },
+    {
+     "at": {
+      "en": "Kaishika Mahatmya",
+      "hi": "कैशिक माहात्म्य",
+      "bn": "কৈশিক মাহাত্ম্য"
+     },
+     "t": {
+      "en": "Nambaduvan's song and his promise",
+      "hi": "नंबाडुवान का गीत और उसका वचन",
+      "bn": "নাম্বাডুভানের গান আর তার কথা"
+     }
+    },
+    {
+     "at": {
+      "en": "On Mathura",
+      "hi": "मथुरा माहात्म्य",
+      "bn": "মথুরা মাহাত্ম্য"
+     },
+     "t": {
+      "en": "The holy places of Krishna's country",
+      "hi": "कृष्ण की भूमि के तीर्थ",
+      "bn": "কৃষ্ণের দেশের তীর্থগুলি"
+     }
+    },
+    {
+     "at": {
+      "en": "Last part",
+      "hi": "अंतिम भाग",
+      "bn": "শেষ ভাগ"
+     },
+     "t": {
+      "en": "Nachiketa, who saw the house of Yama and came back",
+      "hi": "नचिकेता, जो यम का घर देखकर लौटे",
+      "bn": "নচিকেতা, যিনি যমের ঘর দেখে ফিরে এলেন"
+     }
+    }
+   ],
+   "name": {
+    "en": "Varaha Purana",
+    "hi": "वराह पुराण",
+    "bn": "বরাহ পুরাণ"
+   },
+   "short": {
+    "en": "Keep your word, whatever it costs",
+    "hi": "वचन निभाओ, चाहे जो हो",
+    "bn": "কথা রাখো, যা-ই হোক"
+   },
+   "intro": {
+    "en": "When Vishnu, as the great boar, has lifted the Earth out of the deep water, she is sitting on his tusk, and she has questions. Where does everything come from? How can people reach you? He answers her patiently. So the Earth herself is the listener here, and she asks for all of us.",
+    "hi": "जब विष्णु महावराह बनकर पृथ्वी को गहरे जल से उठा लाते हैं, तो वह उनके दाँत पर बैठी है और उसके मन में प्रश्न हैं। सब कुछ कहाँ से आता है? लोग आप तक कैसे पहुँचें? वे धीरज से उत्तर देते हैं। यहाँ सुनने वाली स्वयं पृथ्वी है, और वह हम सबकी ओर से पूछती है।",
+    "bn": "বিষ্ণু যখন মহাবরাহ হয়ে গভীর জল থেকে পৃথিবীকে তুলে আনেন, সে তখন তাঁর দাঁতের ওপর বসে, আর তার অনেক প্রশ্ন। সব কিছু আসে কোথা থেকে? মানুষ তোমার কাছে পৌঁছবে কী করে? তিনি ধৈর্য ধরে উত্তর দেন। এখানে শ্রোতা স্বয়ং পৃথিবী, আর সে জিজ্ঞেস করে আমাদের সবার হয়ে।"
+   }
+  },
+  {
+   "id": "skanda",
+   "n": 13,
+   "tags": [
+    "shiva"
+   ],
+   "verses": 81000,
+   "stories": [
+    "dadhichi"
+   ],
+   "older": [
+    "kartikeya",
+    "parvati-tapasya",
+    "jagannath",
+    "samudra-manthan"
+   ],
+   "events": [
+    {
+     "at": {
+      "en": "Maheshvara Khanda",
+      "hi": "माहेश्वर खंड",
+      "bn": "মাহেশ্বর খণ্ড"
+     },
+     "t": {
+      "en": "Kedarnath, Arunachala, Dadhichi and the birth of Kartikeya",
+      "hi": "केदारनाथ, अरुणाचल, दधीचि और कार्तिकेय का जन्म",
+      "bn": "কেদারনাথ, অরুণাচল, দধীচি আর কার্তিকের জন্ম"
+     }
+    },
+    {
+     "at": {
+      "en": "Vaishnava Khanda",
+      "hi": "वैष्णव खंड",
+      "bn": "বৈষ্ণব খণ্ড"
+     },
+     "t": {
+      "en": "Tirupati, Puri and Badrinath",
+      "hi": "तिरुपति, पुरी और बदरीनाथ",
+      "bn": "তিরুপতি, পুরী আর বদ্রীনাথ"
+     }
+    },
+    {
+     "at": {
+      "en": "Brahma Khanda",
+      "hi": "ब्राह्म खंड",
+      "bn": "ব্রাহ্ম খণ্ড"
+     },
+     "t": {
+      "en": "Rama's bridge and Rameswaram",
+      "hi": "राम का सेतु और रामेश्वरम",
+      "bn": "রামের সেতু আর রামেশ্বরম"
+     }
+    },
+    {
+     "at": {
+      "en": "Kashi Khanda",
+      "hi": "काशी खंड",
+      "bn": "কাশী খণ্ড"
+     },
+     "t": {
+      "en": "Varanasi, its ghats and its Shiva",
+      "hi": "वाराणसी, उसके घाट और उसके शिव",
+      "bn": "বারাণসী, তার ঘাট আর তার শিব"
+     }
+    },
+    {
+     "at": {
+      "en": "Avanti Khanda",
+      "hi": "अवंती खंड",
+      "bn": "অবন্তী খণ্ড"
+     },
+     "t": {
+      "en": "Ujjain with Mahakala, and the river Narmada",
+      "hi": "महाकाल की उज्जैन, और नर्मदा नदी",
+      "bn": "মহাকালের উজ্জয়িনী, আর নর্মদা নদী"
+     }
+    },
+    {
+     "at": {
+      "en": "Nagara and Prabhasa Khandas",
+      "hi": "नागर और प्रभास खंड",
+      "bn": "নাগর ও প্রভাস খণ্ড"
+     },
+     "t": {
+      "en": "Holy Gujarat, with Somnath by the sea",
+      "hi": "पवित्र गुजरात, समुद्र किनारे सोमनाथ",
+      "bn": "পবিত্র গুজরাত, সমুদ্রের ধারে সোমনাথ"
+     }
+    }
+   ],
+   "name": {
+    "en": "Skanda Purana",
+    "hi": "स्कंद पुराण",
+    "bn": "স্কন্দ পুরাণ"
+   },
+   "short": {
+    "en": "Giving everything, gladly",
+    "hi": "सब कुछ ख़ुशी से दे देना",
+    "bn": "সব কিছু খুশিমনে দিয়ে দেওয়া"
+   },
+   "intro": {
+    "en": "This is the longest of them all, and it is named after Kartikeya, who is also called Skanda. It is a map of holy India in stories, from Kedarnath in the snow to Rameswaram by the sea, from Kashi to Puri and Prabhas. Many families hear parts of it without knowing it, in vrat kathas that are linked to it.",
+    "hi": "यह सबसे बड़ा पुराण है, और इसका नाम कार्तिकेय पर है, जिन्हें स्कंद भी कहते हैं। यह कथाओं में पवित्र भारत का नक़्शा है, बर्फ़ के केदारनाथ से समुद्र के रामेश्वरम तक, काशी से पुरी और प्रभास तक। बहुत-से परिवार इसके अंश बिना जाने सुनते हैं, उन व्रत-कथाओं में जो इससे जुड़ी हैं।",
+    "bn": "এটিই সবচেয়ে বড় পুরাণ, নাম কার্তিকের নামে, যাঁকে স্কন্দও বলে। গল্পে আঁকা পবিত্র ভারতের এক মানচিত্র, বরফের কেদারনাথ থেকে সমুদ্রের রামেশ্বরম, কাশী থেকে পুরী আর প্রভাস। অনেক পরিবার না জেনেই এর কিছু কিছু অংশ শোনে, এর সঙ্গে জড়ানো ব্রতকথায়।"
+   }
+  },
+  {
+   "id": "vamana",
+   "n": 14,
+   "tags": [
+    "vishnu",
+    "shiva"
+   ],
+   "verses": 10000,
+   "stories": [
+    "prahlada-nara-narayana"
+   ],
+   "older": [
+    "bali-vamana",
+    "durga-mahishasura",
+    "gajendra"
+   ],
+   "events": [
+    {
+     "at": {
+      "en": "Early chapters",
+      "hi": "प्रारंभिक अध्याय",
+      "bn": "গোড়ার অধ্যায়"
+     },
+     "t": {
+      "en": "Shiva, Sati and Daksha",
+      "hi": "शिव, सती और दक्ष",
+      "bn": "শিব, সতী আর দক্ষ"
+     }
+    },
+    {
+     "at": {
+      "en": "Chapters 7 and 8",
+      "hi": "अध्याय 7 और 8",
+      "bn": "অধ্যায় ৭ ও ৮"
+     },
+     "t": {
+      "en": "Prahlada meets Nara and Narayana",
+      "hi": "प्रह्लाद की नर और नारायण से भेंट",
+      "bn": "নর আর নারায়ণের সঙ্গে প্রহ্লাদের দেখা"
+     }
+    },
+    {
+     "at": {
+      "en": "On the Goddess",
+      "hi": "देवी",
+      "bn": "দেবী"
+     },
+     "t": {
+      "en": "Katyayani defeats Mahishasura",
+      "hi": "कात्यायनी महिषासुर को हराती हैं",
+      "bn": "কাত্যায়নী মহিষাসুরকে হারান"
+     }
+    },
+    {
+     "at": {
+      "en": "Saro Mahatmya",
+      "hi": "सरोमाहात्म्य",
+      "bn": "সরোমাহাত্ম্য"
+     },
+     "t": {
+      "en": "The lakes and holy places of Kurukshetra",
+      "hi": "कुरुक्षेत्र के सरोवर और तीर्थ",
+      "bn": "কুরুক্ষেত্রের সরোবর আর তীর্থ"
+     }
+    },
+    {
+     "at": {
+      "en": "On Parvati",
+      "hi": "पार्वती",
+      "bn": "পার্বতী"
+     },
+     "t": {
+      "en": "Her prayer, her wedding, and Kartikeya",
+      "hi": "उनका तप, विवाह, और कार्तिकेय",
+      "bn": "তাঁর তপস্যা, বিয়ে, আর কার্তিক"
+     }
+    },
+    {
+     "at": {
+      "en": "Last part",
+      "hi": "अंतिम भाग",
+      "bn": "শেষ ভাগ"
+     },
+     "t": {
+      "en": "King Bali and the three steps of Vamana",
+      "hi": "राजा बलि और वामन के तीन क़दम",
+      "bn": "রাজা বলি আর বামনের তিন পা"
+     }
+    }
+   ],
+   "name": {
+    "en": "Vamana Purana",
+    "hi": "वामन पुराण",
+    "bn": "বামন পুরাণ"
+   },
+   "short": {
+    "en": "Win with love, not with anger",
+    "hi": "क्रोध से नहीं, प्रेम से जीतो",
+    "bn": "রাগে নয়, ভালোবাসায় জেতো"
+   },
+   "intro": {
+    "en": "A small boy asks for three steps of land, and he measures the universe. The Purana is named after him, but it is generous: it honours Shiva and Vishnu together, tells of Parvati and of the Goddess who defeated Mahishasura, and describes the holy ground of Kurukshetra.",
+    "hi": "एक छोटा बालक तीन क़दम ज़मीन माँगता है, और पूरा ब्रह्मांड नाप लेता है। पुराण का नाम उसी पर है, पर इसका मन उदार है: यह शिव और विष्णु दोनों का आदर करता है, पार्वती की और महिषासुर को हराने वाली देवी की कथा कहता है, और कुरुक्षेत्र की पवित्र भूमि का वर्णन करता है।",
+    "bn": "ছোট্ট একটি ছেলে তিন পা জমি চায়, আর গোটা ব্রহ্মাণ্ড মেপে ফেলে। পুরাণের নাম তারই নামে, কিন্তু মনটা উদার: শিব আর বিষ্ণু দুজনকেই সম্মান করে, বলে পার্বতীর কথা, মহিষাসুরকে যিনি হারিয়েছিলেন সেই দেবীর কথা, আর বর্ণনা করে কুরুক্ষেত্রের পবিত্র ভূমি।"
+   }
+  },
+  {
+   "id": "kurma",
+   "n": 15,
+   "tags": [
+    "shiva",
+    "vishnu"
+   ],
+   "verses": 17000,
+   "stories": [
+    "jayadhvaja"
+   ],
+   "older": [
+    "samudra-manthan"
+   ],
+   "events": [
+    {
+     "at": {
+      "en": "First part",
+      "hi": "पूर्व विभाग",
+      "bn": "পূর্ব বিভাগ"
+     },
+     "t": {
+      "en": "The tortoise, the churning, and Lakshmi",
+      "hi": "कूर्म, समुद्र मंथन, और लक्ष्मी",
+      "bn": "কূর্ম, সমুদ্রমন্থন, আর লক্ষ্মী"
+     }
+    },
+    {
+     "at": {
+      "en": "First part",
+      "hi": "पूर्व विभाग",
+      "bn": "পূর্ব বিভাগ"
+     },
+     "t": {
+      "en": "Creation, and the thousand names of the Goddess",
+      "hi": "सृष्टि, और देवी के सहस्र नाम",
+      "bn": "সৃষ্টি, আর দেবীর সহস্র নাম"
+     }
+    },
+    {
+     "at": {
+      "en": "First part",
+      "hi": "पूर्व विभाग",
+      "bn": "পূর্ব বিভাগ"
+     },
+     "t": {
+      "en": "Jayadhvaja and his four brothers",
+      "hi": "जयध्वज और उसके चार भाई",
+      "bn": "জয়ধ্বজ আর তার চার ভাই"
+     }
+    },
+    {
+     "at": {
+      "en": "First part",
+      "hi": "पूर्व विभाग",
+      "bn": "পূর্ব বিভাগ"
+     },
+     "t": {
+      "en": "Krishna prays to Shiva; the glory of Kashi and Prayag",
+      "hi": "कृष्ण शिव की आराधना करते हैं; काशी और प्रयाग की महिमा",
+      "bn": "কৃষ্ণের শিব-আরাধনা; কাশী আর প্রয়াগের মহিমা"
+     }
+    },
+    {
+     "at": {
+      "en": "Second part",
+      "hi": "उत्तर विभाग",
+      "bn": "উত্তর বিভাগ"
+     },
+     "t": {
+      "en": "The Ishvara Gita, on yoga and the self",
+      "hi": "ईश्वर गीता, योग और आत्मा पर",
+      "bn": "ঈশ্বর গীতা, যোগ আর আত্মা নিয়ে"
+     }
+    },
+    {
+     "at": {
+      "en": "Second part",
+      "hi": "उत्तर विभाग",
+      "bn": "উত্তর বিভাগ"
+     },
+     "t": {
+      "en": "Daily duties, and helping others",
+      "hi": "नित्य के कर्तव्य, और दूसरों की सहायता",
+      "bn": "নিত্য কর্তব্য, আর অন্যকে সাহায্য"
+     }
+    }
+   ],
+   "name": {
+    "en": "Kurma Purana",
+    "hi": "कूर्म पुराण",
+    "bn": "কূর্ম পুরাণ"
+   },
+   "short": {
+    "en": "Many paths, one goal",
+    "hi": "रास्ते अनेक, लक्ष्य एक",
+    "bn": "পথ অনেক, লক্ষ্য এক"
+   },
+   "intro": {
+    "en": "Vishnu, as the tortoise who carried the mountain on his back, tells this Purana. And what does he do? He praises Shiva. That is its message. It also holds the Ishvara Gita, a Gita spoken by Shiva, which describes yoga and the one self in all beings.",
+    "hi": "पहाड़ को पीठ पर उठाने वाले कच्छप, यानी विष्णु, यह पुराण सुनाते हैं। और वे करते क्या हैं? शिव की स्तुति। यही इसका संदेश है। इसमें ईश्वर गीता भी है, शिव की कही हुई गीता, जो योग की और सब प्राणियों में बसे एक ही आत्मा की बात करती है।",
+    "bn": "যে কচ্ছপ পিঠে পাহাড় ধরেছিলেন, সেই বিষ্ণুই শোনান এই পুরাণ। আর তিনি করেন কী? শিবের স্তব। এটাই এর বার্তা। এতে আছে ঈশ্বর গীতাও, শিবের মুখের গীতা, যা বলে যোগের কথা, আর সব প্রাণীর মধ্যে যে একই আত্মা, তাঁর কথা।"
+   }
+  },
+  {
+   "id": "matsya",
+   "n": 16,
+   "tags": [
+    "vishnu",
+    "shiva"
+   ],
+   "verses": 14000,
+   "stories": [
+    "yayati"
+   ],
+   "older": [
+    "matsya",
+    "savitri-satyavan"
+   ],
+   "events": [
+    {
+     "at": {
+      "en": "Opening",
+      "hi": "आरंभ",
+      "bn": "শুরু"
+     },
+     "t": {
+      "en": "Manu, the fish and the great flood",
+      "hi": "मनु, मछली और महाप्रलय",
+      "bn": "মনু, মাছ আর মহাপ্লাবন"
+     }
+    },
+    {
+     "at": {
+      "en": "Chapters 25 to 42",
+      "hi": "अध्याय 25 से 42",
+      "bn": "অধ্যায় ২৫ থেকে ৪২"
+     },
+     "t": {
+      "en": "King Yayati, Devayani and Puru",
+      "hi": "राजा ययाति, देवयानी और पुरु",
+      "bn": "রাজা যযাতি, দেবযানী আর পুরু"
+     }
+    },
+    {
+     "at": {
+      "en": "On holy places",
+      "hi": "तीर्थ",
+      "bn": "তীর্থ"
+     },
+     "t": {
+      "en": "Prayag, Kashi and the Narmada",
+      "hi": "प्रयाग, काशी और नर्मदा",
+      "bn": "প্রয়াগ, কাশী আর নর্মদা"
+     }
+    },
+    {
+     "at": {
+      "en": "On the demons",
+      "hi": "असुर कथा",
+      "bn": "অসুরকথা"
+     },
+     "t": {
+      "en": "The three cities of Tripura",
+      "hi": "त्रिपुर के तीन नगर",
+      "bn": "ত্রিপুরের তিন নগর"
+     }
+    },
+    {
+     "at": {
+      "en": "Savitri's story",
+      "hi": "सावित्री की कथा",
+      "bn": "সাবিত্রীর কাহিনি"
+     },
+     "t": {
+      "en": "Savitri wins back Satyavan",
+      "hi": "सावित्री सत्यवान को वापस पाती हैं",
+      "bn": "সাবিত্রী ফিরিয়ে আনেন সত্যবানকে"
+     }
+    },
+    {
+     "at": {
+      "en": "On building",
+      "hi": "वास्तु",
+      "bn": "বাস্তু"
+     },
+     "t": {
+      "en": "Houses, temples and images",
+      "hi": "घर, मंदिर और मूर्तियाँ",
+      "bn": "বাড়ি, মন্দির আর মূর্তি"
+     }
+    }
+   ],
+   "name": {
+    "en": "Matsya Purana",
+    "hi": "मत्स्य पुराण",
+    "bn": "মৎস্য পুরাণ"
+   },
+   "short": {
+    "en": "Knowing when it is enough",
+    "hi": "यह जानना कि कब काफ़ी है",
+    "bn": "কখন যথেষ্ট, সেটা জানা"
+   },
+   "intro": {
+    "en": "A little fish asks Manu for protection, and it grows and grows until it pulls his boat through the great flood. On that boat Manu asks his questions, and the fish answers. The Purana is old and practical. It knows about kings and vows, and also how to build a house and plant trees.",
+    "hi": "एक छोटी मछली मनु से रक्षा माँगती है, और बढ़ती जाती है, इतनी कि महाप्रलय में उनकी नाव खींचती है। उसी नाव में मनु प्रश्न पूछते हैं और मछली उत्तर देती है। यह पुराण पुराना है और व्यावहारिक भी। इसे राजाओं और व्रतों का पता है, और यह भी कि घर कैसे बनाएँ और पेड़ कैसे लगाएँ।",
+    "bn": "ছোট্ট একটা মাছ মনুর কাছে আশ্রয় চায়, আর বাড়তে বাড়তে এত বড় হয় যে মহাপ্লাবনে তাঁর নৌকো টেনে নিয়ে যায়। সেই নৌকোয় বসে মনু প্রশ্ন করেন, আর মাছ উত্তর দেয়। পুরাণটি পুরনো, আবার কাজেরও। রাজাদের কথা জানে, ব্রতের কথা জানে, আবার জানে কী করে বাড়ি গড়তে হয়, গাছ লাগাতে হয়।"
+   }
+  },
+  {
+   "id": "garuda",
+   "n": 17,
+   "tags": [
+    "vishnu"
+   ],
+   "verses": 19000,
+   "stories": [
+    "lonely-ghost"
+   ],
+   "older": [],
+   "events": [
+    {
+     "at": {
+      "en": "First part",
+      "hi": "पूर्व खंड",
+      "bn": "পূর্ব খণ্ড"
+     },
+     "t": {
+      "en": "Creation, prayers and the names of Vishnu",
+      "hi": "सृष्टि, प्रार्थनाएँ और विष्णु के नाम",
+      "bn": "সৃষ্টি, প্রার্থনা আর বিষ্ণুর নানা নাম"
+     }
+    },
+    {
+     "at": {
+      "en": "First part",
+      "hi": "पूर्व खंड",
+      "bn": "পূর্ব খণ্ড"
+     },
+     "t": {
+      "en": "Good sense for daily life",
+      "hi": "रोज़ के जीवन की नीति",
+      "bn": "রোজকার জীবনের নীতি"
+     }
+    },
+    {
+     "at": {
+      "en": "First part",
+      "hi": "पूर्व खंड",
+      "bn": "পূর্ব খণ্ড"
+     },
+     "t": {
+      "en": "Gems, stars and medicine",
+      "hi": "रत्न, ज्योतिष और चिकित्सा",
+      "bn": "রত্ন, জ্যোতিষ আর চিকিৎসা"
+     }
+    },
+    {
+     "at": {
+      "en": "Preta Khanda",
+      "hi": "प्रेत खंड",
+      "bn": "প্রেত খণ্ড"
+     },
+     "t": {
+      "en": "The journey after death, and how prayers help",
+      "hi": "मृत्यु के बाद की यात्रा, और प्रार्थना कैसे सहारा देती है",
+      "bn": "মৃত্যুর পরের যাত্রা, আর প্রার্থনা কেমন করে সাহায্য করে"
+     }
+    },
+    {
+     "at": {
+      "en": "Preta Khanda",
+      "hi": "प्रेत खंड",
+      "bn": "প্রেত খণ্ড"
+     },
+     "t": {
+      "en": "King Babhruvahana and the lonely ghost",
+      "hi": "राजा बभ्रुवाहन और अकेला प्रेत",
+      "bn": "রাজা বভ্রুবাহন আর একা প্রেত"
+     }
+    },
+    {
+     "at": {
+      "en": "Closing",
+      "hi": "अंतिम भाग",
+      "bn": "শেষ ভাগ"
+     },
+     "t": {
+      "en": "Knowledge that sets one free",
+      "hi": "मुक्त करने वाला ज्ञान",
+      "bn": "যে জ্ঞান মুক্ত করে"
+     }
+    }
+   ],
+   "name": {
+    "en": "Garuda Purana",
+    "hi": "गरुड़ पुराण",
+    "bn": "গরুড় পুরাণ"
+   },
+   "short": {
+    "en": "Remember those who came before you",
+    "hi": "जो तुमसे पहले थे, उन्हें याद रखो",
+    "bn": "যাঁরা তোমার আগে ছিলেন, তাঁদের মনে রাখো"
+   },
+   "intro": {
+    "en": "Garuda, the great bird, asks Vishnu what happens after death, and Vishnu tells him the truth kindly. That part is read in many homes when somebody has died. But the larger part is about living: prayer, good sense, health, jewels and stars. It says the same thing in many ways: live so that you needn't be afraid.",
+    "hi": "पक्षिराज गरुड़ विष्णु से पूछते हैं कि मृत्यु के बाद क्या होता है, और विष्णु उन्हें प्यार से सच बताते हैं। किसी के जाने पर बहुत-से घरों में यही भाग पढ़ा जाता है। पर इसका बड़ा भाग जीने के बारे में है: प्रार्थना, समझदारी, स्वास्थ्य, रत्न और तारे। यह अनेक ढंग से एक ही बात कहता है: ऐसे जियो कि डरना न पड़े।",
+    "bn": "পাখিদের রাজা গরুড় বিষ্ণুকে জিজ্ঞেস করেন, মৃত্যুর পরে কী হয়, আর বিষ্ণু মমতা করে সত্যিটা বলেন। কেউ চলে গেলে অনেক বাড়িতে এই অংশটাই পড়া হয়। কিন্তু এর বড় অংশটা বেঁচে থাকা নিয়ে: প্রার্থনা, সুবুদ্ধি, স্বাস্থ্য, রত্ন আর তারা। নানাভাবে এ একটাই কথা বলে: এমনভাবে বাঁচো, যাতে ভয় পেতে না হয়।"
+   }
+  },
+  {
+   "id": "brahmanda",
+   "n": 18,
+   "tags": [
+    "devi"
+   ],
+   "verses": 12000,
+   "stories": [
+    "lalita"
+   ],
+   "older": [
+    "parashurama"
+   ],
+   "events": [
+    {
+     "at": {
+      "en": "Opening",
+      "hi": "आरंभ",
+      "bn": "শুরু"
+     },
+     "t": {
+      "en": "The golden egg, and how the worlds came out of it",
+      "hi": "सोने का अंडा, और उससे लोकों का निकलना",
+      "bn": "সোনার ডিম, আর তা থেকে লোকগুলির জন্ম"
+     }
+    },
+    {
+     "at": {
+      "en": "Middle part",
+      "hi": "मध्य भाग",
+      "bn": "মধ্য ভাগ"
+     },
+     "t": {
+      "en": "The ages of the world, and the families of sages",
+      "hi": "सृष्टि के युग, और ऋषियों के वंश",
+      "bn": "সৃষ্টির যুগ, আর ঋষিদের বংশ"
+     }
+    },
+    {
+     "at": {
+      "en": "Middle part",
+      "hi": "मध्य भाग",
+      "bn": "মধ্য ভাগ"
+     },
+     "t": {
+      "en": "Parashurama and King Kartavirya",
+      "hi": "परशुराम और राजा कार्तवीर्य",
+      "bn": "পরশুরাম আর রাজা কার্তবীর্য"
+     }
+    },
+    {
+     "at": {
+      "en": "Lalitopakhyana",
+      "hi": "ललितोपाख्यान",
+      "bn": "ললিতোপাখ্যান"
+     },
+     "t": {
+      "en": "Lalita and the demon Bhandasura",
+      "hi": "ललिता और भंडासुर",
+      "bn": "ললিতা আর ভণ্ডাসুর"
+     }
+    },
+    {
+     "at": {
+      "en": "Lalita Sahasranama",
+      "hi": "ललिता सहस्रनाम",
+      "bn": "ললিতা সহস্রনাম"
+     },
+     "t": {
+      "en": "The thousand names of the Goddess",
+      "hi": "देवी के हज़ार नाम",
+      "bn": "দেবীর হাজার নাম"
+     }
+    },
+    {
+     "at": {
+      "en": "Linked by tradition",
+      "hi": "परंपरा से जुड़ा",
+      "bn": "প্রথা অনুযায়ী যুক্ত"
+     },
+     "t": {
+      "en": "The Adhyatma Ramayana, Rama's story as a path to wisdom",
+      "hi": "अध्यात्म रामायण, ज्ञान के मार्ग के रूप में राम-कथा",
+      "bn": "অধ্যাত্ম রামায়ণ, জ্ঞানের পথ হিসেবে রামকথা"
+     }
+    }
+   ],
+   "name": {
+    "en": "Brahmanda Purana",
+    "hi": "ब्रह्मांड पुराण",
+    "bn": "ব্রহ্মাণ্ড পুরাণ"
+   },
+   "short": {
+    "en": "Real strength can be gentle",
+    "hi": "सच्चा बल कोमल भी होता है",
+    "bn": "সত্যিকারের শক্তি কোমলও হয়"
+   },
+   "intro": {
+    "en": "It is usually named last. It tells of the golden egg in which the whole universe was sleeping, and how it opened. Its treasure is the story of Lalita, the Goddess with the sugarcane bow, and with it come her thousand names, the Lalita Sahasranama, which many people recite on Fridays.",
+    "hi": "यह अक्सर सबसे अंत में गिना जाता है। यह उस सोने के अंडे की कथा कहता है जिसमें पूरा ब्रह्मांड सो रहा था, और वह कैसे खुला। इसका ख़ज़ाना है ललिता की कथा, गन्ने के धनुष वाली देवी की, और उसी के साथ उनके हज़ार नाम, ललिता सहस्रनाम, जिसे बहुत लोग शुक्रवार को पढ़ते हैं।",
+    "bn": "তালিকায় এর নাম সাধারণত সবার শেষে। এ বলে সেই সোনার ডিমের কথা, যার মধ্যে গোটা ব্রহ্মাণ্ড ঘুমিয়ে ছিল, আর কেমন করে তা খুলল। এর সবচেয়ে বড় ধন ললিতার কাহিনি, আখের ধনুক হাতে সেই দেবীর, আর তার সঙ্গে তাঁর হাজার নাম, ললিতা সহস্রনাম, অনেকে যা শুক্রবারে পড়েন।"
+   }
+  },
+  {
+   "id": "vayu",
+   "n": 19,
+   "tags": [
+    "shiva"
+   ],
+   "verses": 24000,
+   "stories": [
+    "kakudmi"
+   ],
+   "older": [
+    "ganga-descends"
+   ],
+   "events": [
+    {
+     "at": {
+      "en": "First part",
+      "hi": "पूर्वार्ध",
+      "bn": "পূর্বার্ধ"
+     },
+     "t": {
+      "en": "Creation, and how time is measured",
+      "hi": "सृष्टि, और समय की गणना",
+      "bn": "সৃষ্টি, আর সময়ের হিসেব"
+     }
+    },
+    {
+     "at": {
+      "en": "First part",
+      "hi": "पूर्वार्ध",
+      "bn": "পূর্বার্ধ"
+     },
+     "t": {
+      "en": "Yoga, and the breath that carries it",
+      "hi": "योग, और उसे चलाने वाला प्राण",
+      "bn": "যোগ, আর যে প্রাণবায়ু তাকে বয়"
+     }
+    },
+    {
+     "at": {
+      "en": "First part",
+      "hi": "पूर्वार्ध",
+      "bn": "পূর্বার্ধ"
+     },
+     "t": {
+      "en": "Lands, mountains and rivers",
+      "hi": "देश, पर्वत और नदियाँ",
+      "bn": "দেশ, পাহাড় আর নদী"
+     }
+    },
+    {
+     "at": {
+      "en": "Second part",
+      "hi": "उत्तरार्ध",
+      "bn": "উত্তরার্ধ"
+     },
+     "t": {
+      "en": "King Kakudmi and Revati in Brahma's heaven",
+      "hi": "ब्रह्मलोक में राजा ककुद्मी और रेवती",
+      "bn": "ব্রহ্মলোকে রাজা ককুদ্মী আর রেবতী"
+     }
+    },
+    {
+     "at": {
+      "en": "Second part",
+      "hi": "उत्तरार्ध",
+      "bn": "উত্তরার্ধ"
+     },
+     "t": {
+      "en": "Notes, scales and song",
+      "hi": "स्वर, ग्राम और गीत",
+      "bn": "স্বর, গ্রাম আর গান"
+     }
+    },
+    {
+     "at": {
+      "en": "Gaya Mahatmya",
+      "hi": "गया माहात्म्य",
+      "bn": "গয়া মাহাত্ম্য"
+     },
+     "t": {
+      "en": "Gaya, where people remember their ancestors",
+      "hi": "गया, जहाँ लोग अपने पितरों को याद करते हैं",
+      "bn": "গয়া, যেখানে মানুষ পূর্বপুরুষদের স্মরণ করে"
+     }
+    }
+   ],
+   "name": {
+    "en": "Vayu Purana",
+    "hi": "वायु पुराण",
+    "bn": "বায়ু পুরাণ"
+   },
+   "short": {
+    "en": "Time does not wait",
+    "hi": "समय नहीं रुकता",
+    "bn": "সময় দাঁড়ায় না"
+   },
+   "intro": {
+    "en": "Vayu, the wind, has been everywhere, and so he has a great deal to tell. This is one of the oldest Puranas. It counts the ages of the world, names the families of kings and sages, and even has chapters on music. Some lists of the eighteen name it in the place of the Shiva Purana, so we show both.",
+    "hi": "वायुदेव सब जगह घूम आए हैं, इसलिए उनके पास सुनाने को बहुत कुछ है। यह सबसे पुराने पुराणों में है। यह युगों की गिनती बताता है, राजाओं और ऋषियों के वंश गिनाता है, और इसमें संगीत पर भी अध्याय हैं। अठारह की कुछ सूचियों में शिव पुराण की जगह इसका नाम आता है, इसलिए हम दोनों दिखाते हैं।",
+    "bn": "বায়ুদেব সব জায়গায় ঘুরে এসেছেন, তাই তাঁর বলার মতো অনেক কিছু আছে। সবচেয়ে পুরনো পুরাণগুলির একটি। এ যুগ গোনে, রাজা আর ঋষিদের বংশের নাম বলে, এমনকি সংগীত নিয়েও এতে অধ্যায় আছে। আঠারোর কোনো কোনো তালিকায় শিব পুরাণের জায়গায় এর নাম থাকে, তাই আমরা দুটিই দেখাই।"
+   }
+  }
+ ],
+ "stories": {
+  "kapota": {
+   "purana": "brahma",
+   "title": {
+    "en": "The Guest under the Pigeons' Tree",
+    "hi": "कबूतरों के पेड़ तले अतिथि",
+    "bn": "পায়রাদের গাছতলায় অতিথি"
+   },
+   "lesson": {
+    "en": "Kindness to a friend is easy. Kindness to someone who has hurt you can change a whole life.",
+    "hi": "मित्र पर दया करना आसान है। जिसने चोट दी हो, उस पर की गई दया पूरा जीवन बदल सकती है।",
+    "bn": "বন্ধুকে দয়া করা সহজ। যে কষ্ট দিয়েছে, তাকে দয়া করলে একটা গোটা জীবন বদলে যেতে পারে।"
+   },
+   "try": {
+    "en": "Offer a visitor in your home water, a seat and a kind word before anything else.",
+    "hi": "घर आए किसी को सबसे पहले पानी दो, बैठने की जगह दो और एक मीठी बात कहो।",
+    "bn": "বাড়িতে কেউ এলে সবার আগে তাকে জল দাও, বসতে দাও, আর একটা মিষ্টি কথা বলো।"
+   }
+  },
+  "narottama": {
+   "purana": "padma",
+   "title": {
+    "en": "The Clothes That Dried in the Air",
+    "hi": "हवा में सूखते कपड़े",
+    "bn": "হাওয়ায় শুকোনো কাপড়"
+   },
+   "lesson": {
+    "en": "God likes to live in houses where the old are cared for with love.",
+    "hi": "जहाँ बूढ़ों की प्यार से सेवा होती है, भगवान को वही घर भाता है।",
+    "bn": "যে বাড়িতে বুড়ো মানুষদের ভালোবেসে যত্ন করা হয়, ভগবান সেখানেই থাকতে ভালোবাসেন।"
+   },
+   "try": {
+    "en": "Do one thing today for your parents or grandparents before they have to ask.",
+    "hi": "आज माता-पिता या दादा-दादी का कोई एक काम उनके कहने से पहले कर दो।",
+    "bn": "আজ মা-বাবা বা দাদু-ঠাকুমার একটা কাজ তাঁরা বলার আগেই করে দাও।"
+   }
+  },
+  "saubhari": {
+   "purana": "vishnu",
+   "title": {
+    "en": "Saubhari and the Happy Fish",
+    "hi": "सौभरि और सुखी मछली",
+    "bn": "সৌভরি আর সুখী মাছ"
+   },
+   "lesson": {
+    "en": "Wishes have children and grandchildren. Being content is something you decide, not something you collect.",
+    "hi": "इच्छाओं के भी बच्चे और नाती-पोते होते हैं। संतोष इकट्ठा नहीं किया जाता, उसे चुना जाता है।",
+    "bn": "ইচ্ছেরও ছেলেপুলে, নাতি-নাতনি হয়। সন্তোষ জমানো যায় না, তাকে বেছে নিতে হয়।"
+   },
+   "try": {
+    "en": "Before you ask for something new today, name three things you already have and like.",
+    "hi": "आज कोई नई चीज़ माँगने से पहले ऐसी तीन चीज़ों के नाम लो जो तुम्हारे पास हैं और तुम्हें पसंद हैं।",
+    "bn": "আজ নতুন কিছু চাওয়ার আগে এমন তিনটে জিনিসের নাম বলো যা তোমার আছে আর ভালোও লাগে।"
+   }
+  },
+  "khandikya": {
+   "purana": "vishnu",
+   "title": {
+    "en": "Two Cousins and One Question",
+    "hi": "दो भाई और एक प्रश्न",
+    "bn": "দুই ভাই আর একটি প্রশ্ন"
+   },
+   "lesson": {
+    "en": "Tell the truth even to a rival, and be brave enough to learn from him. Wisdom is worth more than a throne.",
+    "hi": "प्रतिद्वंद्वी से भी सच बोलो, और उससे सीखने का साहस रखो। ज्ञान सिंहासन से बड़ा है।",
+    "bn": "প্রতিদ্বন্দ্বীকেও সত্যি কথা বলো, আর তার কাছ থেকে শেখার সাহস রাখো। জ্ঞান সিংহাসনের চেয়ে বড়।"
+   },
+   "try": {
+    "en": "Ask someone you do not get on with to show you something that he or she is good at.",
+    "hi": "जिससे तुम्हारी नहीं बनती, उससे कहो कि वह तुम्हें कोई ऐसी चीज़ सिखाए जिसमें वह अच्छा है।",
+    "bn": "যার সঙ্গে তোমার বনে না, তাকে বলো, সে যেটা ভালো পারে, সেটা তোমাকে একটু শিখিয়ে দিতে।"
+   }
+  },
+  "daksha-yajna": {
+   "purana": "shiva",
+   "title": {
+    "en": "Daksha Sends Out Invitations",
+    "hi": "दक्ष का निमंत्रण",
+    "bn": "দক্ষের নিমন্ত্রণ"
+   },
+   "lesson": {
+    "en": "Pride leaves people out and ends up alone. It takes real greatness to forgive.",
+    "hi": "घमंड दूसरों को बाहर रखता है और अंत में ख़ुद अकेला रह जाता है। क्षमा करने में सच्ची बड़ाई है।",
+    "bn": "অহংকার অন্যকে বাদ দেয়, আর শেষে নিজেই একা হয়ে যায়। ক্ষমা করতে পারাই আসল বড় হওয়া।"
+   },
+   "try": {
+    "en": "Think of someone who is often left out. Ask that person to join in today.",
+    "hi": "किसी ऐसे के बारे में सोचो जिसे अक्सर छोड़ दिया जाता है। आज उसे अपने साथ शामिल करो।",
+    "bn": "এমন কারও কথা ভাবো, যাকে প্রায়ই বাদ দেওয়া হয়। আজ তাকে নিজেদের সঙ্গে ডেকে নাও।"
+   }
+  },
+  "shivaratri-hunter": {
+   "purana": "shiva",
+   "title": {
+    "en": "The Hunter in the Bilva Tree",
+    "hi": "बेल के पेड़ पर शिकारी",
+    "bn": "বেলগাছের শিকারি"
+   },
+   "lesson": {
+    "en": "A promise kept can open a hard heart. Mercy often begins with waiting a little.",
+    "hi": "निभाया हुआ वचन कठोर मन को भी खोल सकता है। दया अक्सर थोड़ा ठहरने से शुरू होती है।",
+    "bn": "কথা রাখলে কঠিন মনও খুলে যেতে পারে। দয়া প্রায়ই শুরু হয় একটু অপেক্ষা দিয়ে।"
+   },
+   "try": {
+    "en": "Keep one small promise today exactly as you gave it, even if nobody would notice.",
+    "hi": "आज एक छोटा-सा वचन ठीक वैसे ही निभाओ जैसे दिया था, चाहे किसी का ध्यान न जाए।",
+    "bn": "আজ একটা ছোট্ট কথা ঠিক যেমন দিয়েছিলে তেমনি রাখো, কারও চোখে না পড়লেও।"
+   }
+  },
+  "chitraketu": {
+   "purana": "bhagavata",
+   "title": {
+    "en": "King Chitraketu's Two Lamps",
+    "hi": "राजा चित्रकेतु के दो दीये",
+    "bn": "রাজা চিত্রকেতুর দুটি প্রদীপ"
+   },
+   "lesson": {
+    "en": "Those we love are lent to us. We may weep when they go, and the love still stays.",
+    "hi": "जिनसे हम प्रेम करते हैं, वे हमें कुछ समय के लिए मिलते हैं। उनके जाने पर हम रो सकते हैं, और प्रेम फिर भी बना रहता है।",
+    "bn": "যাদের আমরা ভালোবাসি, তাদের আমরা কিছুদিনের জন্য পাই। তারা চলে গেলে কাঁদা যায়, আর ভালোবাসা তবু থেকে যায়।"
+   },
+   "try": {
+    "en": "Sit for five minutes beside someone who is sad today. You do not have to say anything clever.",
+    "hi": "आज किसी दुखी व्यक्ति के पास पाँच मिनट बैठो। कोई समझदारी की बात कहना ज़रूरी नहीं है।",
+    "bn": "আজ মন খারাপ এমন কারও পাশে পাঁচ মিনিট বোসো। বুদ্ধির কথা কিছু বলতেই হবে, এমন নয়।"
+   }
+  },
+  "ajamila": {
+   "purana": "bhagavata",
+   "title": {
+    "en": "Ajamila Calls a Name",
+    "hi": "अजामिल ने एक नाम पुकारा",
+    "bn": "অজামিল একটি নাম ডাকল"
+   },
+   "lesson": {
+    "en": "It is never too late to turn round. One honest call is enough for a beginning.",
+    "hi": "लौटने के लिए कभी देर नहीं होती। शुरुआत के लिए एक सच्ची पुकार काफ़ी है।",
+    "bn": "ফিরে আসার জন্য কখনও দেরি হয় না। শুরুর জন্য একটি সত্যিকারের ডাকই যথেষ্ট।"
+   },
+   "try": {
+    "en": "Is there something you have been meaning to put right? Say sorry for it today, in one short sentence.",
+    "hi": "क्या कोई बात है जिसे तुम कब से ठीक करना चाहते हो? आज एक छोटे-से वाक्य में उसके लिए माफ़ी माँग लो।",
+    "bn": "এমন কিছু কি আছে যা তুমি অনেক দিন ধরে শুধরে নিতে চাইছ? আজ ছোট্ট একটা কথায় তার জন্য ক্ষমা চেয়ে নাও।"
+   }
+  },
+  "jada-bharata": {
+   "purana": "bhagavata",
+   "title": {
+    "en": "King Bharata and the Deer",
+    "hi": "राजा भरत और हिरण",
+    "bn": "রাজা ভরত আর হরিণছানা"
+   },
+   "lesson": {
+    "en": "Love with open hands. Care for everyone, but do not let fear of losing them become your whole world.",
+    "hi": "खुले हाथों से प्रेम करो। सबकी देखभाल करो, पर उन्हें खोने के डर को अपनी पूरी दुनिया मत बनने दो।",
+    "bn": "খোলা হাতে ভালোবাসো। সবার যত্ন নাও, কিন্তু হারানোর ভয়কে নিজের গোটা পৃথিবী হতে দিয়ো না।"
+   },
+   "try": {
+    "en": "Lend someone a thing you like very much today, and do not ask for it back until tomorrow.",
+    "hi": "आज अपनी कोई बहुत प्यारी चीज़ किसी को दो, और कल तक उसे वापस मत माँगो।",
+    "bn": "আজ তোমার খুব প্রিয় কোনো জিনিস কাউকে দাও, আর কাল পর্যন্ত ফেরত চেয়ো না।"
+   }
+  },
+  "rantideva": {
+   "purana": "bhagavata",
+   "title": {
+    "en": "Rantideva's Last Meal",
+    "hi": "रंतिदेव का आख़िरी भोजन",
+    "bn": "রন্তিদেবের শেষ খাবার"
+   },
+   "lesson": {
+    "en": "Whoever is hungry in front of you is a guest sent by God. Sharing makes even a little enough.",
+    "hi": "जो भूखा तुम्हारे सामने है, वह भगवान का भेजा मेहमान है। बाँटने से थोड़ा भी काफ़ी हो जाता है।",
+    "bn": "যে ক্ষুধার্ত তোমার সামনে, সে ভগবানের পাঠানো অতিথি। ভাগ করে নিলে অল্পও যথেষ্ট হয়ে যায়।"
+   },
+   "try": {
+    "en": "Give away the best piece of something today, not the piece you like least.",
+    "hi": "आज किसी चीज़ का सबसे अच्छा टुकड़ा बाँटो, वह नहीं जो तुम्हें सबसे कम पसंद है।",
+    "bn": "আজ কোনো জিনিসের সবচেয়ে ভালো টুকরোটা দিয়ে দাও, যেটা তোমার কম পছন্দ সেটা নয়।"
+   }
+  },
+  "uttanka-robber": {
+   "purana": "narada",
+   "title": {
+    "en": "The Robber and the Garland-Maker",
+    "hi": "लुटेरा और माला गूँथने वाले मुनि",
+    "bn": "ডাকাত আর মালা-গাঁথা মুনি"
+   },
+   "lesson": {
+    "en": "It is never too late to turn round. One hour with a good person can change everything.",
+    "hi": "लौटने में कभी देर नहीं होती। भले आदमी के साथ बिताई एक घड़ी सब कुछ बदल सकती है।",
+    "bn": "ফিরে দাঁড়াতে কখনও দেরি হয়ে যায় না। ভালো মানুষের সঙ্গে কাটানো একটু সময় সব বদলে দিতে পারে।"
+   },
+   "try": {
+    "en": "Tell someone today about a thing you did wrong, and ask how you can put it right.",
+    "hi": "आज किसी को अपनी कोई ग़लती बताओ और पूछो कि उसे कैसे सुधार सकते हो।",
+    "bn": "আজ কাউকে নিজের একটা ভুলের কথা বলো, আর জিজ্ঞেস করো কী করে সেটা ঠিক করা যায়।"
+   }
+  },
+  "madalasa": {
+   "purana": "markandeya",
+   "title": {
+    "en": "Queen Madalasa's Lullaby",
+    "hi": "रानी मदालसा की लोरी",
+    "bn": "রানি মদালসার ঘুমপাড়ানি গান"
+   },
+   "lesson": {
+    "en": "You are more than your name, your things or your tears. Remember this, and you can do your work in the world without fear.",
+    "hi": "तुम अपने नाम, अपनी चीज़ों और अपने आँसुओं से बढ़कर हो। यह याद रखो, तो दुनिया का काम बिना डर के कर सकोगे।",
+    "bn": "তুমি তোমার নাম, তোমার জিনিসপত্র আর তোমার চোখের জলের চেয়ে বড়। এ কথা মনে রাখলে পৃথিবীর কাজ নির্ভয়ে করতে পারবে।"
+   },
+   "try": {
+    "en": "The next time you are upset, say quietly: \"This is a cloud. I am the sky.\"",
+    "hi": "अगली बार मन दुखी हो, तो धीरे से कहो: \"यह एक बादल है। मैं आकाश हूँ।\"",
+    "bn": "এর পরের বার মন খারাপ হলে আস্তে আস্তে বলো: \"এটা একটা মেঘ। আমি আকাশ।\""
+   }
+  },
+  "vipashchit": {
+   "purana": "markandeya",
+   "title": {
+    "en": "The King Who Would Not Leave",
+    "hi": "जो राजा जाने को तैयार नहीं हुआ",
+    "bn": "যে রাজা যেতে রাজি হননি"
+   },
+   "lesson": {
+    "en": "Happiness that leaves others behind is only half. Your being there can already be a help.",
+    "hi": "जो सुख दूसरों को पीछे छोड़ दे, वह आधा ही है। कभी-कभी तुम्हारा पास होना ही मदद होता है।",
+    "bn": "যে সুখ অন্যদের পেছনে ফেলে আসে, তা আধখানা। তোমার কাছে থাকাটাই কখনও কখনও সাহায্য।"
+   },
+   "try": {
+    "en": "Stay a little longer today with someone who is having a hard time.",
+    "hi": "आज किसी ऐसे के पास थोड़ी देर और रुको जिसका समय कठिन चल रहा है।",
+    "bn": "আজ এমন কারও কাছে আর একটু বেশিক্ষণ থাকো, যার সময়টা কঠিন যাচ্ছে।"
+   }
+  },
+  "samba": {
+   "purana": "bhavishya",
+   "title": {
+    "en": "Samba and the Twelve Names of the Sun",
+    "hi": "सांब और सूर्य के बारह नाम",
+    "bn": "সাম্ব আর সূর্যের বারো নাম"
+   },
+   "lesson": {
+    "en": "Mockery hurts more than you see. The sun shines on everyone, whatever they look like.",
+    "hi": "हँसी उड़ाना जितना दिखता है, उससे ज़्यादा दुखाता है। सूर्य सब पर चमकता है, चाहे कोई कैसा भी दिखे।",
+    "bn": "ঠাট্টা যতটা দেখা যায়, তার চেয়ে বেশি ব্যথা দেয়। কে দেখতে কেমন, তা না দেখেই সূর্য সবার ওপর আলো দেয়।"
+   },
+   "try": {
+    "en": "Greet the morning light tomorrow, and say something kind about the way someone is.",
+    "hi": "कल सुबह की रोशनी को प्रणाम करो, और किसी से उसकी कोई अच्छी बात कहो।",
+    "bn": "কাল সকালের আলোকে নমস্কার করো, আর কাউকে তার কোনো ভালো গুণের কথা বলো।"
+   }
+  },
+  "indra-ants": {
+   "purana": "brahmavaivarta",
+   "title": {
+    "en": "Indra and the Parade of Ants",
+    "hi": "इंद्र और चींटियों की क़तार",
+    "bn": "ইন্দ্র আর পিঁপড়ের সারি"
+   },
+   "lesson": {
+    "en": "However big you become, you are a small part of something very large. Knowing this makes you light and glad.",
+    "hi": "तुम कितने भी बड़े हो जाओ, किसी बहुत विशाल चीज़ का एक छोटा-सा हिस्सा ही हो। यह जान लेने से मन हल्का और ख़ुश हो जाता है।",
+    "bn": "তুমি যত বড়ই হও, খুব বিরাট কিছুর একটা ছোট্ট অংশ। এ কথা জানলে মন হালকা আর খুশি হয়ে যায়।"
+   },
+   "try": {
+    "en": "Lie on your back tonight and look at the sky for five minutes. Count how many worries still seem big.",
+    "hi": "आज रात पीठ के बल लेटकर पाँच मिनट आकाश देखो। फिर गिनो कि कितनी चिंताएँ अब भी बड़ी लगती हैं।",
+    "bn": "আজ রাতে চিত হয়ে শুয়ে পাঁচ মিনিট আকাশ দেখো। তারপর গোনো, কটা চিন্তা এখনও বড় মনে হয়।"
+   }
+  },
+  "upamanyu": {
+   "purana": "linga",
+   "title": {
+    "en": "Upamanyu and the Bowl of Milk",
+    "hi": "उपमन्यु और दूध का कटोरा",
+    "bn": "উপমন্যু আর দুধের বাটি"
+   },
+   "lesson": {
+    "en": "Honest words and a loving heart are worth more than a full bowl. And what you ask for with love, you will want to share.",
+    "hi": "सच्ची बात और प्यार भरा मन भरे कटोरे से बढ़कर है। और जो प्यार से माँगा जाए, उसे बाँटने का भी मन होता है।",
+    "bn": "সত্যি কথা আর ভালোবাসা-ভরা মন ভরা বাটির চেয়ে দামি। আর যা ভালোবেসে চাওয়া হয়, তা ভাগ করে নিতেও ইচ্ছে করে।"
+   },
+   "try": {
+    "en": "Drink a glass of milk or water slowly today, and think of everyone who helped it reach you.",
+    "hi": "आज एक गिलास दूध या पानी धीरे-धीरे पियो और उन सबके बारे में सोचो जिनके कारण वह तुम तक पहुँचा।",
+    "bn": "আজ এক গেলাস দুধ বা জল আস্তে আস্তে খাও, আর ভাবো কাদের জন্য সেটা তোমার কাছে পৌঁছল।"
+   }
+  },
+  "nambaduvan": {
+   "purana": "varaha",
+   "title": {
+    "en": "The Singer Who Came Back",
+    "hi": "जो गायक लौटकर आया",
+    "bn": "যে গায়ক ফিরে এসেছিল"
+   },
+   "lesson": {
+    "en": "A person is worth as much as his word. What is sung or done with love can set others free.",
+    "hi": "आदमी का मोल उसके वचन जितना होता है। प्यार से गाया या किया हुआ काम दूसरों को भी मुक्त कर सकता है।",
+    "bn": "মানুষের দাম তার কথার সমান। ভালোবেসে যা গাওয়া বা করা হয়, তা অন্যকেও মুক্ত করতে পারে।"
+   },
+   "try": {
+    "en": "Promise only what you can keep today, and then keep it to the minute.",
+    "hi": "आज वही वचन दो जो निभा सको, और फिर उसे ठीक समय पर निभाओ।",
+    "bn": "আজ শুধু সেটুকুই কথা দাও যা রাখতে পারবে, আর তারপর ঠিক সময়ে রাখো।"
+   }
+  },
+  "dadhichi": {
+   "purana": "skanda",
+   "title": {
+    "en": "What Dadhichi Gave Away",
+    "hi": "दधीचि ने क्या दिया",
+    "bn": "দধীচি যা দিয়েছিলেন"
+   },
+   "lesson": {
+    "en": "A long life of giving is a strength that no weapon can break. Good people do not ask who deserves help.",
+    "hi": "जीवन भर देते रहने से ऐसा बल बनता है जिसे कोई हथियार नहीं तोड़ सकता। भले लोग यह नहीं पूछते कि मदद के योग्य कौन है।",
+    "bn": "সারা জীবন দিয়ে চললে এমন শক্তি জন্মায়, যা কোনো অস্ত্র ভাঙতে পারে না। ভালো মানুষ জিজ্ঞেস করে না, কে সাহায্য পাওয়ার যোগ্য।"
+   },
+   "try": {
+    "en": "Give away something useful today that you like yourself, not something you no longer want.",
+    "hi": "आज कोई ऐसी काम की चीज़ दो जो तुम्हें ख़ुद पसंद है, वह नहीं जो अब तुम्हें चाहिए ही नहीं।",
+    "bn": "আজ কাজে লাগে এমন কিছু দাও, যা তোমার নিজেরও ভালো লাগে, যেটা আর চাই না সেটা নয়।"
+   }
+  },
+  "prahlada-nara-narayana": {
+   "purana": "vamana",
+   "title": {
+    "en": "Prahlada and the Two Hermits",
+    "hi": "प्रह्लाद और दो तपस्वी",
+    "bn": "প্রহ্লাদ আর দুই তপস্বী"
+   },
+   "lesson": {
+    "en": "Do not judge in a hurry. What force cannot win, love wins without fighting.",
+    "hi": "जल्दबाज़ी में किसी को मत परखो। जो बल से नहीं जीता जाता, वह प्रेम से बिना लड़े जीत लिया जाता है।",
+    "bn": "তাড়াহুড়ো করে কাউকে বিচার কোরো না। জোর করে যা জেতা যায় না, ভালোবাসা তা না লড়েই জিতে নেয়।"
+   },
+   "try": {
+    "en": "When you are sure that someone is wrong today, ask one friendly question first.",
+    "hi": "आज जब तुम्हें पक्का लगे कि कोई ग़लत है, तो पहले प्यार से एक प्रश्न पूछो।",
+    "bn": "আজ যখন নিশ্চিত মনে হবে কেউ ভুল করছে, আগে নরম করে একটা প্রশ্ন করো।"
+   }
+  },
+  "jayadhvaja": {
+   "purana": "kurma",
+   "title": {
+    "en": "The Five Brothers and the Quarrel",
+    "hi": "पाँच भाई और एक झगड़ा",
+    "bn": "পাঁচ ভাই আর একটা ঝগড়া"
+   },
+   "lesson": {
+    "en": "There are many ways to pray, and love is in all of them. Someone who prays differently is not your enemy.",
+    "hi": "प्रार्थना के अनेक रास्ते हैं, और सबमें प्रेम है। जो अलग ढंग से प्रार्थना करता है, वह तुम्हारा शत्रु नहीं है।",
+    "bn": "প্রার্থনার অনেক পথ, আর সবকটাতেই ভালোবাসা আছে। যে অন্যভাবে প্রার্থনা করে, সে তোমার শত্রু নয়।"
+   },
+   "try": {
+    "en": "Ask a friend today how prayer or a festival is celebrated in his or her home, and just listen.",
+    "hi": "आज किसी मित्र से पूछो कि उसके घर में पूजा या त्योहार कैसे मनाते हैं, और बस सुनो।",
+    "bn": "আজ কোনো বন্ধুকে জিজ্ঞেস করো, তার বাড়িতে পুজো বা উৎসব কেমন করে হয়, আর শুধু শোনো।"
+   }
+  },
+  "yayati": {
+   "purana": "matsya",
+   "title": {
+    "en": "King Yayati Borrows Youth",
+    "hi": "राजा ययाति की उधार की जवानी",
+    "bn": "রাজা যযাতির ধার করা যৌবন"
+   },
+   "lesson": {
+    "en": "Wanting does not end by getting. It ends when you say: This is enough.",
+    "hi": "पाने से चाह ख़त्म नहीं होती। वह तब ख़त्म होती है जब तुम कहते हो: इतना काफ़ी है।",
+    "bn": "পেলেই চাওয়া শেষ হয় না। শেষ হয় তখন, যখন তুমি বলো: এই যথেষ্ট।"
+   },
+   "try": {
+    "en": "Stop once today while something is still fun, and notice how it feels.",
+    "hi": "आज किसी मज़ेदार चीज़ को तब रोक दो जब उसमें अभी मज़ा आ रहा हो, और देखो कि कैसा लगता है।",
+    "bn": "আজ কোনো মজার জিনিস একবার তখনই থামাও, যখন সেটা এখনও ভালো লাগছে, আর দেখো কেমন লাগে।"
+   }
+  },
+  "lonely-ghost": {
+   "purana": "garuda",
+   "title": {
+    "en": "The Ghost Nobody Remembered",
+    "hi": "जिसे कोई याद नहीं करता था",
+    "bn": "যাকে কেউ মনে রাখেনি"
+   },
+   "lesson": {
+    "en": "Those who came before us live on in our gratitude. Remembering is a gift that costs nothing and reaches far.",
+    "hi": "जो हमसे पहले थे, वे हमारी कृतज्ञता में जीते हैं। याद करना ऐसा उपहार है जिसमें कुछ नहीं लगता, और जो बहुत दूर तक पहुँचता है।",
+    "bn": "যাঁরা আমাদের আগে ছিলেন, তাঁরা বেঁচে থাকেন আমাদের কৃতজ্ঞতায়। মনে রাখা এমন এক উপহার, যাতে কিছু লাগে না, অথচ অনেক দূর পৌঁছয়।"
+   },
+   "try": {
+    "en": "Ask at home about someone in your family who lived before you were born, and say that person's name aloud.",
+    "hi": "घर में किसी ऐसे के बारे में पूछो जो तुम्हारे जन्म से पहले थे, और उनका नाम ज़ोर से लो।",
+    "bn": "বাড়ির এমন কারও কথা জিজ্ঞেস করো, যিনি তোমার জন্মের আগে ছিলেন, আর তাঁর নামটা জোরে বলো।"
+   }
+  },
+  "lalita": {
+   "purana": "brahmanda",
+   "title": {
+    "en": "Lalita and the Bow of Sugarcane",
+    "hi": "ललिता और गन्ने का धनुष",
+    "bn": "ললিতা আর আখের ধনুক"
+   },
+   "lesson": {
+    "en": "Real strength can be gentle, and great things are done together, with everyone doing what he or she does best.",
+    "hi": "सच्चा बल कोमल भी होता है, और बड़े काम सब मिलकर करते हैं, जब हर कोई वह करे जो उसे सबसे अच्छा आता है।",
+    "bn": "সত্যিকারের শক্তি কোমলও হয়, আর বড় কাজ হয় সবাই মিলে, যখন যে যেটা ভালো পারে সে সেটাই করে।"
+   },
+   "try": {
+    "en": "Choose a job at home today and do it together. Let each person do the part he or she is good at.",
+    "hi": "आज घर का कोई एक काम चुनो और सब मिलकर करो। जिसे जो अच्छा आता हो, वह वही हिस्सा करे।",
+    "bn": "আজ বাড়ির একটা কাজ বেছে নিয়ে সবাই মিলে করো। যে যেটা ভালো পারে, সে সেই অংশটা করুক।"
+   }
+  },
+  "kakudmi": {
+   "purana": "vayu",
+   "title": {
+    "en": "The King Who Waited for a Song",
+    "hi": "जो राजा एक गीत भर रुका",
+    "bn": "যে রাজা একটা গানের জন্য অপেক্ষা করেছিলেন"
+   },
+   "lesson": {
+    "en": "Time does not wait for anyone, and what is perfect does not exist. Love what is here now.",
+    "hi": "समय किसी के लिए नहीं रुकता, और सब तरह से उत्तम कुछ होता नहीं। जो अभी यहाँ है, उससे प्रेम करो।",
+    "bn": "সময় কারও জন্য দাঁড়ায় না, আর সব দিক থেকে নিখুঁত বলে কিছু নেই। এখন এখানে যা আছে, তাকেই ভালোবাসো।"
+   },
+   "try": {
+    "en": "Do something today that you have been putting off, like calling a grandparent.",
+    "hi": "आज वह काम करो जिसे तुम टालते आ रहे हो, जैसे दादी या नानी को फ़ोन करना।",
+    "bn": "আজ এমন একটা কাজ করো, যা তুমি কেবলই পিছিয়ে দিচ্ছ, যেমন ঠাকুমা বা দিদিমাকে ফোন করা।"
+   }
+  }
+ },
+ "themes": [
+  {
+   "id": "truth",
+   "name": {
+    "en": "Truth and promises",
+    "hi": "सत्य और वचन",
+    "bn": "সত্য আর কথা রাখা"
+   },
+   "stories": [
+    "nambaduvan",
+    "shivaratri-hunter",
+    "upamanyu",
+    "harishchandra",
+    "satyakama"
+   ]
+  },
+  {
+   "id": "pride",
+   "name": {
+    "en": "When pride grows too big",
+    "hi": "जब घमंड बढ़ जाए",
+    "bn": "অহংকার যখন বেড়ে যায়"
+   },
+   "stories": [
+    "daksha-yajna",
+    "indra-ants",
+    "samba",
+    "prahlada-nara-narayana",
+    "kubera-feast",
+    "ganesha-moon"
+   ]
+  },
+  {
+   "id": "enough",
+   "name": {
+    "en": "Greed and being content",
+    "hi": "लालच और संतोष",
+    "bn": "লোভ আর সন্তোষ"
+   },
+   "stories": [
+    "saubhari",
+    "yayati",
+    "syamantaka"
+   ]
+  },
+  {
+   "id": "anger",
+   "name": {
+    "en": "Anger and forgiving",
+    "hi": "क्रोध और क्षमा",
+    "bn": "রাগ আর ক্ষমা"
+   },
+   "stories": [
+    "prahlada-nara-narayana",
+    "narottama",
+    "daksha-yajna",
+    "ambarisha",
+    "parashurama"
+   ]
+  },
+  {
+   "id": "kindness",
+   "name": {
+    "en": "Kindness and sharing",
+    "hi": "दया और बाँटना",
+    "bn": "দয়া আর ভাগ করে নেওয়া"
+   },
+   "stories": [
+    "rantideva",
+    "vipashchit",
+    "kapota",
+    "dadhichi",
+    "karna-gift",
+    "golden-mongoose"
+   ]
+  },
+  {
+   "id": "family",
+   "name": {
+    "en": "Parents and family",
+    "hi": "माता-पिता और परिवार",
+    "bn": "মা-বাবা আর পরিবার"
+   },
+   "stories": [
+    "narottama",
+    "madalasa",
+    "upamanyu",
+    "lonely-ghost",
+    "shravan-kumar",
+    "ganesha-race"
+   ]
+  },
+  {
+   "id": "grief",
+   "name": {
+    "en": "Loss and time",
+    "hi": "बिछड़ना और समय",
+    "bn": "হারানো আর সময়"
+   },
+   "stories": [
+    "chitraketu",
+    "kakudmi",
+    "lonely-ghost",
+    "savitri-satyavan"
+   ]
+  },
+  {
+   "id": "again",
+   "name": {
+    "en": "Turning round, starting again",
+    "hi": "लौटना, फिर से शुरू करना",
+    "bn": "ফিরে দাঁড়ানো, আবার শুরু"
+   },
+   "stories": [
+    "ajamila",
+    "uttanka-robber",
+    "shivaratri-hunter",
+    "samba",
+    "valmiki"
+   ]
+  },
+  {
+   "id": "courage",
+   "name": {
+    "en": "Courage, together",
+    "hi": "मिलकर साहस",
+    "bn": "সবাই মিলে সাহস"
+   },
+   "stories": [
+    "lalita",
+    "squirrel-setu",
+    "durga-mahishasura",
+    "abhimanyu"
+   ]
+  },
+  {
+   "id": "respect",
+   "name": {
+    "en": "Respect for everyone",
+    "hi": "सबका आदर",
+    "bn": "সবার প্রতি সম্মান"
+   },
+   "stories": [
+    "jayadhvaja",
+    "samba",
+    "nambaduvan",
+    "jada-bharata",
+    "shabari"
+   ]
+  },
+  {
+   "id": "within",
+   "name": {
+    "en": "Who am I?",
+    "hi": "मैं कौन हूँ?",
+    "bn": "আমি কে?"
+   },
+   "stories": [
+    "madalasa",
+    "jada-bharata",
+    "khandikya",
+    "nachiketa",
+    "chitraketu"
+   ]
+  }
+ ]
+}
